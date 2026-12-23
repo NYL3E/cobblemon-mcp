@@ -1,0 +1,38 @@
+{
+"cobblemon":"1.8.4",
+"minecraft":"1.21.1",
+"read":"2026-12-23",
+"types":{
+"bug":["Bug","Insecte"],
+"dark":["Dark","Ténèbres"],
+"dragon":["Dragon","Dragon"],
+"electric":["Electric","Électrik"],
+"fairy":["Fairy","Fée"],
+"fighting":["Fighting","Combat"],
+"fire":["Fire","Feu"],
+"flying":["Flying","Vol"],
+"ghost":["Ghost","Spectre"],
+"grass":["Grass","Plante"],
+"ground":["Ground","Sol"],
+"ice":["Ice","Glace"],
+"normal":["Normal","Normal"],
+"poison":["Poison","Poison"],
+"psychic":["Psychic","Psy"],
+"rock":["Rock","Roche"],
+"steel":["Steel","Acier"],
+"water":["Water","Eau"]
+},
+"counts":[
+[1025,"Pokémon","Pokémon"],
+[905,"in the game","dans le jeu"],
+[876,"that spawn in the wild","qui apparaissent dans la nature"],
+[5176,"spawn rules","règles d’apparition"],
+[51,"habitats","habitats"],
+[692,"evolutions","évolutions"],
+[795,"moves","capacités"],
+[334,"TMs","CT"],
+[523,"items with a recipe","objets avec une recette"],
+[95,"Pokémon to ride","Pokémon à monter"],
+[170,"add-ons checked","extensions vérifiées"]
+]
+}

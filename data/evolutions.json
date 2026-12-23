@@ -1,0 +1,4468 @@
+{
+"bulbasaur":{
+"to":["ivysaur"],
+"say":[["Bulbasaur evolves into Ivysaur at level 16 or higher.","Bulbizarre évolue en Herbizarre à partir du niveau 16."]],
+"at":"bulbasaur"
+},
+"ivysaur":{
+"from":"bulbasaur",
+"to":["venusaur"],
+"say":[["Ivysaur evolves into Venusaur at level 32 or higher.","Herbizarre évolue en Florizarre à partir du niveau 32."]],
+"at":"ivysaur"
+},
+"venusaur":{
+"from":"ivysaur",
+"at":"venusaur"
+},
+"charmander":{
+"to":["charmeleon"],
+"say":[["Charmander evolves into Charmeleon at level 16 or higher.","Salamèche évolue en Reptincel à partir du niveau 16."]],
+"at":"charmander"
+},
+"charmeleon":{
+"from":"charmander",
+"to":["charizard"],
+"say":[["Charmeleon evolves into Charizard at level 36 or higher.","Reptincel évolue en Dracaufeu à partir du niveau 36."]],
+"at":"charmeleon"
+},
+"charizard":{
+"from":"charmeleon",
+"at":"charizard"
+},
+"squirtle":{
+"to":["wartortle"],
+"say":[["Squirtle evolves into Wartortle at level 16 or higher.","Carapuce évolue en Carabaffe à partir du niveau 16."]],
+"at":"squirtle"
+},
+"wartortle":{
+"from":"squirtle",
+"to":["blastoise"],
+"say":[["Wartortle evolves into Blastoise at level 36 or higher.","Carabaffe évolue en Tortank à partir du niveau 36."]],
+"at":"wartortle"
+},
+"blastoise":{
+"from":"wartortle",
+"at":"blastoise"
+},
+"caterpie":{
+"to":["metapod"],
+"say":[["Caterpie evolves into Metapod at level 7 or higher.","Chenipan évolue en Chrysacier à partir du niveau 7."]],
+"at":"caterpie"
+},
+"metapod":{
+"from":"caterpie",
+"to":["butterfree"],
+"say":[["Metapod evolves into Butterfree at level 10 or higher.","Chrysacier évolue en Papilusion à partir du niveau 10."]],
+"at":"metapod"
+},
+"butterfree":{
+"from":"metapod",
+"at":"butterfree"
+},
+"weedle":{
+"to":["kakuna"],
+"say":[["Weedle evolves into Kakuna at level 7 or higher.","Aspicot évolue en Coconfort à partir du niveau 7."]],
+"at":"weedle"
+},
+"kakuna":{
+"from":"weedle",
+"to":["beedrill"],
+"say":[["Kakuna evolves into Beedrill at level 10 or higher.","Coconfort évolue en Dardargnan à partir du niveau 10."]],
+"at":"kakuna"
+},
+"beedrill":{
+"from":"kakuna",
+"at":"beedrill"
+},
+"pidgey":{
+"to":["pidgeotto"],
+"say":[["Pidgey evolves into Pidgeotto at level 18 or higher.","Roucool évolue en Roucoups à partir du niveau 18."]],
+"at":"pidgey"
+},
+"pidgeotto":{
+"from":"pidgey",
+"to":["pidgeot"],
+"say":[["Pidgeotto evolves into Pidgeot at level 36 or higher.","Roucoups évolue en Roucarnage à partir du niveau 36."]],
+"at":"pidgeotto"
+},
+"pidgeot":{
+"from":"pidgeotto",
+"at":"pidgeot"
+},
+"rattata":{
+"to":["raticate"],
+"say":[["Rattata evolves into Raticate at level 20 or higher.","Rattata évolue en Rattatac à partir du niveau 20."],["Alolan Rattata evolves into Alolan Raticate at night, at level 20 or higher.","Rattata d’Alola évolue en Rattatac d’Alola la nuit, à partir du niveau 20."]],
+"at":"rattata"
+},
+"raticate":{
+"from":"rattata",
+"at":"raticate"
+},
+"spearow":{
+"to":["fearow"],
+"say":[["Spearow evolves into Fearow at level 20 or higher.","Piafabec évolue en Rapasdepic à partir du niveau 20."]],
+"at":"spearow"
+},
+"fearow":{
+"from":"spearow",
+"at":"fearow"
+},
+"ekans":{
+"to":["arbok"],
+"say":[["Ekans evolves into Arbok at level 22 or higher.","Abo évolue en Arbok à partir du niveau 22."]],
+"at":"ekans"
+},
+"arbok":{
+"from":"ekans",
+"at":"arbok"
+},
+"pikachu":{
+"from":"pichu",
+"to":["raichu"],
+"say":[["Pikachu evolves into Raichu with a Thunder Stone.","Pikachu évolue en Raichu avec une Pierre Foudre."],["Pikachu evolves into Alolan Raichu with a Thunder Stone, in one of these biomes: Beach or Snowy Beach.","Pikachu évolue en Raichu d’Alola avec une Pierre Foudre, dans un de ces biomes : Plage ou Plage enneigée."],["Pikachu with the Alola bias evolves into Raichu with a Thunder Stone, in one of these biomes: Birch Forest, Cherry Grove, Dark Forest, Flower Forest, Forest, Grove or Old Growth Birch Forest.","Pikachu à l’aspect d’Alola évolue en Raichu avec une Pierre Foudre, dans un de ces biomes : Bosquet, Bosquet de cerisiers, Forêt, Forêt ancienne de bouleaux, Forêt de bouleaux, Forêt fleurie ou Forêt sombre."],["Pikachu with the Alola bias evolves into Alolan Raichu with a Thunder Stone.","Pikachu à l’aspect d’Alola évolue en Raichu d’Alola avec une Pierre Foudre."]],
+"at":"pikachu"
+},
+"raichu":{
+"from":"pikachu",
+"at":"raichu"
+},
+"sandshrew":{
+"to":["sandslash"],
+"say":[["Sandshrew evolves into Sandslash at level 22 or higher.","Sabelette évolue en Sablaireau à partir du niveau 22."],["Alolan Sandshrew evolves into Alolan Sandslash with an Ice Stone.","Sabelette d’Alola évolue en Sablaireau d’Alola avec une Pierre Glace."]],
+"at":"sandshrew"
+},
+"sandslash":{
+"from":"sandshrew",
+"at":"sandslash"
+},
+"nidoranf":{
+"to":["nidorina"],
+"say":[["Nidoran♀ evolves into Nidorina at level 16 or higher.","Nidoran♀ évolue en Nidorina à partir du niveau 16."]],
+"at":"nidoran-f"
+},
+"nidorina":{
+"from":"nidoranf",
+"to":["nidoqueen"],
+"say":[["Nidorina evolves into Nidoqueen with a Moon Stone.","Nidorina évolue en Nidoqueen avec une Pierre Lune."]],
+"at":"nidorina"
+},
+"nidoqueen":{
+"from":"nidorina",
+"at":"nidoqueen"
+},
+"nidoranm":{
+"to":["nidorino"],
+"say":[["Nidoran♂ evolves into Nidorino at level 16 or higher.","Nidoran♂ évolue en Nidorino à partir du niveau 16."]],
+"at":"nidoran-m"
+},
+"nidorino":{
+"from":"nidoranm",
+"to":["nidoking"],
+"say":[["Nidorino evolves into Nidoking with a Moon Stone.","Nidorino évolue en Nidoking avec une Pierre Lune."]],
+"at":"nidorino"
+},
+"nidoking":{
+"from":"nidorino",
+"at":"nidoking"
+},
+"clefairy":{
+"from":"cleffa",
+"to":["clefable"],
+"say":[["Clefairy evolves into Clefable with a Moon Stone.","Mélofée évolue en Mélodelfe avec une Pierre Lune."]],
+"at":"clefairy"
+},
+"clefable":{
+"from":"clefairy",
+"at":"clefable"
+},
+"vulpix":{
+"to":["ninetales"],
+"say":[["Vulpix evolves into Ninetales with a Fire Stone.","Goupix évolue en Feunard avec une Pierre Feu."],["Alolan Vulpix evolves into Alolan Ninetales with an Ice Stone.","Goupix d’Alola évolue en Feunard d’Alola avec une Pierre Glace."]],
+"at":"vulpix"
+},
+"ninetales":{
+"from":"vulpix",
+"at":"ninetales"
+},
+"jigglypuff":{
+"from":"igglybuff",
+"to":["wigglytuff"],
+"say":[["Jigglypuff evolves into Wigglytuff with a Moon Stone.","Rondoudou évolue en Grodoudou avec une Pierre Lune."]],
+"at":"jigglypuff"
+},
+"wigglytuff":{
+"from":"jigglypuff",
+"at":"wigglytuff"
+},
+"zubat":{
+"to":["golbat"],
+"say":[["Zubat evolves into Golbat at level 22 or higher.","Nosferapti évolue en Nosferalto à partir du niveau 22."]],
+"at":"zubat"
+},
+"golbat":{
+"from":"zubat",
+"to":["crobat"],
+"say":[["Golbat evolves into Crobat once it has 160 friendship.","Nosferalto évolue en Nostenfer dès qu’il a 160 d’amitié."]],
+"at":"golbat"
+},
+"oddish":{
+"to":["gloom"],
+"say":[["Oddish evolves into Gloom at level 21 or higher.","Mystherbe évolue en Ortide à partir du niveau 21."]],
+"at":"oddish"
+},
+"gloom":{
+"from":"oddish",
+"to":["vileplume","bellossom"],
+"say":[["Gloom evolves into Vileplume with a Leaf Stone.","Ortide évolue en Rafflesia avec une Pierre Plante."],["Gloom evolves into Bellossom with a Sun Stone.","Ortide évolue en Joliflor avec une Pierre Soleil."]],
+"at":"gloom"
+},
+"vileplume":{
+"from":"gloom",
+"at":"vileplume"
+},
+"paras":{
+"to":["parasect"],
+"say":[["Paras evolves into Parasect at level 24 or higher.","Paras évolue en Parasect à partir du niveau 24."]],
+"at":"paras"
+},
+"parasect":{
+"from":"paras",
+"at":"parasect"
+},
+"venonat":{
+"to":["venomoth"],
+"say":[["Venonat evolves into Venomoth at level 31 or higher.","Mimitoss évolue en Aéromite à partir du niveau 31."]],
+"at":"venonat"
+},
+"venomoth":{
+"from":"venonat",
+"at":"venomoth"
+},
+"diglett":{
+"to":["dugtrio"],
+"say":[["Diglett evolves into Dugtrio at level 26 or higher.","Taupiqueur évolue en Triopikeur à partir du niveau 26."],["Alolan Diglett evolves into Alolan Dugtrio at level 26 or higher.","Taupiqueur d’Alola évolue en Triopikeur d’Alola à partir du niveau 26."]],
+"at":"diglett"
+},
+"dugtrio":{
+"from":"diglett",
+"at":"dugtrio"
+},
+"meowth":{
+"to":["persian","perrserker"],
+"say":[["Meowth evolves into Persian at level 28 or higher.","Miaouss évolue en Persian à partir du niveau 28."],["Alolan Meowth evolves into Alolan Persian once it has 160 friendship.","Miaouss d’Alola évolue en Persian d’Alola dès qu’il a 160 d’amitié."],["Galarian Meowth evolves into Perrserker at level 28 or higher.","Miaouss de Galar évolue en Berserkatt à partir du niveau 28."]],
+"at":"meowth"
+},
+"persian":{
+"from":"meowth",
+"at":"persian"
+},
+"psyduck":{
+"to":["golduck"],
+"say":[["Psyduck evolves into Golduck at level 33 or higher.","Psykokwak évolue en Akwakwak à partir du niveau 33."]],
+"at":"psyduck"
+},
+"golduck":{
+"from":"psyduck",
+"at":"golduck"
+},
+"mankey":{
+"to":["primeape"],
+"say":[["Mankey evolves into Primeape at level 28 or higher.","Férosinge évolue en Colossinge à partir du niveau 28."]],
+"at":"mankey"
+},
+"primeape":{
+"from":"mankey",
+"to":["annihilape"],
+"say":[["Primeape evolves into Annihilape after using Rage Fist 20 times in battle.","Colossinge évolue en Courrousinge après avoir utilisé Poing de Colère 20 fois en combat."]],
+"at":"primeape"
+},
+"growlithe":{
+"to":["arcanine"],
+"say":[["Growlithe evolves into Arcanine with a Fire Stone.","Caninos évolue en Arcanin avec une Pierre Feu."],["Hisuian Growlithe evolves into Hisuian Arcanine with a Fire Stone.","Caninos de Hisui évolue en Arcanin de Hisui avec une Pierre Feu."]],
+"at":"growlithe"
+},
+"arcanine":{
+"from":"growlithe",
+"at":"arcanine"
+},
+"poliwag":{
+"to":["poliwhirl"],
+"say":[["Poliwag evolves into Poliwhirl at level 25 or higher.","Ptitard évolue en Têtarte à partir du niveau 25."]],
+"at":"poliwag"
+},
+"poliwhirl":{
+"from":"poliwag",
+"to":["poliwrath","politoed"],
+"say":[["Poliwhirl evolves into Poliwrath with a Water Stone.","Têtarte évolue en Tartard avec une Pierre Eau."],["Poliwhirl evolves into Politoed while it holds a King’s Rock: trade it, or use a Link Cable on it.","Têtarte évolue en Tarpaud s’il tient une Roche Royale : échange-le, ou utilise un Fil de Liaison sur lui."]],
+"at":"poliwhirl"
+},
+"poliwrath":{
+"from":"poliwhirl",
+"at":"poliwrath"
+},
+"abra":{
+"to":["kadabra"],
+"say":[["Abra evolves into Kadabra at level 16 or higher.","Abra évolue en Kadabra à partir du niveau 16."]],
+"at":"abra"
+},
+"kadabra":{
+"from":"abra",
+"to":["alakazam"],
+"say":[["Kadabra evolves into Alakazam when traded, or with a Link Cable.","Kadabra évolue en Alakazam par échange, ou avec un Fil de Liaison."]],
+"at":"kadabra"
+},
+"alakazam":{
+"from":"kadabra",
+"at":"alakazam"
+},
+"machop":{
+"to":["machoke"],
+"say":[["Machop evolves into Machoke at level 28 or higher.","Machoc évolue en Machopeur à partir du niveau 28."]],
+"at":"machop"
+},
+"machoke":{
+"from":"machop",
+"to":["machamp"],
+"say":[["Machoke evolves into Machamp when traded, or with a Link Cable.","Machopeur évolue en Mackogneur par échange, ou avec un Fil de Liaison."]],
+"at":"machoke"
+},
+"machamp":{
+"from":"machoke",
+"at":"machamp"
+},
+"bellsprout":{
+"to":["weepinbell"],
+"say":[["Bellsprout evolves into Weepinbell at level 21 or higher.","Chétiflor évolue en Boustiflor à partir du niveau 21."]],
+"at":"bellsprout"
+},
+"weepinbell":{
+"from":"bellsprout",
+"to":["victreebel"],
+"say":[["Weepinbell evolves into Victreebel with a Leaf Stone.","Boustiflor évolue en Empiflor avec une Pierre Plante."]],
+"at":"weepinbell"
+},
+"victreebel":{
+"from":"weepinbell",
+"at":"victreebel"
+},
+"tentacool":{
+"to":["tentacruel"],
+"say":[["Tentacool evolves into Tentacruel at level 30 or higher.","Tentacool évolue en Tentacruel à partir du niveau 30."]],
+"at":"tentacool"
+},
+"tentacruel":{
+"from":"tentacool",
+"at":"tentacruel"
+},
+"geodude":{
+"to":["graveler"],
+"say":[["Geodude evolves into Graveler at level 25 or higher.","Racaillou évolue en Gravalanch à partir du niveau 25."],["Alolan Geodude evolves into Alolan Graveler at level 25 or higher.","Racaillou d’Alola évolue en Gravalanch d’Alola à partir du niveau 25."]],
+"at":"geodude"
+},
+"graveler":{
+"from":"geodude",
+"to":["golem"],
+"say":[["Graveler evolves into Golem when traded, or with a Link Cable.","Gravalanch évolue en Grolem par échange, ou avec un Fil de Liaison."],["Alolan Graveler evolves into Alolan Golem when traded, or with a Link Cable.","Gravalanch d’Alola évolue en Grolem d’Alola par échange, ou avec un Fil de Liaison."]],
+"at":"graveler"
+},
+"golem":{
+"from":"graveler",
+"at":"golem"
+},
+"ponyta":{
+"to":["rapidash"],
+"say":[["Ponyta evolves into Rapidash at level 40 or higher.","Ponyta évolue en Galopa à partir du niveau 40."],["Galarian Ponyta evolves into Galarian Rapidash at level 40 or higher.","Ponyta de Galar évolue en Galopa de Galar à partir du niveau 40."]],
+"at":"ponyta"
+},
+"rapidash":{
+"from":"ponyta",
+"at":"rapidash"
+},
+"slowpoke":{
+"to":["slowbro","slowking"],
+"say":[["Slowpoke evolves into Slowbro at level 37 or higher.","Ramoloss évolue en Flagadoss à partir du niveau 37."],["Slowpoke evolves into Slowking while it holds a King’s Rock: trade it, or use a Link Cable on it.","Ramoloss évolue en Roigada s’il tient une Roche Royale : échange-le, ou utilise un Fil de Liaison sur lui."],["Galarian Slowpoke evolves into Galarian Slowbro with a Galarica Cuff.","Ramoloss de Galar évolue en Flagadoss de Galar avec un Bracelet Galanoa."],["Galarian Slowpoke evolves into Galarian Slowking with a Galarica Wreath.","Ramoloss de Galar évolue en Roigada de Galar avec une Couronne Galanoa."]],
+"at":"slowpoke"
+},
+"slowbro":{
+"from":"slowpoke",
+"at":"slowbro"
+},
+"magnemite":{
+"to":["magneton"],
+"say":[["Magnemite evolves into Magneton at level 30 or higher.","Magnéti évolue en Magnéton à partir du niveau 30."]],
+"at":"magnemite"
+},
+"magneton":{
+"from":"magnemite",
+"to":["magnezone"],
+"say":[["Magneton evolves into Magnezone with a Thunder Stone.","Magnéton évolue en Magnézone avec une Pierre Foudre."]],
+"at":"magneton"
+},
+"farfetchd":{
+"to":["sirfetchd"],
+"say":[["Farfetch’d only evolves in its Galarian form.","Canarticho n’évolue que sous sa forme de Galar."],["Galarian Farfetch’d evolves into Sirfetch’d after 3 critical hits in the same battle.","Canarticho de Galar évolue en Palarticho après 3 coups critiques dans le même combat."]],
+"at":"farfetchd"
+},
+"doduo":{
+"to":["dodrio"],
+"say":[["Doduo evolves into Dodrio at level 31 or higher.","Doduo évolue en Dodrio à partir du niveau 31."]],
+"at":"doduo"
+},
+"dodrio":{
+"from":"doduo",
+"at":"dodrio"
+},
+"seel":{
+"to":["dewgong"],
+"say":[["Seel evolves into Dewgong at level 34 or higher.","Otaria évolue en Lamantine à partir du niveau 34."]],
+"at":"seel"
+},
+"dewgong":{
+"from":"seel",
+"at":"dewgong"
+},
+"grimer":{
+"to":["muk"],
+"say":[["Grimer evolves into Muk at level 38 or higher.","Tadmorv évolue en Grotadmorv à partir du niveau 38."],["Alolan Grimer evolves into Alolan Muk at level 38 or higher.","Tadmorv d’Alola évolue en Grotadmorv d’Alola à partir du niveau 38."]],
+"at":"grimer"
+},
+"muk":{
+"from":"grimer",
+"at":"muk"
+},
+"shellder":{
+"to":["cloyster"],
+"say":[["Shellder evolves into Cloyster with a Water Stone.","Kokiyas évolue en Crustabri avec une Pierre Eau."]],
+"at":"shellder"
+},
+"cloyster":{
+"from":"shellder",
+"at":"cloyster"
+},
+"gastly":{
+"to":["haunter"],
+"say":[["Gastly evolves into Haunter at level 25 or higher.","Fantominus évolue en Spectrum à partir du niveau 25."]],
+"at":"gastly"
+},
+"haunter":{
+"from":"gastly",
+"to":["gengar"],
+"say":[["Haunter evolves into Gengar when traded, or with a Link Cable.","Spectrum évolue en Ectoplasma par échange, ou avec un Fil de Liaison."]],
+"at":"haunter"
+},
+"gengar":{
+"from":"haunter",
+"at":"gengar"
+},
+"onix":{
+"to":["steelix"],
+"say":[["Onix evolves into Steelix while it holds a Metal Coat: trade it, or use a Link Cable on it.","Onix évolue en Steelix s’il tient une Peau Métal : échange-le, ou utilise un Fil de Liaison sur lui."]],
+"at":"onix"
+},
+"drowzee":{
+"to":["hypno"],
+"say":[["Drowzee evolves into Hypno at level 26 or higher.","Soporifik évolue en Hypnomade à partir du niveau 26."]],
+"at":"drowzee"
+},
+"hypno":{
+"from":"drowzee",
+"at":"hypno"
+},
+"krabby":{
+"to":["kingler"],
+"say":[["Krabby evolves into Kingler at level 28 or higher.","Krabby évolue en Krabboss à partir du niveau 28."]],
+"at":"krabby"
+},
+"kingler":{
+"from":"krabby",
+"at":"kingler"
+},
+"voltorb":{
+"to":["electrode"],
+"say":[["Voltorb evolves into Electrode at level 30 or higher.","Voltorbe évolue en Électrode à partir du niveau 30."],["Hisuian Voltorb evolves into Hisuian Electrode with a Leaf Stone.","Voltorbe de Hisui évolue en Électrode de Hisui avec une Pierre Plante."]],
+"at":"voltorb"
+},
+"electrode":{
+"from":"voltorb",
+"at":"electrode"
+},
+"exeggcute":{
+"to":["exeggutor"],
+"say":[["Exeggcute evolves into Exeggutor with a Leaf Stone.","Noeunoeuf évolue en Noadkoko avec une Pierre Plante."],["Exeggcute evolves into Alolan Exeggutor with a Leaf Stone, in one of these biomes: Beach or Snowy Beach.","Noeunoeuf évolue en Noadkoko d’Alola avec une Pierre Plante, dans un de ces biomes : Plage ou Plage enneigée."],["Exeggcute with the Alola bias evolves into Exeggutor with a Leaf Stone, in one of these biomes: Bamboo Jungle, Jungle, Savanna, Savanna Plateau, Sparse Jungle or Windswept Savanna.","Noeunoeuf à l’aspect d’Alola évolue en Noadkoko avec une Pierre Plante, dans un de ces biomes : Jungle, Jungle clairsemée, Jungle de bambous, Plateau de savane, Savane ou Savane venteuse."],["Exeggcute with the Alola bias evolves into Alolan Exeggutor with a Leaf Stone.","Noeunoeuf à l’aspect d’Alola évolue en Noadkoko d’Alola avec une Pierre Plante."]],
+"at":"exeggcute"
+},
+"exeggutor":{
+"from":"exeggcute",
+"at":"exeggutor"
+},
+"cubone":{
+"to":["marowak"],
+"say":[["Cubone evolves into Marowak at level 28 or higher.","Osselait évolue en Ossatueur à partir du niveau 28."],["Cubone evolves into Alolan Marowak at level 28 or higher, in the Nether.","Osselait évolue en Ossatueur d’Alola à partir du niveau 28, dans le Nether."],["Cubone with the Alola bias evolves into Marowak at level 28 or higher, in one of these biomes: Badlands, Beach, Desert, Eroded Badlands or Wooded Badlands.","Osselait à l’aspect d’Alola évolue en Ossatueur à partir du niveau 28, dans un de ces biomes : Badlands, Badlands boisées, Badlands érodées, Désert ou Plage."],["Cubone with the Alola bias evolves into Alolan Marowak at night, at level 28 or higher.","Osselait à l’aspect d’Alola évolue en Ossatueur d’Alola la nuit, à partir du niveau 28."]],
+"more":[["Cubone evolves into Alolan Marowak at night, at level 28 or higher, in a volcano added by another mod.","Osselait évolue en Ossatueur d’Alola la nuit, à partir du niveau 28, dans un volcan ajouté par un autre mod."],["Cubone with the Alola bias evolves into Alolan Marowak at level 28 or higher, in the Nether.","Osselait à l’aspect d’Alola évolue en Ossatueur d’Alola à partir du niveau 28, dans le Nether."]],
+"at":"cubone"
+},
+"marowak":{
+"from":"cubone",
+"at":"marowak"
+},
+"hitmonlee":{
+"from":"tyrogue",
+"at":"hitmonlee"
+},
+"hitmonchan":{
+"from":"tyrogue",
+"at":"hitmonchan"
+},
+"lickitung":{
+"to":["lickilicky"],
+"say":[["Lickitung evolves into Lickilicky once Rollout is one of its four moves (learned at level 6).","Excelangue évolue en Coudlangue dès que Roulade fait partie de ses quatre capacités (il l’apprend au niveau 6)."]],
+"at":"lickitung"
+},
+"koffing":{
+"to":["weezing"],
+"say":[["Koffing evolves into Weezing at level 35 or higher.","Smogo évolue en Smogogo à partir du niveau 35."],["Koffing evolves into Galarian Weezing at level 35 or higher, in one of these biomes: Dark Forest or Deep Dark.","Smogo évolue en Smogogo de Galar à partir du niveau 35, dans un de ces biomes : Abîmes ou Forêt sombre."],["Koffing with the Galar bias evolves into Weezing at level 35 or higher, in one of these biomes: Meadow, Plains or Sunflower Plains.","Smogo à l’aspect de Galar évolue en Smogogo à partir du niveau 35, dans un de ces biomes : Plaines, Plaines de tournesols ou Prairie."],["Koffing with the Galar bias evolves into Galarian Weezing at level 35 or higher.","Smogo à l’aspect de Galar évolue en Smogogo de Galar à partir du niveau 35."]],
+"at":"koffing"
+},
+"weezing":{
+"from":"koffing",
+"at":"weezing"
+},
+"rhyhorn":{
+"to":["rhydon"],
+"say":[["Rhyhorn evolves into Rhydon at level 42 or higher.","Rhinocorne évolue en Rhinoféros à partir du niveau 42."]],
+"at":"rhyhorn"
+},
+"rhydon":{
+"from":"rhyhorn",
+"to":["rhyperior"],
+"say":[["Rhydon evolves into Rhyperior while it holds a Protector: trade it, or use a Link Cable on it.","Rhinoféros évolue en Rhinastoc s’il tient un Protecteur : échange-le, ou utilise un Fil de Liaison sur lui."]],
+"at":"rhydon"
+},
+"chansey":{
+"from":"happiny",
+"to":["blissey"],
+"say":[["Chansey evolves into Blissey once it has 160 friendship.","Leveinard évolue en Leuphorie dès qu’il a 160 d’amitié."]],
+"at":"chansey"
+},
+"tangela":{
+"to":["tangrowth"],
+"say":[["Tangela evolves into Tangrowth once Ancient Power is one of its four moves (learned at level 24).","Saquedeneu évolue en Bouldeneu dès que Pouvoir Antique fait partie de ses quatre capacités (il l’apprend au niveau 24)."]],
+"at":"tangela"
+},
+"kangaskhan":{
+"at":"kangaskhan"
+},
+"horsea":{
+"to":["seadra"],
+"say":[["Horsea evolves into Seadra at level 32 or higher.","Hypotrempe évolue en Hypocéan à partir du niveau 32."]],
+"at":"horsea"
+},
+"seadra":{
+"from":"horsea",
+"to":["kingdra"],
+"say":[["Seadra evolves into Kingdra while it holds a Dragon Scale: trade it, or use a Link Cable on it.","Hypocéan évolue en Hyporoi s’il tient une Écaille Draco : échange-le, ou utilise un Fil de Liaison sur lui."]],
+"at":"seadra"
+},
+"goldeen":{
+"to":["seaking"],
+"say":[["Goldeen evolves into Seaking at level 33 or higher.","Poissirène évolue en Poissoroy à partir du niveau 33."]],
+"at":"goldeen"
+},
+"seaking":{
+"from":"goldeen",
+"at":"seaking"
+},
+"staryu":{
+"to":["starmie"],
+"say":[["Staryu evolves into Starmie with a Water Stone.","Stari évolue en Staross avec une Pierre Eau."]],
+"at":"staryu"
+},
+"starmie":{
+"from":"staryu",
+"at":"starmie"
+},
+"mrmime":{
+"from":"mimejr",
+"to":["mrrime"],
+"say":[["Mr. Mime only evolves in its Galarian form.","M. Mime n’évolue que sous sa forme de Galar."],["Galarian Mr. Mime evolves into Mr. Rime at level 42 or higher.","M. Mime de Galar évolue en M. Glaquette à partir du niveau 42."]],
+"at":"mr-mime"
+},
+"scyther":{
+"to":["scizor","kleavor"],
+"say":[["Scyther evolves into Scizor while it holds a Metal Coat: trade it, or use a Link Cable on it.","Insécateur évolue en Cizayox s’il tient une Peau Métal : échange-le, ou utilise un Fil de Liaison sur lui."],["Scyther evolves into Kleavor with a Black Augurite.","Insécateur évolue en Hachécateur avec une Obsidienne (Black Augurite, pas le bloc de Minecraft)."]],
+"at":"scyther"
+},
+"jynx":{
+"from":"smoochum",
+"at":"jynx"
+},
+"electabuzz":{
+"from":"elekid",
+"to":["electivire"],
+"say":[["Electabuzz evolves into Electivire while it holds an Electirizer: trade it, or use a Link Cable on it.","Élektek évolue en Élekable s’il tient un Électriseur : échange-le, ou utilise un Fil de Liaison sur lui."]],
+"at":"electabuzz"
+},
+"magmar":{
+"from":"magby",
+"to":["magmortar"],
+"say":[["Magmar evolves into Magmortar while it holds a Magmarizer: trade it, or use a Link Cable on it.","Magmar évolue en Maganon s’il tient un Magmariseur : échange-le, ou utilise un Fil de Liaison sur lui."]],
+"at":"magmar"
+},
+"pinsir":{
+"at":"pinsir"
+},
+"tauros":{
+"at":"tauros"
+},
+"magikarp":{
+"to":["gyarados"],
+"say":[["Magikarp evolves into Gyarados at level 20 or higher.","Magicarpe évolue en Léviator à partir du niveau 20."]],
+"at":"magikarp"
+},
+"gyarados":{
+"from":"magikarp",
+"at":"gyarados"
+},
+"lapras":{
+"at":"lapras"
+},
+"ditto":{
+"at":"ditto"
+},
+"eevee":{
+"to":["vaporeon","jolteon","flareon","espeon","umbreon","leafeon","glaceon","sylveon"],
+"say":[["Eevee evolves into Vaporeon with a Water Stone.","Évoli évolue en Aquali avec une Pierre Eau."],["Eevee evolves into Jolteon with a Thunder Stone.","Évoli évolue en Voltali avec une Pierre Foudre."],["Eevee evolves into Flareon with a Fire Stone.","Évoli évolue en Pyroli avec une Pierre Feu."],["Eevee evolves into Espeon during the day, once it has 160 friendship.","Évoli évolue en Mentali le jour, dès qu’il a 160 d’amitié."],["Eevee evolves into Umbreon at night, once it has 160 friendship.","Évoli évolue en Noctali la nuit, dès qu’il a 160 d’amitié."],["Eevee evolves into Leafeon with a Leaf Stone.","Évoli évolue en Phyllali avec une Pierre Plante."],["Eevee evolves into Glaceon with an Ice Stone.","Évoli évolue en Givrali avec une Pierre Glace."],["Eevee evolves into Sylveon once it has 160 friendship and a Fairy-type move among its four moves.","Évoli évolue en Nymphali dès qu’il a 160 d’amitié et une attaque Fée parmi ses quatre capacités."]],
+"at":"eevee"
+},
+"vaporeon":{
+"from":"eevee",
+"at":"vaporeon"
+},
+"jolteon":{
+"from":"eevee",
+"at":"jolteon"
+},
+"flareon":{
+"from":"eevee",
+"at":"flareon"
+},
+"porygon":{
+"to":["porygon2"],
+"say":[["Porygon evolves into Porygon2 while it holds an Upgrade: trade it, or use a Link Cable on it.","Porygon évolue en Porygon2 s’il tient un Améliorator : échange-le, ou utilise un Fil de Liaison sur lui."]],
+"at":"porygon"
+},
+"omanyte":{
+"to":["omastar"],
+"say":[["Omanyte evolves into Omastar at level 40 or higher.","Amonita évolue en Amonistar à partir du niveau 40."]],
+"at":"omanyte"
+},
+"omastar":{
+"from":"omanyte",
+"at":"omastar"
+},
+"kabuto":{
+"to":["kabutops"],
+"say":[["Kabuto evolves into Kabutops at level 40 or higher.","Kabuto évolue en Kabutops à partir du niveau 40."]],
+"at":"kabuto"
+},
+"kabutops":{
+"from":"kabuto",
+"at":"kabutops"
+},
+"aerodactyl":{
+"at":"aerodactyl"
+},
+"snorlax":{
+"from":"munchlax",
+"at":"snorlax"
+},
+"articuno":{
+"at":"articuno"
+},
+"zapdos":{
+"at":"zapdos"
+},
+"moltres":{
+"at":"moltres"
+},
+"dratini":{
+"to":["dragonair"],
+"say":[["Dratini evolves into Dragonair at level 30 or higher.","Minidraco évolue en Draco à partir du niveau 30."]],
+"at":"dratini"
+},
+"dragonair":{
+"from":"dratini",
+"to":["dragonite"],
+"say":[["Dragonair evolves into Dragonite at level 55 or higher.","Draco évolue en Dracolosse à partir du niveau 55."]],
+"at":"dragonair"
+},
+"dragonite":{
+"from":"dragonair",
+"at":"dragonite"
+},
+"mewtwo":{
+"at":"mewtwo"
+},
+"mew":{
+"at":"mew"
+},
+"chikorita":{
+"to":["bayleef"],
+"say":[["Chikorita evolves into Bayleef at level 16 or higher.","Germignon évolue en Macronium à partir du niveau 16."]],
+"at":"chikorita"
+},
+"bayleef":{
+"from":"chikorita",
+"to":["meganium"],
+"say":[["Bayleef evolves into Meganium at level 32 or higher.","Macronium évolue en Méganium à partir du niveau 32."]],
+"at":"bayleef"
+},
+"meganium":{
+"from":"bayleef",
+"at":"meganium"
+},
+"cyndaquil":{
+"to":["quilava"],
+"say":[["Cyndaquil evolves into Quilava at level 14 or higher.","Héricendre évolue en Feurisson à partir du niveau 14."]],
+"more":[["Cyndaquil with the Hisui bias evolves into Quilava at level 14 or higher.","Héricendre à l’aspect de Hisui évolue en Feurisson à partir du niveau 14."]],
+"at":"cyndaquil"
+},
+"quilava":{
+"from":"cyndaquil",
+"to":["typhlosion"],
+"say":[["Quilava evolves into Typhlosion at level 36 or higher.","Feurisson évolue en Typhlosion à partir du niveau 36."],["Quilava evolves into Hisuian Typhlosion at level 36 or higher, in one of these biomes: Crimson Forest, Grove, Old Growth Pine Taiga, Old Growth Spruce Taiga, Snowy Taiga or Taiga.","Feurisson évolue en Typhlosion de Hisui à partir du niveau 36, dans un de ces biomes : Bosquet, Forêt carmin, Taïga, Taïga ancienne de pins, Taïga ancienne de sapins ou Taïga enneigée."],["Quilava with the Hisui bias evolves into Typhlosion at level 36 or higher, in one of these biomes: Birch Forest, Cherry Grove, Dark Forest, Flower Forest, Forest, Meadow, Old Growth Birch Forest, Plains or Sunflower Plains.","Feurisson à l’aspect de Hisui évolue en Typhlosion à partir du niveau 36, dans un de ces biomes : Bosquet de cerisiers, Forêt, Forêt ancienne de bouleaux, Forêt de bouleaux, Forêt fleurie, Forêt sombre, Plaines, Plaines de tournesols ou Prairie."],["Quilava with the Hisui bias evolves into Hisuian Typhlosion at level 36 or higher.","Feurisson à l’aspect de Hisui évolue en Typhlosion de Hisui à partir du niveau 36."]],
+"at":"quilava"
+},
+"typhlosion":{
+"from":"quilava",
+"at":"typhlosion"
+},
+"totodile":{
+"to":["croconaw"],
+"say":[["Totodile evolves into Croconaw at level 18 or higher.","Kaiminus évolue en Crocrodil à partir du niveau 18."]],
+"at":"totodile"
+},
+"croconaw":{
+"from":"totodile",
+"to":["feraligatr"],
+"say":[["Croconaw evolves into Feraligatr at level 30 or higher.","Crocrodil évolue en Aligatueur à partir du niveau 30."]],
+"at":"croconaw"
+},
+"feraligatr":{
+"from":"croconaw",
+"at":"feraligatr"
+},
+"sentret":{
+"to":["furret"],
+"say":[["Sentret evolves into Furret at level 15 or higher.","Fouinette évolue en Fouinar à partir du niveau 15."]],
+"at":"sentret"
+},
+"furret":{
+"from":"sentret",
+"at":"furret"
+},
+"hoothoot":{
+"to":["noctowl"],
+"say":[["Hoothoot evolves into Noctowl at level 20 or higher.","Hoothoot évolue en Noarfang à partir du niveau 20."]],
+"at":"hoothoot"
+},
+"noctowl":{
+"from":"hoothoot",
+"at":"noctowl"
+},
+"ledyba":{
+"to":["ledian"],
+"say":[["Ledyba evolves into Ledian at level 18 or higher.","Coxy évolue en Coxyclaque à partir du niveau 18."]],
+"at":"ledyba"
+},
+"ledian":{
+"from":"ledyba",
+"at":"ledian"
+},
+"spinarak":{
+"to":["ariados"],
+"say":[["Spinarak evolves into Ariados at level 22 or higher.","Mimigal évolue en Migalos à partir du niveau 22."]],
+"at":"spinarak"
+},
+"ariados":{
+"from":"spinarak",
+"at":"ariados"
+},
+"crobat":{
+"from":"golbat",
+"at":"crobat"
+},
+"chinchou":{
+"to":["lanturn"],
+"say":[["Chinchou evolves into Lanturn at level 27 or higher.","Loupio évolue en Lanturn à partir du niveau 27."]],
+"at":"chinchou"
+},
+"lanturn":{
+"from":"chinchou",
+"at":"lanturn"
+},
+"pichu":{
+"to":["pikachu"],
+"say":[["Pichu evolves into Pikachu once it has 160 friendship.","Pichu évolue en Pikachu dès qu’il a 160 d’amitié."]],
+"more":[["Pichu with the Alola bias evolves into Pikachu once it has 160 friendship.","Pichu à l’aspect d’Alola évolue en Pikachu dès qu’il a 160 d’amitié."]],
+"at":"pichu"
+},
+"cleffa":{
+"to":["clefairy"],
+"say":[["Cleffa evolves into Clefairy once it has 160 friendship.","Mélo évolue en Mélofée dès qu’il a 160 d’amitié."]],
+"at":"cleffa"
+},
+"igglybuff":{
+"to":["jigglypuff"],
+"say":[["Igglybuff evolves into Jigglypuff once it has 160 friendship.","Toudoudou évolue en Rondoudou dès qu’il a 160 d’amitié."]],
+"at":"igglybuff"
+},
+"togepi":{
+"to":["togetic"],
+"say":[["Togepi evolves into Togetic once it has 160 friendship.","Togepi évolue en Togetic dès qu’il a 160 d’amitié."]],
+"at":"togepi"
+},
+"togetic":{
+"from":"togepi",
+"to":["togekiss"],
+"say":[["Togetic evolves into Togekiss with a Shiny Stone.","Togetic évolue en Togekiss avec une Pierre Éclat."]],
+"at":"togetic"
+},
+"natu":{
+"to":["xatu"],
+"say":[["Natu evolves into Xatu at level 25 or higher.","Natu évolue en Xatu à partir du niveau 25."]],
+"at":"natu"
+},
+"xatu":{
+"from":"natu",
+"at":"xatu"
+},
+"mareep":{
+"to":["flaaffy"],
+"say":[["Mareep evolves into Flaaffy at level 15 or higher.","Wattouat évolue en Lainergie à partir du niveau 15."]],
+"at":"mareep"
+},
+"flaaffy":{
+"from":"mareep",
+"to":["ampharos"],
+"say":[["Flaaffy evolves into Ampharos at level 30 or higher.","Lainergie évolue en Pharamp à partir du niveau 30."]],
+"at":"flaaffy"
+},
+"ampharos":{
+"from":"flaaffy",
+"at":"ampharos"
+},
+"bellossom":{
+"from":"gloom",
+"at":"bellossom"
+},
+"marill":{
+"from":"azurill",
+"to":["azumarill"],
+"say":[["Marill evolves into Azumarill at level 18 or higher.","Marill évolue en Azumarill à partir du niveau 18."]],
+"at":"marill"
+},
+"azumarill":{
+"from":"marill",
+"at":"azumarill"
+},
+"sudowoodo":{
+"from":"bonsly",
+"at":"sudowoodo"
+},
+"politoed":{
+"from":"poliwhirl",
+"at":"politoed"
+},
+"hoppip":{
+"to":["skiploom"],
+"say":[["Hoppip evolves into Skiploom at level 18 or higher.","Granivol évolue en Floravol à partir du niveau 18."]],
+"at":"hoppip"
+},
+"skiploom":{
+"from":"hoppip",
+"to":["jumpluff"],
+"say":[["Skiploom evolves into Jumpluff at level 27 or higher.","Floravol évolue en Cotovol à partir du niveau 27."]],
+"at":"skiploom"
+},
+"jumpluff":{
+"from":"skiploom",
+"at":"jumpluff"
+},
+"aipom":{
+"to":["ambipom"],
+"say":[["Aipom evolves into Ambipom once Double Hit is one of its four moves (learned at level 32).","Capumain évolue en Capidextre dès que Coup Double fait partie de ses quatre capacités (il l’apprend au niveau 32)."]],
+"at":"aipom"
+},
+"sunkern":{
+"to":["sunflora"],
+"say":[["Sunkern evolves into Sunflora with a Sun Stone.","Tournegrin évolue en Héliatronc avec une Pierre Soleil."]],
+"at":"sunkern"
+},
+"sunflora":{
+"from":"sunkern",
+"at":"sunflora"
+},
+"yanma":{
+"to":["yanmega"],
+"say":[["Yanma evolves into Yanmega once Ancient Power is one of its four moves (learned at level 33).","Yanma évolue en Yanmega dès que Pouvoir Antique fait partie de ses quatre capacités (il l’apprend au niveau 33)."]],
+"at":"yanma"
+},
+"wooper":{
+"to":["quagsire","clodsire"],
+"say":[["Wooper evolves into Quagsire at level 20 or higher.","Axoloto évolue en Maraiste à partir du niveau 20."],["Paldean Wooper evolves into Clodsire at level 20 or higher.","Axoloto de Paldea évolue en Terraiste à partir du niveau 20."]],
+"at":"wooper"
+},
+"quagsire":{
+"from":"wooper",
+"at":"quagsire"
+},
+"espeon":{
+"from":"eevee",
+"at":"espeon"
+},
+"umbreon":{
+"from":"eevee",
+"at":"umbreon"
+},
+"murkrow":{
+"to":["honchkrow"],
+"say":[["Murkrow evolves into Honchkrow with a Dusk Stone.","Cornèbre évolue en Corboss avec une Pierre Nuit."]],
+"at":"murkrow"
+},
+"slowking":{
+"from":"slowpoke",
+"at":"slowking"
+},
+"misdreavus":{
+"to":["mismagius"],
+"say":[["Misdreavus evolves into Mismagius with a Dusk Stone.","Feuforêve évolue en Magirêve avec une Pierre Nuit."]],
+"at":"misdreavus"
+},
+"unown":{
+"at":"unown"
+},
+"wobbuffet":{
+"from":"wynaut",
+"at":"wobbuffet"
+},
+"girafarig":{
+"to":["farigiraf"],
+"say":[["Girafarig evolves into Farigiraf once Twin Beam is one of its four moves (learned at level 32).","Girafarig évolue en Farigiraf dès que Double Laser fait partie de ses quatre capacités (il l’apprend au niveau 32)."]],
+"at":"girafarig"
+},
+"pineco":{
+"to":["forretress"],
+"say":[["Pineco evolves into Forretress at level 31 or higher.","Pomdepik évolue en Foretress à partir du niveau 31."]],
+"at":"pineco"
+},
+"forretress":{
+"from":"pineco",
+"at":"forretress"
+},
+"dunsparce":{
+"to":["dudunsparce"],
+"say":[["Dunsparce evolves into Dudunsparce once Hyper Drill is one of its four moves (learned at level 32).","Insolourdo évolue en Deusolourdo dès qu’Hyperceuse fait partie de ses quatre capacités (il l’apprend au niveau 32)."]],
+"at":"dunsparce"
+},
+"gligar":{
+"to":["gliscor"],
+"say":[["Gligar evolves into Gliscor at night, while it holds a Razor Fang.","Scorplane évolue en Scorvol la nuit, s’il tient un Croc Rasoir."]],
+"at":"gligar"
+},
+"steelix":{
+"from":"onix",
+"at":"steelix"
+},
+"snubbull":{
+"to":["granbull"],
+"say":[["Snubbull evolves into Granbull at level 23 or higher.","Snubbull évolue en Granbull à partir du niveau 23."]],
+"at":"snubbull"
+},
+"granbull":{
+"from":"snubbull",
+"at":"granbull"
+},
+"qwilfish":{
+"to":["overqwil"],
+"say":[["Qwilfish only evolves in its Hisuian form.","Qwilfish n’évolue que sous sa forme de Hisui."],["Hisuian Qwilfish evolves into Overqwil once Barb Barrage is one of its four moves (learned at level 28).","Qwilfish de Hisui évolue en Qwilpik dès que Multitoxik fait partie de ses quatre capacités (il l’apprend au niveau 28)."]],
+"at":"qwilfish"
+},
+"scizor":{
+"from":"scyther",
+"at":"scizor"
+},
+"shuckle":{
+"at":"shuckle"
+},
+"heracross":{
+"at":"heracross"
+},
+"sneasel":{
+"to":["weavile","sneasler"],
+"say":[["Sneasel evolves into Weavile at night, while it holds a Razor Claw.","Farfuret évolue en Dimoret la nuit, s’il tient une Griffe Rasoir."],["Hisuian Sneasel evolves into Sneasler during the day, while it holds a Razor Claw.","Farfuret de Hisui évolue en Farfurex le jour, s’il tient une Griffe Rasoir."]],
+"at":"sneasel"
+},
+"teddiursa":{
+"to":["ursaring"],
+"say":[["Teddiursa evolves into Ursaring at level 30 or higher.","Teddiursa évolue en Ursaring à partir du niveau 30."]],
+"at":"teddiursa"
+},
+"ursaring":{
+"from":"teddiursa",
+"to":["ursaluna"],
+"say":[["Ursaring evolves into Ursaluna with a Peat Block, on a full moon night.","Ursaring évolue en Ursaking avec un Bloc de Tourbe, une nuit de pleine lune."]],
+"at":"ursaring"
+},
+"slugma":{
+"to":["magcargo"],
+"say":[["Slugma evolves into Magcargo at level 38 or higher.","Limagma évolue en Volcaropod à partir du niveau 38."]],
+"at":"slugma"
+},
+"magcargo":{
+"from":"slugma",
+"at":"magcargo"
+},
+"swinub":{
+"to":["piloswine"],
+"say":[["Swinub evolves into Piloswine at level 33 or higher.","Marcacrin évolue en Cochignon à partir du niveau 33."]],
+"at":"swinub"
+},
+"piloswine":{
+"from":"swinub",
+"to":["mamoswine"],
+"say":[["Piloswine evolves into Mamoswine once Ancient Power is one of its four moves (learned at level 1).","Cochignon évolue en Mammochon dès que Pouvoir Antique fait partie de ses quatre capacités (il l’apprend dès le niveau 1)."]],
+"at":"piloswine"
+},
+"corsola":{
+"to":["cursola"],
+"say":[["Corsola only evolves in its Galarian form.","Corayon n’évolue que sous sa forme de Galar."],["Galarian Corsola evolves into Cursola at level 38 or higher.","Corayon de Galar évolue en Corayôme à partir du niveau 38."]],
+"at":"corsola"
+},
+"remoraid":{
+"to":["octillery"],
+"say":[["Remoraid evolves into Octillery at level 25 or higher.","Rémoraid évolue en Octillery à partir du niveau 25."]],
+"at":"remoraid"
+},
+"octillery":{
+"from":"remoraid",
+"at":"octillery"
+},
+"delibird":{
+"at":"delibird"
+},
+"mantine":{
+"from":"mantyke",
+"at":"mantine"
+},
+"skarmory":{
+"at":"skarmory"
+},
+"houndour":{
+"to":["houndoom"],
+"say":[["Houndour evolves into Houndoom at level 24 or higher.","Malosse évolue en Démolosse à partir du niveau 24."]],
+"at":"houndour"
+},
+"houndoom":{
+"from":"houndour",
+"at":"houndoom"
+},
+"kingdra":{
+"from":"seadra",
+"at":"kingdra"
+},
+"phanpy":{
+"to":["donphan"],
+"say":[["Phanpy evolves into Donphan at level 25 or higher.","Phanpy évolue en Donphan à partir du niveau 25."]],
+"at":"phanpy"
+},
+"donphan":{
+"from":"phanpy",
+"at":"donphan"
+},
+"porygon2":{
+"from":"porygon",
+"to":["porygonz"],
+"say":[["Porygon2 evolves into Porygon-Z while it holds a Dubious Disc: trade it, or use a Link Cable on it.","Porygon2 évolue en Porygon-Z s’il tient un CD Douteux : échange-le, ou utilise un Fil de Liaison sur lui."]],
+"at":"porygon2"
+},
+"stantler":{
+"to":["wyrdeer"],
+"say":[["Stantler evolves into Wyrdeer once Psyshield Bash is one of its four moves (learned at level 21).","Cerfrousse évolue en Cerbyllin dès que Sprint Bouclier fait partie de ses quatre capacités (il l’apprend au niveau 21)."]],
+"at":"stantler"
+},
+"smeargle":{
+"at":"smeargle"
+},
+"tyrogue":{
+"to":["hitmonchan","hitmonlee","hitmontop"],
+"say":[["Tyrogue evolves into Hitmonchan at level 20 or higher, if its Defense is higher than its Attack.","Debugant évolue en Tygnon à partir du niveau 20, si sa Défense dépasse son Attaque."],["Tyrogue evolves into Hitmonlee at level 20 or higher, if its Attack is higher than its Defense.","Debugant évolue en Kicklee à partir du niveau 20, si son Attaque dépasse sa Défense."],["Tyrogue evolves into Hitmontop at level 20 or higher, if its Attack and Defense are equal.","Debugant évolue en Kapoera à partir du niveau 20, si son Attaque et sa Défense sont égales."]],
+"at":"tyrogue"
+},
+"hitmontop":{
+"from":"tyrogue",
+"at":"hitmontop"
+},
+"smoochum":{
+"to":["jynx"],
+"say":[["Smoochum evolves into Jynx at level 30 or higher.","Lippouti évolue en Lippoutou à partir du niveau 30."]],
+"at":"smoochum"
+},
+"elekid":{
+"to":["electabuzz"],
+"say":[["Elekid evolves into Electabuzz at level 30 or higher.","Élekid évolue en Élektek à partir du niveau 30."]],
+"at":"elekid"
+},
+"magby":{
+"to":["magmar"],
+"say":[["Magby evolves into Magmar at level 30 or higher.","Magby évolue en Magmar à partir du niveau 30."]],
+"at":"magby"
+},
+"miltank":{
+"at":"miltank"
+},
+"blissey":{
+"from":"chansey",
+"at":"blissey"
+},
+"raikou":{
+"at":"raikou"
+},
+"entei":{
+"at":"entei"
+},
+"suicune":{
+"at":"suicune"
+},
+"larvitar":{
+"to":["pupitar"],
+"say":[["Larvitar evolves into Pupitar at level 30 or higher.","Embrylex évolue en Ymphect à partir du niveau 30."]],
+"at":"larvitar"
+},
+"pupitar":{
+"from":"larvitar",
+"to":["tyranitar"],
+"say":[["Pupitar evolves into Tyranitar at level 55 or higher.","Ymphect évolue en Tyranocif à partir du niveau 55."]],
+"at":"pupitar"
+},
+"tyranitar":{
+"from":"pupitar",
+"at":"tyranitar"
+},
+"lugia":{
+"at":"lugia"
+},
+"hooh":{
+"at":"ho-oh"
+},
+"celebi":{
+"at":"celebi"
+},
+"treecko":{
+"to":["grovyle"],
+"say":[["Treecko evolves into Grovyle at level 16 or higher.","Arcko évolue en Massko à partir du niveau 16."]],
+"at":"treecko"
+},
+"grovyle":{
+"from":"treecko",
+"to":["sceptile"],
+"say":[["Grovyle evolves into Sceptile at level 36 or higher.","Massko évolue en Jungko à partir du niveau 36."]],
+"at":"grovyle"
+},
+"sceptile":{
+"from":"grovyle",
+"at":"sceptile"
+},
+"torchic":{
+"to":["combusken"],
+"say":[["Torchic evolves into Combusken at level 16 or higher.","Poussifeu évolue en Galifeu à partir du niveau 16."]],
+"at":"torchic"
+},
+"combusken":{
+"from":"torchic",
+"to":["blaziken"],
+"say":[["Combusken evolves into Blaziken at level 36 or higher.","Galifeu évolue en Braségali à partir du niveau 36."]],
+"at":"combusken"
+},
+"blaziken":{
+"from":"combusken",
+"at":"blaziken"
+},
+"mudkip":{
+"to":["marshtomp"],
+"say":[["Mudkip evolves into Marshtomp at level 16 or higher.","Gobou évolue en Flobio à partir du niveau 16."]],
+"at":"mudkip"
+},
+"marshtomp":{
+"from":"mudkip",
+"to":["swampert"],
+"say":[["Marshtomp evolves into Swampert at level 36 or higher.","Flobio évolue en Laggron à partir du niveau 36."]],
+"at":"marshtomp"
+},
+"swampert":{
+"from":"marshtomp",
+"at":"swampert"
+},
+"poochyena":{
+"to":["mightyena"],
+"say":[["Poochyena evolves into Mightyena at level 18 or higher.","Medhyèna évolue en Grahyèna à partir du niveau 18."]],
+"at":"poochyena"
+},
+"mightyena":{
+"from":"poochyena",
+"at":"mightyena"
+},
+"zigzagoon":{
+"to":["linoone"],
+"say":[["Zigzagoon evolves into Linoone at level 20 or higher.","Zigzaton évolue en Linéon à partir du niveau 20."],["Galarian Zigzagoon evolves into Galarian Linoone at level 20 or higher.","Zigzaton de Galar évolue en Linéon de Galar à partir du niveau 20."]],
+"at":"zigzagoon"
+},
+"linoone":{
+"from":"zigzagoon",
+"to":["obstagoon"],
+"say":[["Linoone only evolves in its Galarian form.","Linéon n’évolue que sous sa forme de Galar."],["Galarian Linoone evolves into Obstagoon at night, at level 35 or higher.","Linéon de Galar évolue en Ixon la nuit, à partir du niveau 35."]],
+"at":"linoone"
+},
+"wurmple":{
+"to":["silcoon","cascoon"],
+"say":[["Wurmple evolves into Silcoon or Cascoon at level 7 or higher. Which one is decided when it is born.","Chenipotte évolue en Armulys ou en Blindalys à partir du niveau 7. Un tirage fait à sa naissance décide lequel."]],
+"more":[["Wurmple evolves into Silcoon at level 7 or higher, decided when it is born.","Chenipotte évolue en Armulys à partir du niveau 7, selon un tirage fait à sa naissance."],["Wurmple evolves into Cascoon at level 7 or higher, decided when it is born.","Chenipotte évolue en Blindalys à partir du niveau 7, selon un tirage fait à sa naissance."]],
+"at":"wurmple"
+},
+"silcoon":{
+"from":"wurmple",
+"to":["beautifly"],
+"say":[["Silcoon evolves into Beautifly at level 10 or higher.","Armulys évolue en Charmillon à partir du niveau 10."]],
+"at":"silcoon"
+},
+"beautifly":{
+"from":"silcoon",
+"at":"beautifly"
+},
+"cascoon":{
+"from":"wurmple",
+"to":["dustox"],
+"say":[["Cascoon evolves into Dustox at level 10 or higher.","Blindalys évolue en Papinox à partir du niveau 10."]],
+"at":"cascoon"
+},
+"dustox":{
+"from":"cascoon",
+"at":"dustox"
+},
+"lotad":{
+"to":["lombre"],
+"say":[["Lotad evolves into Lombre at level 14 or higher.","Nénupiot évolue en Lombre à partir du niveau 14."]],
+"at":"lotad"
+},
+"lombre":{
+"from":"lotad",
+"to":["ludicolo"],
+"say":[["Lombre evolves into Ludicolo with a Water Stone.","Lombre évolue en Ludicolo avec une Pierre Eau."]],
+"at":"lombre"
+},
+"ludicolo":{
+"from":"lombre",
+"at":"ludicolo"
+},
+"seedot":{
+"to":["nuzleaf"],
+"say":[["Seedot evolves into Nuzleaf at level 14 or higher.","Grainipiot évolue en Pifeuil à partir du niveau 14."]],
+"at":"seedot"
+},
+"nuzleaf":{
+"from":"seedot",
+"to":["shiftry"],
+"say":[["Nuzleaf evolves into Shiftry with a Leaf Stone.","Pifeuil évolue en Tengalice avec une Pierre Plante."]],
+"at":"nuzleaf"
+},
+"shiftry":{
+"from":"nuzleaf",
+"at":"shiftry"
+},
+"taillow":{
+"to":["swellow"],
+"say":[["Taillow evolves into Swellow at level 22 or higher.","Nirondelle évolue en Hélédelle à partir du niveau 22."]],
+"at":"taillow"
+},
+"swellow":{
+"from":"taillow",
+"at":"swellow"
+},
+"wingull":{
+"to":["pelipper"],
+"say":[["Wingull evolves into Pelipper at level 25 or higher.","Goélise évolue en Bekipan à partir du niveau 25."]],
+"at":"wingull"
+},
+"pelipper":{
+"from":"wingull",
+"at":"pelipper"
+},
+"ralts":{
+"to":["kirlia"],
+"say":[["Ralts evolves into Kirlia at level 20 or higher.","Tarsal évolue en Kirlia à partir du niveau 20."]],
+"at":"ralts"
+},
+"kirlia":{
+"from":"ralts",
+"to":["gardevoir","gallade"],
+"say":[["Kirlia evolves into Gardevoir at level 30 or higher.","Kirlia évolue en Gardevoir à partir du niveau 30."],["Kirlia evolves into Gallade with a Dawn Stone, if it is male.","Kirlia évolue en Gallame avec une Pierre Aube, si c’est un mâle."]],
+"at":"kirlia"
+},
+"gardevoir":{
+"from":"kirlia",
+"at":"gardevoir"
+},
+"surskit":{
+"to":["masquerain"],
+"say":[["Surskit evolves into Masquerain at level 22 or higher.","Arakdo évolue en Maskadra à partir du niveau 22."]],
+"at":"surskit"
+},
+"masquerain":{
+"from":"surskit",
+"at":"masquerain"
+},
+"shroomish":{
+"to":["breloom"],
+"say":[["Shroomish evolves into Breloom at level 23 or higher.","Balignon évolue en Chapignon à partir du niveau 23."]],
+"at":"shroomish"
+},
+"breloom":{
+"from":"shroomish",
+"at":"breloom"
+},
+"slakoth":{
+"to":["vigoroth"],
+"say":[["Slakoth evolves into Vigoroth at level 18 or higher.","Parecool évolue en Vigoroth à partir du niveau 18."]],
+"at":"slakoth"
+},
+"vigoroth":{
+"from":"slakoth",
+"to":["slaking"],
+"say":[["Vigoroth evolves into Slaking at level 36 or higher.","Vigoroth évolue en Monaflèmit à partir du niveau 36."]],
+"at":"vigoroth"
+},
+"slaking":{
+"from":"vigoroth",
+"at":"slaking"
+},
+"nincada":{
+"to":["ninjask"],
+"say":[["Nincada evolves into Ninjask at level 20 or higher.","Ningale évolue en Ninjask à partir du niveau 20."],["When Nincada evolves into Ninjask, you also get Shedinja if you have a Ball in your inventory and a free slot in your party.","Quand Ningale évolue en Ninjask, tu reçois aussi Munja si tu as une Ball dans ton inventaire et une place libre dans l’équipe."]],
+"at":"nincada"
+},
+"ninjask":{
+"from":"nincada",
+"at":"ninjask"
+},
+"shedinja":{
+"from":"nincada",
+"at":"shedinja"
+},
+"whismur":{
+"to":["loudred"],
+"say":[["Whismur evolves into Loudred at level 20 or higher.","Chuchmur évolue en Ramboum à partir du niveau 20."]],
+"at":"whismur"
+},
+"loudred":{
+"from":"whismur",
+"to":["exploud"],
+"say":[["Loudred evolves into Exploud at level 40 or higher.","Ramboum évolue en Brouhabam à partir du niveau 40."]],
+"at":"loudred"
+},
+"exploud":{
+"from":"loudred",
+"at":"exploud"
+},
+"makuhita":{
+"to":["hariyama"],
+"say":[["Makuhita evolves into Hariyama at level 24 or higher.","Makuhita évolue en Hariyama à partir du niveau 24."]],
+"at":"makuhita"
+},
+"hariyama":{
+"from":"makuhita",
+"at":"hariyama"
+},
+"azurill":{
+"to":["marill"],
+"say":[["Azurill evolves into Marill once it has 160 friendship.","Azurill évolue en Marill dès qu’il a 160 d’amitié."]],
+"at":"azurill"
+},
+"nosepass":{
+"to":["probopass"],
+"say":[["Nosepass evolves into Probopass with a Thunder Stone.","Tarinor évolue en Tarinorme avec une Pierre Foudre."]],
+"at":"nosepass"
+},
+"skitty":{
+"to":["delcatty"],
+"say":[["Skitty evolves into Delcatty with a Moon Stone.","Skitty évolue en Delcatty avec une Pierre Lune."]],
+"at":"skitty"
+},
+"delcatty":{
+"from":"skitty",
+"at":"delcatty"
+},
+"sableye":{
+"at":"sableye"
+},
+"mawile":{
+"at":"mawile"
+},
+"aron":{
+"to":["lairon"],
+"say":[["Aron evolves into Lairon at level 32 or higher.","Galekid évolue en Galegon à partir du niveau 32."]],
+"at":"aron"
+},
+"lairon":{
+"from":"aron",
+"to":["aggron"],
+"say":[["Lairon evolves into Aggron at level 42 or higher.","Galegon évolue en Galeking à partir du niveau 42."]],
+"at":"lairon"
+},
+"aggron":{
+"from":"lairon",
+"at":"aggron"
+},
+"meditite":{
+"to":["medicham"],
+"say":[["Meditite evolves into Medicham at level 37 or higher.","Méditikka évolue en Charmina à partir du niveau 37."]],
+"at":"meditite"
+},
+"medicham":{
+"from":"meditite",
+"at":"medicham"
+},
+"electrike":{
+"to":["manectric"],
+"say":[["Electrike evolves into Manectric at level 26 or higher.","Dynavolt évolue en Élecsprint à partir du niveau 26."]],
+"at":"electrike"
+},
+"manectric":{
+"from":"electrike",
+"at":"manectric"
+},
+"plusle":{
+"at":"plusle"
+},
+"minun":{
+"at":"minun"
+},
+"volbeat":{
+"at":"volbeat"
+},
+"illumise":{
+"at":"illumise"
+},
+"roselia":{
+"from":"budew",
+"to":["roserade"],
+"say":[["Roselia evolves into Roserade with a Shiny Stone.","Rosélia évolue en Roserade avec une Pierre Éclat."]],
+"at":"roselia"
+},
+"gulpin":{
+"at":"gulpin"
+},
+"swalot":{
+"from":"gulpin",
+"at":"swalot"
+},
+"carvanha":{
+"to":["sharpedo"],
+"say":[["Carvanha evolves into Sharpedo at level 30 or higher.","Carvanha évolue en Sharpedo à partir du niveau 30."]],
+"at":"carvanha"
+},
+"sharpedo":{
+"from":"carvanha",
+"at":"sharpedo"
+},
+"wailmer":{
+"to":["wailord"],
+"say":[["Wailmer evolves into Wailord at level 40 or higher.","Wailmer évolue en Wailord à partir du niveau 40."]],
+"at":"wailmer"
+},
+"wailord":{
+"from":"wailmer",
+"at":"wailord"
+},
+"numel":{
+"to":["camerupt"],
+"say":[["Numel evolves into Camerupt at level 33 or higher.","Chamallot évolue en Camérupt à partir du niveau 33."]],
+"at":"numel"
+},
+"camerupt":{
+"from":"numel",
+"at":"camerupt"
+},
+"torkoal":{
+"at":"torkoal"
+},
+"spoink":{
+"to":["grumpig"],
+"say":[["Spoink evolves into Grumpig at level 32 or higher.","Spoink évolue en Groret à partir du niveau 32."]],
+"at":"spoink"
+},
+"grumpig":{
+"from":"spoink",
+"at":"grumpig"
+},
+"spinda":{
+"at":"spinda"
+},
+"trapinch":{
+"to":["vibrava"],
+"say":[["Trapinch evolves into Vibrava at level 35 or higher.","Kraknoix évolue en Vibraninf à partir du niveau 35."]],
+"at":"trapinch"
+},
+"vibrava":{
+"from":"trapinch",
+"to":["flygon"],
+"say":[["Vibrava evolves into Flygon at level 45 or higher.","Vibraninf évolue en Libégon à partir du niveau 45."]],
+"at":"vibrava"
+},
+"flygon":{
+"from":"vibrava",
+"at":"flygon"
+},
+"cacnea":{
+"to":["cacturne"],
+"say":[["Cacnea evolves into Cacturne at level 32 or higher.","Cacnea évolue en Cacturne à partir du niveau 32."]],
+"at":"cacnea"
+},
+"cacturne":{
+"from":"cacnea",
+"at":"cacturne"
+},
+"swablu":{
+"to":["altaria"],
+"say":[["Swablu evolves into Altaria at level 35 or higher.","Tylton évolue en Altaria à partir du niveau 35."]],
+"at":"swablu"
+},
+"altaria":{
+"from":"swablu",
+"at":"altaria"
+},
+"zangoose":{
+"at":"zangoose"
+},
+"seviper":{
+"at":"seviper"
+},
+"lunatone":{
+"at":"lunatone"
+},
+"solrock":{
+"at":"solrock"
+},
+"barboach":{
+"to":["whiscash"],
+"say":[["Barboach evolves into Whiscash at level 30 or higher.","Barloche évolue en Barbicha à partir du niveau 30."]],
+"at":"barboach"
+},
+"whiscash":{
+"from":"barboach",
+"at":"whiscash"
+},
+"corphish":{
+"to":["crawdaunt"],
+"say":[["Corphish evolves into Crawdaunt at level 30 or higher.","Écrapince évolue en Colhomard à partir du niveau 30."]],
+"at":"corphish"
+},
+"crawdaunt":{
+"from":"corphish",
+"at":"crawdaunt"
+},
+"baltoy":{
+"to":["claydol"],
+"say":[["Baltoy evolves into Claydol at level 36 or higher.","Balbuto évolue en Kaorine à partir du niveau 36."]],
+"at":"baltoy"
+},
+"claydol":{
+"from":"baltoy",
+"at":"claydol"
+},
+"lileep":{
+"to":["cradily"],
+"say":[["Lileep evolves into Cradily at level 40 or higher.","Lilia évolue en Vacilys à partir du niveau 40."]],
+"at":"lileep"
+},
+"cradily":{
+"from":"lileep",
+"at":"cradily"
+},
+"anorith":{
+"to":["armaldo"],
+"say":[["Anorith evolves into Armaldo at level 40 or higher.","Anorith évolue en Armaldo à partir du niveau 40."]],
+"at":"anorith"
+},
+"armaldo":{
+"from":"anorith",
+"at":"armaldo"
+},
+"feebas":{
+"to":["milotic"],
+"say":[["Feebas evolves into Milotic while it holds a Prism Scale: trade it, or use a Link Cable on it.","Barpau évolue en Milobellus s’il tient une Bel’écaille : échange-le, ou utilise un Fil de Liaison sur lui."]],
+"at":"feebas"
+},
+"milotic":{
+"from":"feebas",
+"at":"milotic"
+},
+"castform":{
+"at":"castform"
+},
+"kecleon":{
+"at":"kecleon"
+},
+"shuppet":{
+"to":["banette"],
+"say":[["Shuppet evolves into Banette at level 37 or higher.","Polichombr évolue en Branette à partir du niveau 37."]],
+"at":"shuppet"
+},
+"banette":{
+"from":"shuppet",
+"at":"banette"
+},
+"duskull":{
+"to":["dusclops"],
+"say":[["Duskull evolves into Dusclops at level 37 or higher.","Skelénox évolue en Téraclope à partir du niveau 37."]],
+"at":"duskull"
+},
+"dusclops":{
+"from":"duskull",
+"to":["dusknoir"],
+"say":[["Dusclops evolves into Dusknoir while it holds a Reaper Cloth: trade it, or use a Link Cable on it.","Téraclope évolue en Noctunoir s’il tient un Tissu Fauche : échange-le, ou utilise un Fil de Liaison sur lui."]],
+"at":"dusclops"
+},
+"tropius":{
+"at":"tropius"
+},
+"chimecho":{
+"from":"chingling",
+"at":"chimecho"
+},
+"absol":{
+"at":"absol"
+},
+"wynaut":{
+"to":["wobbuffet"],
+"say":[["Wynaut evolves into Wobbuffet at level 15 or higher.","Okéoké évolue en Qulbutoké à partir du niveau 15."]],
+"at":"wynaut"
+},
+"snorunt":{
+"to":["glalie","froslass"],
+"say":[["Snorunt evolves into Glalie at level 42 or higher.","Stalgamin évolue en Oniglali à partir du niveau 42."],["Snorunt evolves into Froslass with a Dawn Stone, if it is female.","Stalgamin évolue en Momartik avec une Pierre Aube, si c’est une femelle."]],
+"at":"snorunt"
+},
+"glalie":{
+"from":"snorunt",
+"at":"glalie"
+},
+"spheal":{
+"to":["sealeo"],
+"say":[["Spheal evolves into Sealeo at level 32 or higher.","Obalie évolue en Phogleur à partir du niveau 32."]],
+"at":"spheal"
+},
+"sealeo":{
+"from":"spheal",
+"to":["walrein"],
+"say":[["Sealeo evolves into Walrein at level 44 or higher.","Phogleur évolue en Kaimorse à partir du niveau 44."]],
+"at":"sealeo"
+},
+"walrein":{
+"from":"sealeo",
+"at":"walrein"
+},
+"clamperl":{
+"to":["huntail","gorebyss"],
+"say":[["Clamperl evolves into Huntail while it holds a Deep Sea Tooth: trade it, or use a Link Cable on it.","Coquiperl évolue en Serpang s’il tient une Dent Océan : échange-le, ou utilise un Fil de Liaison sur lui."],["Clamperl evolves into Gorebyss while it holds a Deep Sea Scale: trade it, or use a Link Cable on it.","Coquiperl évolue en Rosabyss s’il tient une Écaille Océan : échange-le, ou utilise un Fil de Liaison sur lui."]],
+"at":"clamperl"
+},
+"huntail":{
+"from":"clamperl",
+"at":"huntail"
+},
+"gorebyss":{
+"from":"clamperl",
+"at":"gorebyss"
+},
+"relicanth":{
+"at":"relicanth"
+},
+"luvdisc":{
+"at":"luvdisc"
+},
+"bagon":{
+"to":["shelgon"],
+"say":[["Bagon evolves into Shelgon at level 30 or higher.","Draby évolue en Drackhaus à partir du niveau 30."]],
+"at":"bagon"
+},
+"shelgon":{
+"from":"bagon",
+"to":["salamence"],
+"say":[["Shelgon evolves into Salamence at level 50 or higher.","Drackhaus évolue en Drattak à partir du niveau 50."]],
+"at":"shelgon"
+},
+"salamence":{
+"from":"shelgon",
+"at":"salamence"
+},
+"beldum":{
+"to":["metang"],
+"say":[["Beldum evolves into Metang at level 20 or higher.","Terhal évolue en Métang à partir du niveau 20."]],
+"at":"beldum"
+},
+"metang":{
+"from":"beldum",
+"to":["metagross"],
+"say":[["Metang evolves into Metagross at level 45 or higher.","Métang évolue en Métalosse à partir du niveau 45."]],
+"at":"metang"
+},
+"metagross":{
+"from":"metang",
+"at":"metagross"
+},
+"regirock":{
+"at":"regirock"
+},
+"regice":{
+"at":"regice"
+},
+"registeel":{
+"at":"registeel"
+},
+"latias":{
+"at":"latias"
+},
+"latios":{
+"at":"latios"
+},
+"kyogre":{
+"at":"kyogre"
+},
+"groudon":{
+"at":"groudon"
+},
+"rayquaza":{
+"at":"rayquaza"
+},
+"jirachi":{
+"at":"jirachi"
+},
+"deoxys":{
+"at":"deoxys"
+},
+"turtwig":{
+"to":["grotle"],
+"say":[["Turtwig evolves into Grotle at level 18 or higher.","Tortipouss évolue en Boskara à partir du niveau 18."]],
+"at":"turtwig"
+},
+"grotle":{
+"from":"turtwig",
+"to":["torterra"],
+"say":[["Grotle evolves into Torterra at level 32 or higher. If it holds a sapling, Torterra carries that tree.","Boskara évolue en Torterra à partir du niveau 32. S’il tient une pousse d’arbre, Torterra porte cet arbre."]],
+"more":[["Grotle evolves into Torterra at level 32 or higher.","Boskara évolue en Torterra à partir du niveau 32."],["Grotle evolves into Torterra (Oak Tree) at level 32 or higher, while it holds an Oak Sapling.","Boskara évolue en Torterra (Arbre Chêne) à partir du niveau 32, s’il tient une Pousse de chêne."],["Grotle evolves into Torterra (Swamp Tree) at level 32 or higher, while it holds a second Oak Sapling, in one of these biomes: Mangrove Swamp or Swamp.","Boskara évolue en Torterra (Arbre Marais) à partir du niveau 32, s’il tient une deuxième Pousse de chêne, dans un de ces biomes : Marais ou Marais à mangroves."],["Grotle evolves into Torterra (Birch Tree) at level 32 or higher, while it holds a Birch Sapling.","Boskara évolue en Torterra (Arbre Bouleau) à partir du niveau 32, s’il tient une Pousse de bouleau."],["Grotle evolves into Torterra (Dark Oak Tree) at level 32 or higher, while it holds a Dark Oak Sapling.","Boskara évolue en Torterra (Arbre Chêne noir) à partir du niveau 32, s’il tient une Pousse de chêne noir."],["Grotle evolves into Torterra (Acacia Tree) at level 32 or higher, while it holds an Acacia Sapling.","Boskara évolue en Torterra (Arbre Acacia) à partir du niveau 32, s’il tient une Pousse d’acacia."],["Grotle evolves into Torterra (Azalea Tree) at level 32 or higher, while it holds an Azalea.","Boskara évolue en Torterra (Arbre Azalée) à partir du niveau 32, s’il tient une Azalée."],["Grotle evolves into Torterra (Jungle Tree) at level 32 or higher, while it holds a Jungle Sapling.","Boskara évolue en Torterra (Arbre Acajou) à partir du niveau 32, s’il tient une Pousse d’acajou."],["Grotle evolves into Torterra (Spruce Tree) at level 32 or higher, while it holds a Spruce Sapling.","Boskara évolue en Torterra (Arbre Sapin) à partir du niveau 32, s’il tient une Pousse de sapin."],["Grotle evolves into Torterra (Mangrove Tree) at level 32 or higher, while it holds a Mangrove Propagule.","Boskara évolue en Torterra (Arbre Palétuvier) à partir du niveau 32, s’il tient une Propagule de palétuvier."],["Grotle evolves into Torterra (Cherry Tree) at level 32 or higher, while it holds a Cherry Sapling.","Boskara évolue en Torterra (Arbre Cerisier) à partir du niveau 32, s’il tient une Pousse de cerisier."]],
+"at":"grotle"
+},
+"torterra":{
+"from":"grotle",
+"at":"torterra"
+},
+"chimchar":{
+"to":["monferno"],
+"say":[["Chimchar evolves into Monferno at level 14 or higher.","Ouisticram évolue en Chimpenfeu à partir du niveau 14."]],
+"at":"chimchar"
+},
+"monferno":{
+"from":"chimchar",
+"to":["infernape"],
+"say":[["Monferno evolves into Infernape at level 36 or higher.","Chimpenfeu évolue en Simiabraz à partir du niveau 36."]],
+"at":"monferno"
+},
+"infernape":{
+"from":"monferno",
+"at":"infernape"
+},
+"piplup":{
+"to":["prinplup"],
+"say":[["Piplup evolves into Prinplup at level 16 or higher.","Tiplouf évolue en Prinplouf à partir du niveau 16."]],
+"at":"piplup"
+},
+"prinplup":{
+"from":"piplup",
+"to":["empoleon"],
+"say":[["Prinplup evolves into Empoleon at level 36 or higher.","Prinplouf évolue en Pingoléon à partir du niveau 36."]],
+"at":"prinplup"
+},
+"empoleon":{
+"from":"prinplup",
+"at":"empoleon"
+},
+"starly":{
+"to":["staravia"],
+"say":[["Starly evolves into Staravia at level 14 or higher.","Étourmi évolue en Étourvol à partir du niveau 14."]],
+"at":"starly"
+},
+"staravia":{
+"from":"starly",
+"to":["staraptor"],
+"say":[["Staravia evolves into Staraptor at level 34 or higher.","Étourvol évolue en Étouraptor à partir du niveau 34."]],
+"at":"staravia"
+},
+"staraptor":{
+"from":"staravia",
+"at":"staraptor"
+},
+"bidoof":{
+"to":["bibarel"],
+"say":[["Bidoof evolves into Bibarel at level 15 or higher.","Keunotor évolue en Castorno à partir du niveau 15."]],
+"at":"bidoof"
+},
+"bibarel":{
+"from":"bidoof",
+"at":"bibarel"
+},
+"kricketot":{
+"to":["kricketune"],
+"say":[["Kricketot evolves into Kricketune at level 10 or higher.","Crikzik évolue en Mélokrik à partir du niveau 10."]],
+"at":"kricketot"
+},
+"kricketune":{
+"from":"kricketot",
+"at":"kricketune"
+},
+"shinx":{
+"to":["luxio"],
+"say":[["Shinx evolves into Luxio at level 15 or higher.","Lixy évolue en Luxio à partir du niveau 15."]],
+"at":"shinx"
+},
+"luxio":{
+"from":"shinx",
+"to":["luxray"],
+"say":[["Luxio evolves into Luxray at level 30 or higher.","Luxio évolue en Luxray à partir du niveau 30."]],
+"at":"luxio"
+},
+"luxray":{
+"from":"luxio",
+"at":"luxray"
+},
+"budew":{
+"to":["roselia"],
+"say":[["Budew evolves into Roselia during the day, once it has 160 friendship.","Rozbouton évolue en Rosélia le jour, dès qu’il a 160 d’amitié."]],
+"at":"budew"
+},
+"roserade":{
+"from":"roselia",
+"at":"roserade"
+},
+"cranidos":{
+"to":["rampardos"],
+"say":[["Cranidos evolves into Rampardos at level 30 or higher.","Kranidos évolue en Charkos à partir du niveau 30."]],
+"at":"cranidos"
+},
+"rampardos":{
+"from":"cranidos",
+"at":"rampardos"
+},
+"shieldon":{
+"to":["bastiodon"],
+"say":[["Shieldon evolves into Bastiodon at level 30 or higher.","Dinoclier évolue en Bastiodon à partir du niveau 30."]],
+"at":"shieldon"
+},
+"bastiodon":{
+"from":"shieldon",
+"at":"bastiodon"
+},
+"burmy":{
+"to":["wormadam","mothim"],
+"say":[["Burmy evolves into Wormadam at level 20 or higher, if it is female.","Cheniti évolue en Cheniselle à partir du niveau 20, si c’est une femelle."],["Burmy evolves into Mothim at level 20 or higher, if it is male.","Cheniti évolue en Papilord à partir du niveau 20, si c’est un mâle."]],
+"more":[["Sandy Cloak Burmy evolves into Wormadam at level 20 or higher, if it is female.","Cheniti Cape Sable évolue en Cheniselle à partir du niveau 20, si c’est une femelle."],["Sandy Cloak Burmy evolves into Mothim at level 20 or higher, if it is male.","Cheniti Cape Sable évolue en Papilord à partir du niveau 20, si c’est un mâle."],["Trash Cloak Burmy evolves into Wormadam at level 20 or higher, if it is female.","Cheniti Cape Déchet évolue en Cheniselle à partir du niveau 20, si c’est une femelle."],["Trash Cloak Burmy evolves into Mothim at level 20 or higher, if it is male.","Cheniti Cape Déchet évolue en Papilord à partir du niveau 20, si c’est un mâle."]],
+"at":"burmy"
+},
+"wormadam":{
+"from":"burmy",
+"at":"wormadam"
+},
+"mothim":{
+"from":"burmy",
+"at":"mothim"
+},
+"combee":{
+"to":["vespiquen"],
+"say":[["Combee evolves into Vespiquen at level 21 or higher, if it is female.","Apitrini évolue en Apireine à partir du niveau 21, si c’est une femelle."],["A male Combee does not evolve.","Un Apitrini mâle n’évolue pas."]],
+"at":"combee"
+},
+"vespiquen":{
+"from":"combee",
+"at":"vespiquen"
+},
+"pachirisu":{
+"at":"pachirisu"
+},
+"buizel":{
+"to":["floatzel"],
+"say":[["Buizel evolves into Floatzel at level 26 or higher.","Mustébouée évolue en Mustéflott à partir du niveau 26."]],
+"at":"buizel"
+},
+"floatzel":{
+"from":"buizel",
+"at":"floatzel"
+},
+"cherubi":{
+"to":["cherrim"],
+"say":[["Cherubi evolves into Cherrim at level 25 or higher.","Ceribou évolue en Ceriflor à partir du niveau 25."]],
+"at":"cherubi"
+},
+"cherrim":{
+"from":"cherubi",
+"at":"cherrim"
+},
+"shellos":{
+"to":["gastrodon"],
+"say":[["Shellos evolves into Gastrodon at level 30 or higher.","Sancoki évolue en Tritosor à partir du niveau 30."]],
+"more":[["East Sea Shellos evolves into Gastrodon at level 30 or higher.","Sancoki Mer Orient évolue en Tritosor à partir du niveau 30."]],
+"at":"shellos"
+},
+"gastrodon":{
+"from":"shellos",
+"at":"gastrodon"
+},
+"ambipom":{
+"from":"aipom",
+"at":"ambipom"
+},
+"drifloon":{
+"to":["drifblim"],
+"say":[["Drifloon evolves into Drifblim at level 28 or higher.","Baudrive évolue en Grodrive à partir du niveau 28."]],
+"at":"drifloon"
+},
+"drifblim":{
+"from":"drifloon",
+"at":"drifblim"
+},
+"buneary":{
+"to":["lopunny"],
+"say":[["Buneary evolves into Lopunny once it has 160 friendship.","Laporeille évolue en Lockpin dès qu’il a 160 d’amitié."]],
+"at":"buneary"
+},
+"lopunny":{
+"from":"buneary",
+"at":"lopunny"
+},
+"mismagius":{
+"from":"misdreavus",
+"at":"mismagius"
+},
+"honchkrow":{
+"from":"murkrow",
+"at":"honchkrow"
+},
+"glameow":{
+"to":["purugly"],
+"say":[["Glameow evolves into Purugly at level 38 or higher.","Chaglam évolue en Chaffreux à partir du niveau 38."]],
+"at":"glameow"
+},
+"purugly":{
+"from":"glameow",
+"at":"purugly"
+},
+"chingling":{
+"to":["chimecho"],
+"say":[["Chingling evolves into Chimecho at night, once it has 160 friendship.","Korillon évolue en Éoko la nuit, dès qu’il a 160 d’amitié."]],
+"at":"chingling"
+},
+"stunky":{
+"to":["skuntank"],
+"say":[["Stunky evolves into Skuntank at level 34 or higher.","Moufouette évolue en Moufflair à partir du niveau 34."]],
+"at":"stunky"
+},
+"skuntank":{
+"from":"stunky",
+"at":"skuntank"
+},
+"bronzor":{
+"to":["bronzong"],
+"say":[["Bronzor evolves into Bronzong at level 33 or higher.","Archéomire évolue en Archéodong à partir du niveau 33."]],
+"at":"bronzor"
+},
+"bronzong":{
+"from":"bronzor",
+"at":"bronzong"
+},
+"bonsly":{
+"to":["sudowoodo"],
+"say":[["Bonsly evolves into Sudowoodo once Mimic is one of its four moves (learned at level 16).","Manzaï évolue en Simularbre dès que Copie fait partie de ses quatre capacités (il l’apprend au niveau 16)."]],
+"at":"bonsly"
+},
+"mimejr":{
+"to":["mrmime"],
+"say":[["Mime Jr. evolves into Mr. Mime once Mimic is one of its four moves (learned at level 32).","Mime Jr. évolue en M. Mime dès que Copie fait partie de ses quatre capacités (il l’apprend au niveau 32)."],["Mime Jr. evolves into Galarian Mr. Mime once Mimic is one of its four moves (learned at level 32), in one of these biomes: Frozen Peaks, Grove, Ice Spikes, Jagged Peaks, Snowy Beach, Snowy Plains, Snowy Slopes or Snowy Taiga.","Mime Jr. évolue en M. Mime de Galar dès que Copie fait partie de ses quatre capacités (il l’apprend au niveau 32), dans un de ces biomes : Bosquet, Pentes enneigées, Pics dentelés, Pics gelés, Plage enneigée, Plaines enneigées, Stalagmites de glace ou Taïga enneigée."],["Mime Jr. with the Galar bias evolves into Mr. Mime once Mimic is one of its four moves (learned at level 32), in one of these biomes: Meadow, Plains or Sunflower Plains.","Mime Jr. à l’aspect de Galar évolue en M. Mime dès que Copie fait partie de ses quatre capacités (il l’apprend au niveau 32), dans un de ces biomes : Plaines, Plaines de tournesols ou Prairie."],["Mime Jr. with the Galar bias evolves into Galarian Mr. Mime once Mimic is one of its four moves (learned at level 32).","Mime Jr. à l’aspect de Galar évolue en M. Mime de Galar dès que Copie fait partie de ses quatre capacités (il l’apprend au niveau 32)."]],
+"at":"mime-jr"
+},
+"happiny":{
+"to":["chansey"],
+"say":[["Happiny evolves into Chansey during the day, while it holds an Oval Stone.","Ptiravi évolue en Leveinard le jour, s’il tient une Pierre Ovale."]],
+"at":"happiny"
+},
+"chatot":{
+"at":"chatot"
+},
+"spiritomb":{
+"at":"spiritomb"
+},
+"gible":{
+"to":["gabite"],
+"say":[["Gible evolves into Gabite at level 24 or higher.","Griknot évolue en Carmache à partir du niveau 24."]],
+"at":"gible"
+},
+"gabite":{
+"from":"gible",
+"to":["garchomp"],
+"say":[["Gabite evolves into Garchomp at level 48 or higher.","Carmache évolue en Carchacrok à partir du niveau 48."]],
+"at":"gabite"
+},
+"garchomp":{
+"from":"gabite",
+"at":"garchomp"
+},
+"munchlax":{
+"to":["snorlax"],
+"say":[["Munchlax evolves into Snorlax once it has 160 friendship.","Goinfrex évolue en Ronflex dès qu’il a 160 d’amitié."]],
+"at":"munchlax"
+},
+"riolu":{
+"to":["lucario"],
+"say":[["Riolu evolves into Lucario during the day, once it has 160 friendship.","Riolu évolue en Lucario le jour, dès qu’il a 160 d’amitié."]],
+"at":"riolu"
+},
+"lucario":{
+"from":"riolu",
+"at":"lucario"
+},
+"hippopotas":{
+"to":["hippowdon"],
+"say":[["Hippopotas evolves into Hippowdon at level 34 or higher.","Hippopotas évolue en Hippodocus à partir du niveau 34."]],
+"at":"hippopotas"
+},
+"hippowdon":{
+"from":"hippopotas",
+"at":"hippowdon"
+},
+"skorupi":{
+"to":["drapion"],
+"say":[["Skorupi evolves into Drapion at level 40 or higher.","Rapion évolue en Drascore à partir du niveau 40."]],
+"at":"skorupi"
+},
+"drapion":{
+"from":"skorupi",
+"at":"drapion"
+},
+"croagunk":{
+"to":["toxicroak"],
+"say":[["Croagunk evolves into Toxicroak at level 37 or higher.","Cradopaud évolue en Coatox à partir du niveau 37."]],
+"at":"croagunk"
+},
+"toxicroak":{
+"from":"croagunk",
+"at":"toxicroak"
+},
+"carnivine":{
+"at":"carnivine"
+},
+"finneon":{
+"to":["lumineon"],
+"say":[["Finneon evolves into Lumineon at level 31 or higher.","Écayon évolue en Luminéon à partir du niveau 31."]],
+"at":"finneon"
+},
+"lumineon":{
+"from":"finneon",
+"at":"lumineon"
+},
+"mantyke":{
+"to":["mantine"],
+"say":[["Mantyke evolves into Mantine once Remoraid is in your party.","Babimanta évolue en Démanta dès que Rémoraid est dans ton équipe."]],
+"at":"mantyke"
+},
+"snover":{
+"to":["abomasnow"],
+"say":[["Snover evolves into Abomasnow at level 40 or higher.","Blizzi évolue en Blizzaroi à partir du niveau 40."]],
+"at":"snover"
+},
+"abomasnow":{
+"from":"snover",
+"at":"abomasnow"
+},
+"weavile":{
+"from":"sneasel",
+"at":"weavile"
+},
+"magnezone":{
+"from":"magneton",
+"at":"magnezone"
+},
+"lickilicky":{
+"from":"lickitung",
+"at":"lickilicky"
+},
+"rhyperior":{
+"from":"rhydon",
+"at":"rhyperior"
+},
+"tangrowth":{
+"from":"tangela",
+"at":"tangrowth"
+},
+"electivire":{
+"from":"electabuzz",
+"at":"electivire"
+},
+"magmortar":{
+"from":"magmar",
+"at":"magmortar"
+},
+"togekiss":{
+"from":"togetic",
+"at":"togekiss"
+},
+"yanmega":{
+"from":"yanma",
+"at":"yanmega"
+},
+"leafeon":{
+"from":"eevee",
+"at":"leafeon"
+},
+"glaceon":{
+"from":"eevee",
+"at":"glaceon"
+},
+"gliscor":{
+"from":"gligar",
+"at":"gliscor"
+},
+"mamoswine":{
+"from":"piloswine",
+"at":"mamoswine"
+},
+"porygonz":{
+"from":"porygon2",
+"at":"porygon-z"
+},
+"gallade":{
+"from":"kirlia",
+"at":"gallade"
+},
+"probopass":{
+"from":"nosepass",
+"at":"probopass"
+},
+"dusknoir":{
+"from":"dusclops",
+"at":"dusknoir"
+},
+"froslass":{
+"from":"snorunt",
+"at":"froslass"
+},
+"rotom":{
+"at":"rotom"
+},
+"uxie":{
+"at":"uxie"
+},
+"mesprit":{
+"at":"mesprit"
+},
+"azelf":{
+"at":"azelf"
+},
+"dialga":{
+"at":"dialga"
+},
+"palkia":{
+"at":"palkia"
+},
+"heatran":{
+"at":"heatran"
+},
+"regigigas":{
+"at":"regigigas"
+},
+"giratina":{
+"at":"giratina"
+},
+"cresselia":{
+"at":"cresselia"
+},
+"phione":{
+"at":"phione"
+},
+"manaphy":{
+"at":"manaphy"
+},
+"darkrai":{
+"at":"darkrai"
+},
+"shaymin":{
+"at":"shaymin"
+},
+"arceus":{
+"at":"arceus"
+},
+"victini":{
+"at":"victini"
+},
+"snivy":{
+"to":["servine"],
+"say":[["Snivy evolves into Servine at level 17 or higher.","Vipélierre évolue en Lianaja à partir du niveau 17."]],
+"at":"snivy"
+},
+"servine":{
+"from":"snivy",
+"to":["serperior"],
+"say":[["Servine evolves into Serperior at level 36 or higher.","Lianaja évolue en Majaspic à partir du niveau 36."]],
+"at":"servine"
+},
+"serperior":{
+"from":"servine",
+"at":"serperior"
+},
+"tepig":{
+"to":["pignite"],
+"say":[["Tepig evolves into Pignite at level 17 or higher.","Gruikui évolue en Grotichon à partir du niveau 17."]],
+"at":"tepig"
+},
+"pignite":{
+"from":"tepig",
+"to":["emboar"],
+"say":[["Pignite evolves into Emboar at level 36 or higher.","Grotichon évolue en Roitiflam à partir du niveau 36."]],
+"at":"pignite"
+},
+"emboar":{
+"from":"pignite",
+"at":"emboar"
+},
+"oshawott":{
+"to":["dewott"],
+"say":[["Oshawott evolves into Dewott at level 17 or higher.","Moustillon évolue en Mateloutre à partir du niveau 17."]],
+"more":[["Oshawott with the Hisui bias evolves into Dewott at level 17 or higher.","Moustillon à l’aspect de Hisui évolue en Mateloutre à partir du niveau 17."]],
+"at":"oshawott"
+},
+"dewott":{
+"from":"oshawott",
+"to":["samurott"],
+"say":[["Dewott evolves into Samurott at level 36 or higher.","Mateloutre évolue en Clamiral à partir du niveau 36."],["Dewott evolves into Hisuian Samurott at level 36 or higher, in one of these biomes: Beach, Cold Ocean, Deep Cold Ocean, Snowy Beach or Stony Shore.","Mateloutre évolue en Clamiral de Hisui à partir du niveau 36, dans un de ces biomes : Côte rocheuse, Océan froid, Océan froid profond, Plage ou Plage enneigée."],["Dewott with the Hisui bias evolves into Samurott at level 36 or higher, in one of these biomes: Beach, Deep Lukewarm Ocean, Deep Ocean, Lukewarm Ocean, Ocean or Warm Ocean.","Mateloutre à l’aspect de Hisui évolue en Clamiral à partir du niveau 36, dans un de ces biomes : Océan, Océan chaud, Océan profond, Océan tiède, Océan tiède profond ou Plage."],["Dewott with the Hisui bias evolves into Hisuian Samurott at level 36 or higher.","Mateloutre à l’aspect de Hisui évolue en Clamiral de Hisui à partir du niveau 36."]],
+"at":"dewott"
+},
+"samurott":{
+"from":"dewott",
+"at":"samurott"
+},
+"patrat":{
+"to":["watchog"],
+"say":[["Patrat evolves into Watchog at level 20 or higher.","Ratentif évolue en Miradar à partir du niveau 20."]],
+"at":"patrat"
+},
+"watchog":{
+"from":"patrat",
+"at":"watchog"
+},
+"lillipup":{
+"to":["herdier"],
+"say":[["Lillipup evolves into Herdier at level 16 or higher.","Ponchiot évolue en Ponchien à partir du niveau 16."]],
+"at":"lillipup"
+},
+"herdier":{
+"from":"lillipup",
+"to":["stoutland"],
+"say":[["Herdier evolves into Stoutland at level 32 or higher.","Ponchien évolue en Mastouffe à partir du niveau 32."]],
+"at":"herdier"
+},
+"stoutland":{
+"from":"herdier",
+"at":"stoutland"
+},
+"purrloin":{
+"to":["liepard"],
+"say":[["Purrloin evolves into Liepard at level 20 or higher.","Chacripan évolue en Léopardus à partir du niveau 20."]],
+"at":"purrloin"
+},
+"liepard":{
+"from":"purrloin",
+"at":"liepard"
+},
+"pansage":{
+"to":["simisage"],
+"say":[["Pansage evolves into Simisage with a Leaf Stone.","Feuillajou évolue en Feuiloutan avec une Pierre Plante."]],
+"at":"pansage"
+},
+"simisage":{
+"from":"pansage",
+"at":"simisage"
+},
+"pansear":{
+"to":["simisear"],
+"say":[["Pansear evolves into Simisear with a Fire Stone.","Flamajou évolue en Flamoutan avec une Pierre Feu."]],
+"at":"pansear"
+},
+"simisear":{
+"from":"pansear",
+"at":"simisear"
+},
+"panpour":{
+"to":["simipour"],
+"say":[["Panpour evolves into Simipour with a Water Stone.","Flotajou évolue en Flotoutan avec une Pierre Eau."]],
+"at":"panpour"
+},
+"simipour":{
+"from":"panpour",
+"at":"simipour"
+},
+"munna":{
+"to":["musharna"],
+"say":[["Munna evolves into Musharna with a Moon Stone.","Munna évolue en Mushana avec une Pierre Lune."]],
+"at":"munna"
+},
+"musharna":{
+"from":"munna",
+"at":"musharna"
+},
+"pidove":{
+"to":["tranquill"],
+"say":[["Pidove evolves into Tranquill at level 21 or higher.","Poichigeon évolue en Colombeau à partir du niveau 21."]],
+"at":"pidove"
+},
+"tranquill":{
+"from":"pidove",
+"to":["unfezant"],
+"say":[["Tranquill evolves into Unfezant at level 32 or higher.","Colombeau évolue en Déflaisan à partir du niveau 32."]],
+"at":"tranquill"
+},
+"unfezant":{
+"from":"tranquill",
+"at":"unfezant"
+},
+"blitzle":{
+"to":["zebstrika"],
+"say":[["Blitzle evolves into Zebstrika at level 27 or higher.","Zébibron évolue en Zéblitz à partir du niveau 27."]],
+"at":"blitzle"
+},
+"zebstrika":{
+"from":"blitzle",
+"at":"zebstrika"
+},
+"roggenrola":{
+"to":["boldore"],
+"say":[["Roggenrola evolves into Boldore at level 25 or higher.","Nodulithe évolue en Géolithe à partir du niveau 25."]],
+"at":"roggenrola"
+},
+"boldore":{
+"from":"roggenrola",
+"to":["gigalith"],
+"say":[["Boldore evolves into Gigalith when traded, or with a Link Cable.","Géolithe évolue en Gigalithe par échange, ou avec un Fil de Liaison."]],
+"at":"boldore"
+},
+"gigalith":{
+"from":"boldore",
+"at":"gigalith"
+},
+"woobat":{
+"to":["swoobat"],
+"say":[["Woobat evolves into Swoobat once it has 160 friendship.","Chovsourir évolue en Rhinolove dès qu’il a 160 d’amitié."]],
+"at":"woobat"
+},
+"swoobat":{
+"from":"woobat",
+"at":"swoobat"
+},
+"drilbur":{
+"to":["excadrill"],
+"say":[["Drilbur evolves into Excadrill at level 31 or higher.","Rototaupe évolue en Minotaupe à partir du niveau 31."]],
+"at":"drilbur"
+},
+"excadrill":{
+"from":"drilbur",
+"at":"excadrill"
+},
+"audino":{
+"at":"audino"
+},
+"timburr":{
+"to":["gurdurr"],
+"say":[["Timburr evolves into Gurdurr at level 25 or higher.","Charpenti évolue en Ouvrifier à partir du niveau 25."]],
+"at":"timburr"
+},
+"gurdurr":{
+"from":"timburr",
+"to":["conkeldurr"],
+"say":[["Gurdurr evolves into Conkeldurr when traded, or with a Link Cable.","Ouvrifier évolue en Bétochef par échange, ou avec un Fil de Liaison."]],
+"at":"gurdurr"
+},
+"conkeldurr":{
+"from":"gurdurr",
+"at":"conkeldurr"
+},
+"tympole":{
+"to":["palpitoad"],
+"say":[["Tympole evolves into Palpitoad at level 25 or higher.","Tritonde évolue en Batracné à partir du niveau 25."]],
+"at":"tympole"
+},
+"palpitoad":{
+"from":"tympole",
+"to":["seismitoad"],
+"say":[["Palpitoad evolves into Seismitoad at level 36 or higher.","Batracné évolue en Crapustule à partir du niveau 36."]],
+"at":"palpitoad"
+},
+"seismitoad":{
+"from":"palpitoad",
+"at":"seismitoad"
+},
+"throh":{
+"at":"throh"
+},
+"sawk":{
+"at":"sawk"
+},
+"sewaddle":{
+"to":["swadloon"],
+"say":[["Sewaddle evolves into Swadloon at level 20 or higher.","Larveyette évolue en Couverdure à partir du niveau 20."]],
+"at":"sewaddle"
+},
+"swadloon":{
+"from":"sewaddle",
+"to":["leavanny"],
+"say":[["Swadloon evolves into Leavanny once it has 160 friendship.","Couverdure évolue en Manternel dès qu’il a 160 d’amitié."]],
+"at":"swadloon"
+},
+"leavanny":{
+"from":"swadloon",
+"at":"leavanny"
+},
+"venipede":{
+"to":["whirlipede"],
+"say":[["Venipede evolves into Whirlipede at level 22 or higher.","Venipatte évolue en Scobolide à partir du niveau 22."]],
+"at":"venipede"
+},
+"whirlipede":{
+"from":"venipede",
+"to":["scolipede"],
+"say":[["Whirlipede evolves into Scolipede at level 30 or higher.","Scobolide évolue en Brutapode à partir du niveau 30."]],
+"at":"whirlipede"
+},
+"scolipede":{
+"from":"whirlipede",
+"at":"scolipede"
+},
+"cottonee":{
+"to":["whimsicott"],
+"say":[["Cottonee evolves into Whimsicott with a Sun Stone.","Doudouvet évolue en Farfaduvet avec une Pierre Soleil."]],
+"at":"cottonee"
+},
+"whimsicott":{
+"from":"cottonee",
+"at":"whimsicott"
+},
+"petilil":{
+"to":["lilligant"],
+"say":[["Petilil evolves into Lilligant with a Sun Stone.","Chlorobule évolue en Fragilady avec une Pierre Soleil."],["Petilil evolves into Hisuian Lilligant with a Sun Stone, in one of these biomes: Cherry Grove, Frozen Peaks, Grove, Jagged Peaks, Meadow, Snowy Slopes, Stony Peaks, Windswept Forest, Windswept Gravelly Hills, Windswept Hills or Windswept Savanna.","Chlorobule évolue en Fragilady de Hisui avec une Pierre Soleil, dans un de ces biomes : Bosquet, Bosquet de cerisiers, Collines graveleuses venteuses, Collines venteuses, Forêt venteuse, Pentes enneigées, Pics dentelés, Pics gelés, Pics rocheux, Prairie ou Savane venteuse."],["Petilil with the Hisui bias evolves into Lilligant with a Sun Stone, in one of these biomes: Birch Forest, Dark Forest, Flower Forest, Forest, Old Growth Birch Forest or Sunflower Plains.","Chlorobule à l’aspect de Hisui évolue en Fragilady avec une Pierre Soleil, dans un de ces biomes : Forêt, Forêt ancienne de bouleaux, Forêt de bouleaux, Forêt fleurie, Forêt sombre ou Plaines de tournesols."],["Petilil with the Hisui bias evolves into Hisuian Lilligant with a Sun Stone.","Chlorobule à l’aspect de Hisui évolue en Fragilady de Hisui avec une Pierre Soleil."]],
+"at":"petilil"
+},
+"lilligant":{
+"from":"petilil",
+"at":"lilligant"
+},
+"basculin":{
+"to":["basculegion"],
+"say":[["Basculin does not evolve with red or blue stripes.","Bargantua n’évolue pas avec un motif rouge ou bleu."],["White-Striped Basculin evolves into Basculegion after losing 294 HP to the recoil of its own moves.","Bargantua Motif Blanc évolue en Paragruel après 294 PV perdus par le recul de ses propres attaques."]],
+"at":"basculin"
+},
+"sandile":{
+"to":["krokorok"],
+"say":[["Sandile evolves into Krokorok at level 29 or higher.","Mascaïman évolue en Escroco à partir du niveau 29."]],
+"at":"sandile"
+},
+"krokorok":{
+"from":"sandile",
+"to":["krookodile"],
+"say":[["Krokorok evolves into Krookodile at level 40 or higher.","Escroco évolue en Crocorible à partir du niveau 40."]],
+"at":"krokorok"
+},
+"krookodile":{
+"from":"krokorok",
+"at":"krookodile"
+},
+"darumaka":{
+"to":["darmanitan"],
+"say":[["Darumaka evolves into Darmanitan at level 35 or higher.","Darumarond évolue en Darumacho à partir du niveau 35."],["Galarian Darumaka evolves into Galarian Darmanitan with an Ice Stone.","Darumarond de Galar évolue en Darumacho de Galar avec une Pierre Glace."]],
+"at":"darumaka"
+},
+"darmanitan":{
+"from":"darumaka",
+"at":"darmanitan"
+},
+"maractus":{
+"at":"maractus"
+},
+"dwebble":{
+"to":["crustle"],
+"say":[["Dwebble evolves into Crustle at level 34 or higher.","Crabicoque évolue en Crabaraque à partir du niveau 34."]],
+"at":"dwebble"
+},
+"crustle":{
+"from":"dwebble",
+"at":"crustle"
+},
+"scraggy":{
+"to":["scrafty"],
+"say":[["Scraggy evolves into Scrafty at level 39 or higher.","Baggiguane évolue en Baggaïd à partir du niveau 39."]],
+"at":"scraggy"
+},
+"scrafty":{
+"from":"scraggy",
+"at":"scrafty"
+},
+"sigilyph":{
+"at":"sigilyph"
+},
+"yamask":{
+"to":["cofagrigus","runerigus"],
+"say":[["Yamask evolves into Cofagrigus at level 34 or higher.","Tutafeh évolue en Tutankafer à partir du niveau 34."],["Galarian Yamask evolves into Runerigus after losing 49 HP in battle without fainting, in one of these biomes: Badlands, Beach, Desert, Eroded Badlands or Wooded Badlands.","Tutafeh de Galar évolue en Tutétékri après 49 PV perdus en combat sans tomber K.O., dans un de ces biomes : Badlands, Badlands boisées, Badlands érodées, Désert ou Plage."]],
+"at":"yamask"
+},
+"cofagrigus":{
+"from":"yamask",
+"at":"cofagrigus"
+},
+"tirtouga":{
+"to":["carracosta"],
+"say":[["Tirtouga evolves into Carracosta at level 37 or higher.","Carapagos évolue en Mégapagos à partir du niveau 37."]],
+"at":"tirtouga"
+},
+"carracosta":{
+"from":"tirtouga",
+"at":"carracosta"
+},
+"archen":{
+"to":["archeops"],
+"say":[["Archen evolves into Archeops at level 37 or higher.","Arkéapti évolue en Aéroptéryx à partir du niveau 37."]],
+"at":"archen"
+},
+"archeops":{
+"from":"archen",
+"at":"archeops"
+},
+"trubbish":{
+"to":["garbodor"],
+"say":[["Trubbish evolves into Garbodor at level 36 or higher.","Miamiasme évolue en Miasmax à partir du niveau 36."]],
+"at":"trubbish"
+},
+"garbodor":{
+"from":"trubbish",
+"at":"garbodor"
+},
+"zorua":{
+"to":["zoroark"],
+"say":[["Zorua evolves into Zoroark at level 30 or higher.","Zorua évolue en Zoroark à partir du niveau 30."],["Hisuian Zorua evolves into Hisuian Zoroark at level 30 or higher.","Zorua de Hisui évolue en Zoroark de Hisui à partir du niveau 30."]],
+"at":"zorua"
+},
+"zoroark":{
+"from":"zorua",
+"at":"zoroark"
+},
+"minccino":{
+"to":["cinccino"],
+"say":[["Minccino evolves into Cinccino with a Shiny Stone.","Chinchidou évolue en Pashmilla avec une Pierre Éclat."]],
+"at":"minccino"
+},
+"cinccino":{
+"from":"minccino",
+"at":"cinccino"
+},
+"gothita":{
+"to":["gothorita"],
+"say":[["Gothita evolves into Gothorita at level 32 or higher.","Scrutella évolue en Mesmérella à partir du niveau 32."]],
+"at":"gothita"
+},
+"gothorita":{
+"from":"gothita",
+"to":["gothitelle"],
+"say":[["Gothorita evolves into Gothitelle at level 41 or higher.","Mesmérella évolue en Sidérella à partir du niveau 41."]],
+"at":"gothorita"
+},
+"gothitelle":{
+"from":"gothorita",
+"at":"gothitelle"
+},
+"solosis":{
+"to":["duosion"],
+"say":[["Solosis evolves into Duosion at level 32 or higher.","Nucléos évolue en Méios à partir du niveau 32."]],
+"at":"solosis"
+},
+"duosion":{
+"from":"solosis",
+"to":["reuniclus"],
+"say":[["Duosion evolves into Reuniclus at level 41 or higher.","Méios évolue en Symbios à partir du niveau 41."]],
+"at":"duosion"
+},
+"reuniclus":{
+"from":"duosion",
+"at":"reuniclus"
+},
+"ducklett":{
+"to":["swanna"],
+"say":[["Ducklett evolves into Swanna at level 35 or higher.","Couaneton évolue en Lakmécygne à partir du niveau 35."]],
+"at":"ducklett"
+},
+"swanna":{
+"from":"ducklett",
+"at":"swanna"
+},
+"vanillite":{
+"to":["vanillish"],
+"say":[["Vanillite evolves into Vanillish at level 35 or higher.","Sorbébé évolue en Sorboul à partir du niveau 35."]],
+"at":"vanillite"
+},
+"vanillish":{
+"from":"vanillite",
+"to":["vanilluxe"],
+"say":[["Vanillish evolves into Vanilluxe at level 47 or higher.","Sorboul évolue en Sorbouboul à partir du niveau 47."]],
+"at":"vanillish"
+},
+"vanilluxe":{
+"from":"vanillish",
+"at":"vanilluxe"
+},
+"deerling":{
+"to":["sawsbuck"],
+"say":[["Deerling evolves into Sawsbuck at level 34 or higher.","Vivaldaim évolue en Haydaim à partir du niveau 34."]],
+"more":[["Summer Deerling evolves into Sawsbuck at level 34 or higher.","Vivaldaim Forme Été évolue en Haydaim à partir du niveau 34."],["Autumn Deerling evolves into Sawsbuck at level 34 or higher.","Vivaldaim Forme Automne évolue en Haydaim à partir du niveau 34."],["Winter Deerling evolves into Sawsbuck at level 34 or higher.","Vivaldaim Forme Hiver évolue en Haydaim à partir du niveau 34."]],
+"at":"deerling"
+},
+"sawsbuck":{
+"from":"deerling",
+"at":"sawsbuck"
+},
+"emolga":{
+"at":"emolga"
+},
+"karrablast":{
+"to":["escavalier"],
+"say":[["Karrablast evolves into Escavalier when traded for Shelmet.","Carabing évolue en Lançargot quand tu l’échanges contre Escargaume."],["Karrablast evolves into Escavalier with a Shell Helmet.","Carabing évolue en Lançargot avec un Casquillage."]],
+"at":"karrablast"
+},
+"escavalier":{
+"from":"karrablast",
+"at":"escavalier"
+},
+"foongus":{
+"to":["amoonguss"],
+"say":[["Foongus evolves into Amoonguss at level 39 or higher.","Trompignon évolue en Gaulet à partir du niveau 39."]],
+"at":"foongus"
+},
+"amoonguss":{
+"from":"foongus",
+"at":"amoonguss"
+},
+"frillish":{
+"to":["jellicent"],
+"say":[["Frillish evolves into Jellicent at level 40 or higher.","Viskuse évolue en Moyade à partir du niveau 40."]],
+"at":"frillish"
+},
+"jellicent":{
+"from":"frillish",
+"at":"jellicent"
+},
+"alomomola":{
+"at":"alomomola"
+},
+"joltik":{
+"to":["galvantula"],
+"say":[["Joltik evolves into Galvantula at level 36 or higher.","Statitik évolue en Mygavolt à partir du niveau 36."]],
+"at":"joltik"
+},
+"galvantula":{
+"from":"joltik",
+"at":"galvantula"
+},
+"ferroseed":{
+"to":["ferrothorn"],
+"say":[["Ferroseed evolves into Ferrothorn at level 40 or higher.","Grindur évolue en Noacier à partir du niveau 40."]],
+"at":"ferroseed"
+},
+"ferrothorn":{
+"from":"ferroseed",
+"at":"ferrothorn"
+},
+"klink":{
+"to":["klang"],
+"say":[["Klink evolves into Klang at level 38 or higher.","Tic évolue en Clic à partir du niveau 38."]],
+"at":"klink"
+},
+"klang":{
+"from":"klink",
+"to":["klinklang"],
+"say":[["Klang evolves into Klinklang at level 49 or higher.","Clic évolue en Cliticlic à partir du niveau 49."]],
+"at":"klang"
+},
+"klinklang":{
+"from":"klang",
+"at":"klinklang"
+},
+"tynamo":{
+"to":["eelektrik"],
+"say":[["Tynamo evolves into Eelektrik at level 39 or higher.","Anchwatt évolue en Lampéroie à partir du niveau 39."]],
+"at":"tynamo"
+},
+"eelektrik":{
+"from":"tynamo",
+"to":["eelektross"],
+"say":[["Eelektrik evolves into Eelektross with a Thunder Stone.","Lampéroie évolue en Ohmassacre avec une Pierre Foudre."]],
+"at":"eelektrik"
+},
+"eelektross":{
+"from":"eelektrik",
+"at":"eelektross"
+},
+"elgyem":{
+"to":["beheeyem"],
+"say":[["Elgyem evolves into Beheeyem at level 42 or higher.","Lewsor évolue en Neitram à partir du niveau 42."]],
+"at":"elgyem"
+},
+"beheeyem":{
+"from":"elgyem",
+"at":"beheeyem"
+},
+"litwick":{
+"to":["lampent"],
+"say":[["Litwick evolves into Lampent at level 41 or higher.","Funécire évolue en Mélancolux à partir du niveau 41."]],
+"at":"litwick"
+},
+"lampent":{
+"from":"litwick",
+"to":["chandelure"],
+"say":[["Lampent evolves into Chandelure with a Dusk Stone.","Mélancolux évolue en Lugulabre avec une Pierre Nuit."]],
+"at":"lampent"
+},
+"chandelure":{
+"from":"lampent",
+"at":"chandelure"
+},
+"axew":{
+"to":["fraxure"],
+"say":[["Axew evolves into Fraxure at level 38 or higher.","Coupenotte évolue en Incisache à partir du niveau 38."]],
+"at":"axew"
+},
+"fraxure":{
+"from":"axew",
+"to":["haxorus"],
+"say":[["Fraxure evolves into Haxorus at level 48 or higher.","Incisache évolue en Tranchodon à partir du niveau 48."]],
+"at":"fraxure"
+},
+"haxorus":{
+"from":"fraxure",
+"at":"haxorus"
+},
+"cubchoo":{
+"to":["beartic"],
+"say":[["Cubchoo evolves into Beartic at level 37 or higher.","Polarhume évolue en Polagriffe à partir du niveau 37."]],
+"at":"cubchoo"
+},
+"beartic":{
+"from":"cubchoo",
+"at":"beartic"
+},
+"cryogonal":{
+"at":"cryogonal"
+},
+"shelmet":{
+"to":["accelgor"],
+"say":[["Shelmet evolves into Accelgor when traded for Karrablast.","Escargaume évolue en Limaspeed quand tu l’échanges contre Carabing."],["Shelmet evolves into Accelgor with a Link Cable, if Karrablast is in your party.","Escargaume évolue en Limaspeed avec un Fil de Liaison, si Carabing est dans ton équipe."]],
+"at":"shelmet"
+},
+"accelgor":{
+"from":"shelmet",
+"at":"accelgor"
+},
+"stunfisk":{
+"at":"stunfisk"
+},
+"mienfoo":{
+"to":["mienshao"],
+"say":[["Mienfoo evolves into Mienshao at level 50 or higher.","Kungfouine évolue en Shaofouine à partir du niveau 50."]],
+"at":"mienfoo"
+},
+"mienshao":{
+"from":"mienfoo",
+"at":"mienshao"
+},
+"druddigon":{
+"at":"druddigon"
+},
+"golett":{
+"to":["golurk"],
+"say":[["Golett evolves into Golurk at level 43 or higher.","Gringolem évolue en Golemastoc à partir du niveau 43."]],
+"at":"golett"
+},
+"golurk":{
+"from":"golett",
+"at":"golurk"
+},
+"pawniard":{
+"to":["bisharp"],
+"say":[["Pawniard evolves into Bisharp at level 52 or higher.","Scalpion évolue en Scalproie à partir du niveau 52."]],
+"at":"pawniard"
+},
+"bisharp":{
+"from":"pawniard",
+"to":["kingambit"],
+"say":[["Bisharp evolves into Kingambit after beating 3 Bisharp that hold a King’s Rock.","Scalproie évolue en Scalpereur après avoir battu 3 Scalproie qui tiennent une Roche Royale."]],
+"at":"bisharp"
+},
+"bouffalant":{
+"at":"bouffalant"
+},
+"rufflet":{
+"to":["braviary"],
+"say":[["Rufflet evolves into Braviary at level 54 or higher.","Furaiglon évolue en Gueriaigle à partir du niveau 54."],["Rufflet evolves into Hisuian Braviary at level 54 or higher, in one of these biomes: Frozen Peaks, Jagged Peaks or Stony Peaks.","Furaiglon évolue en Gueriaigle de Hisui à partir du niveau 54, dans un de ces biomes : Pics dentelés, Pics gelés ou Pics rocheux."],["Rufflet with the Hisui bias evolves into Braviary at level 54 or higher, in one of these biomes: Badlands, Cherry Grove, Eroded Badlands, Grove, Meadow, Snowy Slopes, Windswept Forest, Windswept Gravelly Hills, Windswept Hills, Windswept Savanna or Wooded Badlands.","Furaiglon à l’aspect de Hisui évolue en Gueriaigle à partir du niveau 54, dans un de ces biomes : Badlands, Badlands boisées, Badlands érodées, Bosquet, Bosquet de cerisiers, Collines graveleuses venteuses, Collines venteuses, Forêt venteuse, Pentes enneigées, Prairie ou Savane venteuse."],["Rufflet with the Hisui bias evolves into Hisuian Braviary at level 54 or higher.","Furaiglon à l’aspect de Hisui évolue en Gueriaigle de Hisui à partir du niveau 54."]],
+"at":"rufflet"
+},
+"braviary":{
+"from":"rufflet",
+"at":"braviary"
+},
+"vullaby":{
+"at":"vullaby"
+},
+"mandibuzz":{
+"from":"vullaby",
+"at":"mandibuzz"
+},
+"heatmor":{
+"at":"heatmor"
+},
+"durant":{
+"at":"durant"
+},
+"deino":{
+"to":["zweilous"],
+"say":[["Deino evolves into Zweilous at level 50 or higher.","Solochi évolue en Diamat à partir du niveau 50."]],
+"at":"deino"
+},
+"zweilous":{
+"from":"deino",
+"to":["hydreigon"],
+"say":[["Zweilous evolves into Hydreigon at level 64 or higher.","Diamat évolue en Trioxhydre à partir du niveau 64."]],
+"at":"zweilous"
+},
+"hydreigon":{
+"from":"zweilous",
+"at":"hydreigon"
+},
+"larvesta":{
+"to":["volcarona"],
+"say":[["Larvesta evolves into Volcarona at level 59 or higher.","Pyronille évolue en Pyrax à partir du niveau 59."]],
+"at":"larvesta"
+},
+"volcarona":{
+"from":"larvesta",
+"at":"volcarona"
+},
+"cobalion":{
+"at":"cobalion"
+},
+"terrakion":{
+"at":"terrakion"
+},
+"virizion":{
+"at":"virizion"
+},
+"tornadus":{
+"at":"tornadus"
+},
+"thundurus":{
+"at":"thundurus"
+},
+"reshiram":{
+"at":"reshiram"
+},
+"zekrom":{
+"at":"zekrom"
+},
+"landorus":{
+"at":"landorus"
+},
+"kyurem":{
+"at":"kyurem"
+},
+"keldeo":{
+"at":"keldeo"
+},
+"meloetta":{
+"at":"meloetta"
+},
+"genesect":{
+"at":"genesect"
+},
+"chespin":{
+"to":["quilladin"],
+"say":[["Chespin evolves into Quilladin at level 16 or higher.","Marisson évolue en Boguérisse à partir du niveau 16."]],
+"at":"chespin"
+},
+"quilladin":{
+"from":"chespin",
+"to":["chesnaught"],
+"say":[["Quilladin evolves into Chesnaught at level 36 or higher.","Boguérisse évolue en Blindépique à partir du niveau 36."]],
+"at":"quilladin"
+},
+"chesnaught":{
+"from":"quilladin",
+"at":"chesnaught"
+},
+"fennekin":{
+"to":["braixen"],
+"say":[["Fennekin evolves into Braixen at level 16 or higher.","Feunnec évolue en Roussil à partir du niveau 16."]],
+"at":"fennekin"
+},
+"braixen":{
+"from":"fennekin",
+"to":["delphox"],
+"say":[["Braixen evolves into Delphox at level 36 or higher.","Roussil évolue en Goupelin à partir du niveau 36."]],
+"at":"braixen"
+},
+"delphox":{
+"from":"braixen",
+"at":"delphox"
+},
+"froakie":{
+"to":["frogadier"],
+"say":[["Froakie evolves into Frogadier at level 16 or higher.","Grenousse évolue en Croâporal à partir du niveau 16."]],
+"at":"froakie"
+},
+"frogadier":{
+"from":"froakie",
+"to":["greninja"],
+"say":[["Frogadier evolves into Greninja at level 36 or higher.","Croâporal évolue en Amphinobi à partir du niveau 36."]],
+"at":"frogadier"
+},
+"greninja":{
+"from":"frogadier",
+"at":"greninja"
+},
+"bunnelby":{
+"to":["diggersby"],
+"say":[["Bunnelby evolves into Diggersby at level 20 or higher.","Sapereau évolue en Excavarenne à partir du niveau 20."]],
+"at":"bunnelby"
+},
+"diggersby":{
+"from":"bunnelby",
+"at":"diggersby"
+},
+"fletchling":{
+"to":["fletchinder"],
+"say":[["Fletchling evolves into Fletchinder at level 17 or higher.","Passerouge évolue en Braisillon à partir du niveau 17."]],
+"at":"fletchling"
+},
+"fletchinder":{
+"from":"fletchling",
+"to":["talonflame"],
+"say":[["Fletchinder evolves into Talonflame at level 35 or higher.","Braisillon évolue en Flambusard à partir du niveau 35."]],
+"at":"fletchinder"
+},
+"talonflame":{
+"from":"fletchinder",
+"at":"talonflame"
+},
+"scatterbug":{
+"to":["spewpa"],
+"say":[["Scatterbug evolves into Spewpa at level 9 or higher.","Lépidonille évolue en Pérégrain à partir du niveau 9."]],
+"at":"scatterbug"
+},
+"spewpa":{
+"from":"scatterbug",
+"to":["vivillon"],
+"say":[["Spewpa evolves into Vivillon at level 12 or higher. Its wing pattern depends on the biome you are in.","Pérégrain évolue en Prismillon à partir du niveau 12. Le motif de ses ailes dépend du biome où tu es."]],
+"more":[["Spewpa evolves into Vivillon (Archipelago Pattern) at level 12 or higher, outside a village, in this biome: Mushroom Fields.","Pérégrain évolue en Prismillon (Motif Archipel) à partir du niveau 12, hors d’un village, dans ce biome : Champs de champignons."],["Spewpa evolves into Vivillon (Continental Pattern) at level 12 or higher, outside a village, in this biome: Plains.","Pérégrain évolue en Prismillon (Motif Continent) à partir du niveau 12, hors d’un village, dans ce biome : Plaines."],["Spewpa evolves into Vivillon (Elegant Pattern) at level 12 or higher, outside a village, in this biome: Dark Forest.","Pérégrain évolue en Prismillon (Motif Monarchie) à partir du niveau 12, hors d’un village, dans ce biome : Forêt sombre."],["Spewpa evolves into Vivillon (Fancy Pattern) at level 12 or higher, outside a village, in this biome: Cherry Grove.","Pérégrain évolue en Prismillon (Motif Fantaisie) à partir du niveau 12, hors d’un village, dans ce biome : Bosquet de cerisiers."],["Spewpa evolves into Vivillon (Garden Pattern) at level 12 or higher, outside a village, in one of these biomes: Birch Forest, Forest or Old Growth Birch Forest.","Pérégrain évolue en Prismillon (Motif Verdure) à partir du niveau 12, hors d’un village, dans un de ces biomes : Forêt, Forêt ancienne de bouleaux ou Forêt de bouleaux."],["Spewpa evolves into Vivillon (High Plains Pattern) at level 12 or higher, outside a village, in one of these biomes: Badlands, Eroded Badlands or Wooded Badlands.","Pérégrain évolue en Prismillon (Motif Sécheresse) à partir du niveau 12, hors d’un village, dans un de ces biomes : Badlands, Badlands boisées ou Badlands érodées."],["Spewpa evolves into Vivillon (Icy Snow Pattern) at level 12 or higher, outside a village, in one of these biomes: Old Growth Pine Taiga, Old Growth Spruce Taiga, Snowy Taiga or Taiga.","Pérégrain évolue en Prismillon (Motif Blizzard) à partir du niveau 12, hors d’un village, dans un de ces biomes : Taïga, Taïga ancienne de pins, Taïga ancienne de sapins ou Taïga enneigée."],["Spewpa evolves into Vivillon (Jungle Pattern) at level 12 or higher, outside a village, in one of these biomes: Bamboo Jungle, Jungle or Sparse Jungle.","Pérégrain évolue en Prismillon (Motif Jungle) à partir du niveau 12, hors d’un village, dans un de ces biomes : Jungle, Jungle clairsemée ou Jungle de bambous."],["Spewpa evolves into Vivillon (Marine Pattern) at level 12 or higher, outside a village, in one of these biomes: Cold Ocean, Deep Cold Ocean, Deep Lukewarm Ocean, Deep Ocean, Lukewarm Ocean or Ocean.","Pérégrain évolue en Prismillon (Motif Rivage) à partir du niveau 12, hors d’un village, dans un de ces biomes : Océan, Océan froid, Océan froid profond, Océan profond, Océan tiède ou Océan tiède profond."],["Spewpa evolves into Vivillon (Meadow Pattern) at level 12 or higher, outside a village, in one of these biomes: Flower Forest or Meadow.","Pérégrain évolue en Prismillon (Motif Floraison) à partir du niveau 12, hors d’un village, dans un de ces biomes : Forêt fleurie ou Prairie."],["Spewpa evolves into Vivillon (Modern Pattern) at level 12 or higher, in a village.","Pérégrain évolue en Prismillon (Motif Métropole) à partir du niveau 12, dans un village."],["Spewpa evolves into Vivillon (Monsoon Pattern) at level 12 or higher, outside a village, in one of these biomes: Frozen Peaks, Grove, Jagged Peaks, Snowy Slopes, Stony Peaks, Windswept Forest, Windswept Gravelly Hills, Windswept Hills or Windswept Savanna.","Pérégrain évolue en Prismillon (Motif Cyclone) à partir du niveau 12, hors d’un village, dans un de ces biomes : Bosquet, Collines graveleuses venteuses, Collines venteuses, Forêt venteuse, Pentes enneigées, Pics dentelés, Pics gelés, Pics rocheux ou Savane venteuse."],["Spewpa evolves into Vivillon (Ocean Pattern) at level 12 or higher, outside a village, in one of these biomes: Beach, Snowy Beach, Stony Shore or Warm Ocean.","Pérégrain évolue en Prismillon (Motif Soleil Levant) à partir du niveau 12, hors d’un village, dans un de ces biomes : Côte rocheuse, Océan chaud, Plage ou Plage enneigée."],["Spewpa evolves into Vivillon (Polar Pattern) at level 12 or higher, outside a village, in one of these biomes: Deep Frozen Ocean or Frozen Ocean.","Pérégrain évolue en Prismillon (Motif Banquise) à partir du niveau 12, hors d’un village, dans un de ces biomes : Océan gelé ou Océan gelé profond."],["Spewpa evolves into Vivillon (River Pattern) at level 12 or higher, outside a village, in one of these biomes: Frozen River, Mangrove Swamp, River or Swamp.","Pérégrain évolue en Prismillon (Motif Delta) à partir du niveau 12, hors d’un village, dans un de ces biomes : Marais, Marais à mangroves, Rivière ou Rivière gelée."],["Spewpa evolves into Vivillon (Sandstorm Pattern) at level 12 or higher, outside a village, in this biome: Desert.","Pérégrain évolue en Prismillon (Motif Sable) à partir du niveau 12, hors d’un village, dans ce biome : Désert."],["Spewpa evolves into Vivillon (Savanna Pattern) at level 12 or higher, outside a village, in one of these biomes: Savanna or Savanna Plateau.","Pérégrain évolue en Prismillon (Motif Mangrove) à partir du niveau 12, hors d’un village, dans un de ces biomes : Plateau de savane ou Savane."],["Spewpa evolves into Vivillon (Sun Pattern) at level 12 or higher, outside a village, in this biome: Sunflower Plains.","Pérégrain évolue en Prismillon (Motif Zénith) à partir du niveau 12, hors d’un village, dans ce biome : Plaines de tournesols."],["Spewpa evolves into Vivillon (Tundra Pattern) at level 12 or higher, outside a village, in one of these biomes: Ice Spikes or Snowy Plains.","Pérégrain évolue en Prismillon (Motif Glace) à partir du niveau 12, hors d’un village, dans un de ces biomes : Plaines enneigées ou Stalagmites de glace."],["Spewpa evolves into Vivillon (Inferno Pattern) at level 12 or higher, in the Nether.","Pérégrain évolue en Prismillon (Motif Fournaise) à partir du niveau 12, dans le Nether."],["Spewpa evolves into Vivillon (Void Pattern) at level 12 or higher, in the End.","Pérégrain évolue en Prismillon (Motif Néant) à partir du niveau 12, dans l’End."],["Spewpa evolves into Vivillon (Forsaken Pattern) at level 12 or higher, in this biome: Deep Dark.","Pérégrain évolue en Prismillon (Motif Abandonné) à partir du niveau 12, dans ce biome : Abîmes."],["Spewpa evolves into Vivillon (Poké Ball Pattern) at level 12 or higher, once you already have the first 19 patterns.","Pérégrain évolue en Prismillon (Motif Poké Ball) à partir du niveau 12, quand tu as déjà les 19 premiers motifs."]],
+"at":"spewpa"
+},
+"vivillon":{
+"from":"spewpa",
+"at":"vivillon"
+},
+"litleo":{
+"to":["pyroar"],
+"say":[["Litleo evolves into Pyroar at level 35 or higher.","Hélionceau évolue en Némélios à partir du niveau 35."]],
+"at":"litleo"
+},
+"pyroar":{
+"from":"litleo",
+"at":"pyroar"
+},
+"flabebe":{
+"to":["floette"],
+"say":[["Flabébé evolves into Floette at level 19 or higher.","Flabébé évolue en Floette à partir du niveau 19."]],
+"more":[["Yellow Flower Flabébé evolves into Floette at level 19 or higher.","Flabébé Fleur Jaune évolue en Floette à partir du niveau 19."],["Orange Flower Flabébé evolves into Floette at level 19 or higher.","Flabébé Fleur Orange évolue en Floette à partir du niveau 19."],["Blue Flower Flabébé evolves into Floette at level 19 or higher.","Flabébé Fleur Bleue évolue en Floette à partir du niveau 19."],["White Flower Flabébé evolves into Floette at level 19 or higher.","Flabébé Fleur Blanche évolue en Floette à partir du niveau 19."]],
+"at":"flabebe"
+},
+"floette":{
+"from":"flabebe",
+"to":["florges"],
+"say":[["Floette evolves into Florges with a Shiny Stone.","Floette évolue en Florges avec une Pierre Éclat."]],
+"more":[["Yellow Flower Floette evolves into Florges with a Shiny Stone.","Floette Fleur Jaune évolue en Florges avec une Pierre Éclat."],["Orange Flower Floette evolves into Florges with a Shiny Stone.","Floette Fleur Orange évolue en Florges avec une Pierre Éclat."],["Blue Flower Floette evolves into Florges with a Shiny Stone.","Floette Fleur Bleue évolue en Florges avec une Pierre Éclat."],["White Flower Floette evolves into Florges with a Shiny Stone.","Floette Fleur Blanche évolue en Florges avec une Pierre Éclat."]],
+"at":"floette"
+},
+"florges":{
+"from":"floette",
+"at":"florges"
+},
+"skiddo":{
+"to":["gogoat"],
+"say":[["Skiddo evolves into Gogoat at level 32 or higher.","Cabriolaine évolue en Chevroum à partir du niveau 32."]],
+"at":"skiddo"
+},
+"gogoat":{
+"from":"skiddo",
+"at":"gogoat"
+},
+"pancham":{
+"to":["pangoro"],
+"say":[["Pancham evolves into Pangoro at level 32 or higher, with a Dark-type Pokémon in your party.","Pandespiègle évolue en Pandarbare à partir du niveau 32, avec un Pokémon de type Ténèbres dans ton équipe."]],
+"at":"pancham"
+},
+"pangoro":{
+"from":"pancham",
+"at":"pangoro"
+},
+"furfrou":{
+"at":"furfrou"
+},
+"espurr":{
+"to":["meowstic"],
+"say":[["Espurr evolves into Meowstic at level 25 or higher.","Psystigri évolue en Mistigrix à partir du niveau 25."]],
+"more":[["Espurr evolves into Meowstic (male) at level 25 or higher, if it is male.","Psystigri évolue en Mistigrix (mâle) à partir du niveau 25, si c’est un mâle."],["Espurr evolves into Meowstic (female) at level 25 or higher, if it is female.","Psystigri évolue en Mistigrix (femelle) à partir du niveau 25, si c’est une femelle."]],
+"at":"espurr"
+},
+"meowstic":{
+"from":"espurr",
+"at":"meowstic"
+},
+"honedge":{
+"to":["doublade"],
+"say":[["Honedge evolves into Doublade at level 35 or higher.","Monorpale évolue en Dimoclès à partir du niveau 35."]],
+"at":"honedge"
+},
+"doublade":{
+"from":"honedge",
+"to":["aegislash"],
+"say":[["Doublade evolves into Aegislash with a Dusk Stone.","Dimoclès évolue en Exagide avec une Pierre Nuit."]],
+"at":"doublade"
+},
+"aegislash":{
+"from":"doublade",
+"at":"aegislash"
+},
+"spritzee":{
+"to":["aromatisse"],
+"say":[["Spritzee evolves into Aromatisse while it holds a Sachet: trade it, or use a Link Cable on it.","Fluvetin évolue en Cocotine s’il tient un Sachet Senteur : échange-le, ou utilise un Fil de Liaison sur lui."]],
+"at":"spritzee"
+},
+"aromatisse":{
+"from":"spritzee",
+"at":"aromatisse"
+},
+"swirlix":{
+"to":["slurpuff"],
+"say":[["Swirlix evolves into Slurpuff while it holds a Whipped Dream: trade it, or use a Link Cable on it.","Sucroquin évolue en Cupcanaille s’il tient un Chantibonbon : échange-le, ou utilise un Fil de Liaison sur lui."]],
+"at":"swirlix"
+},
+"slurpuff":{
+"from":"swirlix",
+"at":"slurpuff"
+},
+"inkay":{
+"to":["malamar"],
+"say":[["Inkay evolves into Malamar at level 30 or higher, if Topsy-Turvy is one of its four moves (learned at level 36), or if its nickname is “Dinnerbone” or “Grumm”.","Sepiatop évolue en Sepiatroce à partir du niveau 30, si Renversement fait partie de ses quatre capacités (il l’apprend au niveau 36), ou s’il s’appelle « Dinnerbone » ou « Grumm »."]],
+"more":[["Inkay evolves into Malamar at level 30 or higher, if Topsy-Turvy is one of its four moves (learned at level 36).","Sepiatop évolue en Sepiatroce à partir du niveau 30, si Renversement fait partie de ses quatre capacités (il l’apprend au niveau 36)."],["Inkay evolves into Malamar at level 30 or higher, if its nickname is “Dinnerbone”.","Sepiatop évolue en Sepiatroce à partir du niveau 30, s’il s’appelle « Dinnerbone »."],["Inkay evolves into Malamar at level 30 or higher, if its nickname is “Grumm”.","Sepiatop évolue en Sepiatroce à partir du niveau 30, s’il s’appelle « Grumm »."]],
+"at":"inkay"
+},
+"malamar":{
+"from":"inkay",
+"at":"malamar"
+},
+"binacle":{
+"to":["barbaracle"],
+"say":[["Binacle evolves into Barbaracle at level 39 or higher.","Opermine évolue en Golgopathe à partir du niveau 39."]],
+"at":"binacle"
+},
+"barbaracle":{
+"from":"binacle",
+"at":"barbaracle"
+},
+"skrelp":{
+"to":["dragalge"],
+"say":[["Skrelp evolves into Dragalge at level 48 or higher.","Venalgue évolue en Kravarech à partir du niveau 48."]],
+"at":"skrelp"
+},
+"dragalge":{
+"from":"skrelp",
+"at":"dragalge"
+},
+"clauncher":{
+"to":["clawitzer"],
+"say":[["Clauncher evolves into Clawitzer at level 37 or higher.","Flingouste évolue en Gamblast à partir du niveau 37."]],
+"at":"clauncher"
+},
+"clawitzer":{
+"from":"clauncher",
+"at":"clawitzer"
+},
+"helioptile":{
+"to":["heliolisk"],
+"say":[["Helioptile evolves into Heliolisk with a Sun Stone.","Galvaran évolue en Iguolta avec une Pierre Soleil."]],
+"at":"helioptile"
+},
+"heliolisk":{
+"from":"helioptile",
+"at":"heliolisk"
+},
+"tyrunt":{
+"to":["tyrantrum"],
+"say":[["Tyrunt evolves into Tyrantrum during the day, at level 39 or higher.","Ptyranidur évolue en Rexillius le jour, à partir du niveau 39."]],
+"at":"tyrunt"
+},
+"tyrantrum":{
+"from":"tyrunt",
+"at":"tyrantrum"
+},
+"amaura":{
+"to":["aurorus"],
+"say":[["Amaura evolves into Aurorus at night, at level 39 or higher.","Amagara évolue en Dragmara la nuit, à partir du niveau 39."]],
+"at":"amaura"
+},
+"aurorus":{
+"from":"amaura",
+"at":"aurorus"
+},
+"sylveon":{
+"from":"eevee",
+"at":"sylveon"
+},
+"hawlucha":{
+"at":"hawlucha"
+},
+"dedenne":{
+"at":"dedenne"
+},
+"carbink":{
+"at":"carbink"
+},
+"goomy":{
+"to":["sliggoo"],
+"say":[["Goomy evolves into Sliggoo at level 40 or higher.","Mucuscule évolue en Colimucus à partir du niveau 40."],["Goomy evolves into Hisuian Sliggoo at level 40 or higher, in one of these biomes: Dripstone Caves or Lush Caves.","Mucuscule évolue en Colimucus de Hisui à partir du niveau 40, dans un de ces biomes : Cavernes de spéléothèmes ou Cavernes luxuriantes."],["Goomy with the Hisui bias evolves into Sliggoo at level 40 or higher, in one of these biomes: Mangrove Swamp or Swamp.","Mucuscule à l’aspect de Hisui évolue en Colimucus à partir du niveau 40, dans un de ces biomes : Marais ou Marais à mangroves."],["Goomy with the Hisui bias evolves into Hisuian Sliggoo at level 40 or higher.","Mucuscule à l’aspect de Hisui évolue en Colimucus de Hisui à partir du niveau 40."]],
+"at":"goomy"
+},
+"sliggoo":{
+"from":"goomy",
+"to":["goodra"],
+"say":[["Sliggoo evolves into Goodra while it is raining, at level 50 or higher.","Colimucus évolue en Muplodocus quand il pleut, à partir du niveau 50."],["Hisuian Sliggoo evolves into Hisuian Goodra while it is raining, at level 50 or higher.","Colimucus de Hisui évolue en Muplodocus de Hisui quand il pleut, à partir du niveau 50."]],
+"at":"sliggoo"
+},
+"goodra":{
+"from":"sliggoo",
+"at":"goodra"
+},
+"klefki":{
+"at":"klefki"
+},
+"phantump":{
+"to":["trevenant"],
+"say":[["Phantump evolves into Trevenant when traded, or with a Link Cable.","Brocélôme évolue en Desséliande par échange, ou avec un Fil de Liaison."]],
+"at":"phantump"
+},
+"trevenant":{
+"from":"phantump",
+"at":"trevenant"
+},
+"pumpkaboo":{
+"to":["gourgeist"],
+"say":[["Pumpkaboo evolves into Gourgeist when traded, or with a Link Cable.","Pitrouille évolue en Banshitrouye par échange, ou avec un Fil de Liaison."]],
+"more":[["Small Variety Pumpkaboo evolves into Gourgeist when traded, or with a Link Cable.","Pitrouille Taille Mini évolue en Banshitrouye par échange, ou avec un Fil de Liaison."],["Large Variety Pumpkaboo evolves into Gourgeist when traded, or with a Link Cable.","Pitrouille Taille Maxi évolue en Banshitrouye par échange, ou avec un Fil de Liaison."],["Jumbo Variety Pumpkaboo evolves into Gourgeist when traded, or with a Link Cable.","Pitrouille Taille Ultra évolue en Banshitrouye par échange, ou avec un Fil de Liaison."]],
+"at":"pumpkaboo"
+},
+"gourgeist":{
+"from":"pumpkaboo",
+"at":"gourgeist"
+},
+"bergmite":{
+"to":["avalugg"],
+"say":[["Bergmite evolves into Avalugg at level 37 or higher.","Grelaçon évolue en Séracrawl à partir du niveau 37."],["Bergmite evolves into Hisuian Avalugg at level 37 or higher, in one of these biomes: Frozen Peaks or Ice Spikes.","Grelaçon évolue en Séracrawl de Hisui à partir du niveau 37, dans un de ces biomes : Pics gelés ou Stalagmites de glace."],["Bergmite with the Hisui bias evolves into Avalugg at level 37 or higher, in one of these biomes: Deep Frozen Ocean or Frozen Ocean.","Grelaçon à l’aspect de Hisui évolue en Séracrawl à partir du niveau 37, dans un de ces biomes : Océan gelé ou Océan gelé profond."],["Bergmite with the Hisui bias evolves into Hisuian Avalugg at level 37 or higher.","Grelaçon à l’aspect de Hisui évolue en Séracrawl de Hisui à partir du niveau 37."]],
+"at":"bergmite"
+},
+"avalugg":{
+"from":"bergmite",
+"at":"avalugg"
+},
+"noibat":{
+"to":["noivern"],
+"say":[["Noibat evolves into Noivern at level 48 or higher.","Sonistrelle évolue en Bruyverne à partir du niveau 48."]],
+"at":"noibat"
+},
+"noivern":{
+"from":"noibat",
+"at":"noivern"
+},
+"xerneas":{
+"at":"xerneas"
+},
+"yveltal":{
+"at":"yveltal"
+},
+"zygarde":{
+"at":"zygarde"
+},
+"diancie":{
+"at":"diancie"
+},
+"hoopa":{
+"at":"hoopa"
+},
+"volcanion":{
+"at":"volcanion"
+},
+"rowlet":{
+"to":["dartrix"],
+"say":[["Rowlet evolves into Dartrix at level 17 or higher.","Brindibou évolue en Efflèche à partir du niveau 17."]],
+"more":[["Rowlet with the Hisui bias evolves into Dartrix at level 17 or higher.","Brindibou à l’aspect de Hisui évolue en Efflèche à partir du niveau 17."]],
+"at":"rowlet"
+},
+"dartrix":{
+"from":"rowlet",
+"to":["decidueye"],
+"say":[["Dartrix evolves into Decidueye at level 34 or higher.","Efflèche évolue en Archéduc à partir du niveau 34."],["Dartrix evolves into Hisuian Decidueye at level 36 or higher, in one of these biomes: Grove or Snowy Taiga.","Efflèche évolue en Archéduc de Hisui à partir du niveau 36, dans un de ces biomes : Bosquet ou Taïga enneigée."],["Dartrix with the Hisui bias evolves into Decidueye at level 34 or higher, in one of these biomes: Birch Forest, Cherry Grove, Dark Forest, Flower Forest, Forest, Grove, Old Growth Birch Forest, Old Growth Pine Taiga, Old Growth Spruce Taiga, Snowy Taiga or Taiga.","Efflèche à l’aspect de Hisui évolue en Archéduc à partir du niveau 34, dans un de ces biomes : Bosquet, Bosquet de cerisiers, Forêt, Forêt ancienne de bouleaux, Forêt de bouleaux, Forêt fleurie, Forêt sombre, Taïga, Taïga ancienne de pins, Taïga ancienne de sapins ou Taïga enneigée."],["Dartrix with the Hisui bias evolves into Hisuian Decidueye at level 36 or higher.","Efflèche à l’aspect de Hisui évolue en Archéduc de Hisui à partir du niveau 36."]],
+"at":"dartrix"
+},
+"decidueye":{
+"from":"dartrix",
+"at":"decidueye"
+},
+"litten":{
+"to":["torracat"],
+"say":[["Litten evolves into Torracat at level 17 or higher.","Flamiaou évolue en Matoufeu à partir du niveau 17."]],
+"at":"litten"
+},
+"torracat":{
+"from":"litten",
+"to":["incineroar"],
+"say":[["Torracat evolves into Incineroar at level 34 or higher.","Matoufeu évolue en Félinferno à partir du niveau 34."]],
+"at":"torracat"
+},
+"incineroar":{
+"from":"torracat",
+"at":"incineroar"
+},
+"popplio":{
+"to":["brionne"],
+"say":[["Popplio evolves into Brionne at level 17 or higher.","Otaquin évolue en Otarlette à partir du niveau 17."]],
+"at":"popplio"
+},
+"brionne":{
+"from":"popplio",
+"to":["primarina"],
+"say":[["Brionne evolves into Primarina at level 34 or higher.","Otarlette évolue en Oratoria à partir du niveau 34."]],
+"at":"brionne"
+},
+"primarina":{
+"from":"brionne",
+"at":"primarina"
+},
+"pikipek":{
+"to":["trumbeak"],
+"say":[["Pikipek evolves into Trumbeak at level 14 or higher.","Picassaut évolue en Piclairon à partir du niveau 14."]],
+"at":"pikipek"
+},
+"trumbeak":{
+"from":"pikipek",
+"to":["toucannon"],
+"say":[["Trumbeak evolves into Toucannon at level 28 or higher.","Piclairon évolue en Bazoucan à partir du niveau 28."]],
+"at":"trumbeak"
+},
+"toucannon":{
+"from":"trumbeak",
+"at":"toucannon"
+},
+"yungoos":{
+"to":["gumshoos"],
+"say":[["Yungoos evolves into Gumshoos during the day, at level 20 or higher.","Manglouton évolue en Argouste le jour, à partir du niveau 20."]],
+"at":"yungoos"
+},
+"gumshoos":{
+"from":"yungoos",
+"at":"gumshoos"
+},
+"grubbin":{
+"to":["charjabug"],
+"say":[["Grubbin evolves into Charjabug at level 20 or higher.","Larvibule évolue en Chrysapile à partir du niveau 20."]],
+"at":"grubbin"
+},
+"charjabug":{
+"from":"grubbin",
+"to":["vikavolt"],
+"say":[["Charjabug evolves into Vikavolt with a Thunder Stone.","Chrysapile évolue en Lucanon avec une Pierre Foudre."]],
+"at":"charjabug"
+},
+"vikavolt":{
+"from":"charjabug",
+"at":"vikavolt"
+},
+"crabrawler":{
+"to":["crabominable"],
+"say":[["Crabrawler evolves into Crabominable with an Ice Stone.","Crabagarre évolue en Crabominable avec une Pierre Glace."]],
+"at":"crabrawler"
+},
+"crabominable":{
+"from":"crabrawler",
+"at":"crabominable"
+},
+"oricorio":{
+"at":"oricorio"
+},
+"cutiefly":{
+"to":["ribombee"],
+"say":[["Cutiefly evolves into Ribombee at level 25 or higher.","Bombydou évolue en Rubombelle à partir du niveau 25."]],
+"at":"cutiefly"
+},
+"ribombee":{
+"from":"cutiefly",
+"at":"ribombee"
+},
+"rockruff":{
+"to":["lycanroc"],
+"say":[["Rockruff evolves into Lycanroc (Midday Form) during the day, at level 25 or higher.","Rocabot évolue en Lougaroc (Forme Diurne) le jour, à partir du niveau 25."],["Rockruff evolves into Lycanroc (Midnight Form) at night, at level 25 or higher.","Rocabot évolue en Lougaroc (Forme Nocturne) la nuit, à partir du niveau 25."],["Dusk Rockruff evolves into Lycanroc (Dusk Form) at dusk, at level 25 or higher.","Rocabot Forme Crépusculaire évolue en Lougaroc (Forme Crépusculaire) au crépuscule, à partir du niveau 25."]],
+"at":"rockruff"
+},
+"lycanroc":{
+"from":"rockruff",
+"at":"lycanroc"
+},
+"wishiwashi":{
+"at":"wishiwashi"
+},
+"mareanie":{
+"to":["toxapex"],
+"say":[["Mareanie evolves into Toxapex at level 38 or higher.","Vorastérie évolue en Prédastérie à partir du niveau 38."]],
+"at":"mareanie"
+},
+"toxapex":{
+"from":"mareanie",
+"at":"toxapex"
+},
+"mudbray":{
+"to":["mudsdale"],
+"say":[["Mudbray evolves into Mudsdale at level 30 or higher.","Tiboudet évolue en Bourrinos à partir du niveau 30."]],
+"at":"mudbray"
+},
+"mudsdale":{
+"from":"mudbray",
+"at":"mudsdale"
+},
+"dewpider":{
+"to":["araquanid"],
+"say":[["Dewpider evolves into Araquanid at level 22 or higher.","Araqua évolue en Tarenbulle à partir du niveau 22."]],
+"at":"dewpider"
+},
+"araquanid":{
+"from":"dewpider",
+"at":"araquanid"
+},
+"fomantis":{
+"to":["lurantis"],
+"say":[["Fomantis evolves into Lurantis during the day, at level 34 or higher.","Mimantis évolue en Floramantis le jour, à partir du niveau 34."]],
+"at":"fomantis"
+},
+"lurantis":{
+"from":"fomantis",
+"at":"lurantis"
+},
+"morelull":{
+"to":["shiinotic"],
+"say":[["Morelull evolves into Shiinotic at level 24 or higher.","Spododo évolue en Lampignon à partir du niveau 24."]],
+"at":"morelull"
+},
+"shiinotic":{
+"from":"morelull",
+"at":"shiinotic"
+},
+"salandit":{
+"to":["salazzle"],
+"say":[["Salandit evolves into Salazzle at level 33 or higher, if it is female.","Tritox évolue en Malamandre à partir du niveau 33, si c’est une femelle."],["A male Salandit does not evolve.","Un Tritox mâle n’évolue pas."]],
+"at":"salandit"
+},
+"salazzle":{
+"from":"salandit",
+"at":"salazzle"
+},
+"stufful":{
+"to":["bewear"],
+"say":[["Stufful evolves into Bewear at level 27 or higher.","Nounourson évolue en Chelours à partir du niveau 27."]],
+"at":"stufful"
+},
+"bewear":{
+"from":"stufful",
+"at":"bewear"
+},
+"bounsweet":{
+"to":["steenee"],
+"say":[["Bounsweet evolves into Steenee at level 18 or higher.","Croquine évolue en Candine à partir du niveau 18."]],
+"at":"bounsweet"
+},
+"steenee":{
+"from":"bounsweet",
+"to":["tsareena"],
+"say":[["Steenee evolves into Tsareena once Stomp is one of its four moves (learned at level 28).","Candine évolue en Sucreine dès qu’Écrasement fait partie de ses quatre capacités (il l’apprend au niveau 28)."]],
+"at":"steenee"
+},
+"tsareena":{
+"from":"steenee",
+"at":"tsareena"
+},
+"comfey":{
+"at":"comfey"
+},
+"oranguru":{
+"at":"oranguru"
+},
+"passimian":{
+"at":"passimian"
+},
+"wimpod":{
+"to":["golisopod"],
+"say":[["Wimpod evolves into Golisopod at level 30 or higher.","Sovkipou évolue en Sarmuraï à partir du niveau 30."]],
+"at":"wimpod"
+},
+"golisopod":{
+"from":"wimpod",
+"at":"golisopod"
+},
+"sandygast":{
+"to":["palossand"],
+"say":[["Sandygast evolves into Palossand at level 42 or higher.","Bacabouh évolue en Trépassable à partir du niveau 42."]],
+"at":"sandygast"
+},
+"palossand":{
+"from":"sandygast",
+"at":"palossand"
+},
+"pyukumuku":{
+"at":"pyukumuku"
+},
+"typenull":{
+"at":"type-null"
+},
+"silvally":{
+"from":"typenull",
+"at":"silvally"
+},
+"minior":{
+"at":"minior"
+},
+"komala":{
+"at":"komala"
+},
+"turtonator":{
+"at":"turtonator"
+},
+"togedemaru":{
+"at":"togedemaru"
+},
+"mimikyu":{
+"at":"mimikyu"
+},
+"bruxish":{
+"at":"bruxish"
+},
+"drampa":{
+"at":"drampa"
+},
+"dhelmise":{
+"at":"dhelmise"
+},
+"jangmoo":{
+"to":["hakamoo"],
+"say":[["Jangmo-o evolves into Hakamo-o at level 35 or higher.","Bébécaille évolue en Écaïd à partir du niveau 35."]],
+"at":"jangmo-o"
+},
+"hakamoo":{
+"from":"jangmoo",
+"to":["kommoo"],
+"say":[["Hakamo-o evolves into Kommo-o at level 45 or higher.","Écaïd évolue en Ékaïser à partir du niveau 45."]],
+"at":"hakamo-o"
+},
+"kommoo":{
+"from":"hakamoo",
+"at":"kommo-o"
+},
+"tapukoko":{
+"at":"tapu-koko"
+},
+"tapulele":{
+"at":"tapu-lele"
+},
+"tapubulu":{
+"at":"tapu-bulu"
+},
+"tapufini":{
+"at":"tapu-fini"
+},
+"cosmog":{
+"at":"cosmog"
+},
+"cosmoem":{
+"from":"cosmog",
+"at":"cosmoem"
+},
+"solgaleo":{
+"from":"cosmoem",
+"at":"solgaleo"
+},
+"lunala":{
+"from":"cosmoem",
+"at":"lunala"
+},
+"nihilego":{
+"at":"nihilego"
+},
+"buzzwole":{
+"at":"buzzwole"
+},
+"pheromosa":{
+"at":"pheromosa"
+},
+"xurkitree":{
+"at":"xurkitree"
+},
+"celesteela":{
+"at":"celesteela"
+},
+"kartana":{
+"at":"kartana"
+},
+"guzzlord":{
+"at":"guzzlord"
+},
+"necrozma":{
+"at":"necrozma"
+},
+"magearna":{
+"at":"magearna"
+},
+"marshadow":{
+"at":"marshadow"
+},
+"poipole":{
+"to":["naganadel"],
+"say":[["Poipole evolves into Naganadel once Dragon Pulse is one of its four moves (learned at level 1).","Vémini évolue en Mandrillon dès que Draco-Choc fait partie de ses quatre capacités (il l’apprend dès le niveau 1)."]],
+"at":"poipole"
+},
+"naganadel":{
+"from":"poipole",
+"at":"naganadel"
+},
+"stakataka":{
+"at":"stakataka"
+},
+"blacephalon":{
+"at":"blacephalon"
+},
+"zeraora":{
+"at":"zeraora"
+},
+"meltan":{
+"at":"meltan"
+},
+"melmetal":{
+"at":"melmetal"
+},
+"grookey":{
+"to":["thwackey"],
+"say":[["Grookey evolves into Thwackey at level 16 or higher.","Ouistempo évolue en Badabouin à partir du niveau 16."]],
+"at":"grookey"
+},
+"thwackey":{
+"from":"grookey",
+"to":["rillaboom"],
+"say":[["Thwackey evolves into Rillaboom at level 35 or higher.","Badabouin évolue en Gorythmic à partir du niveau 35."]],
+"at":"thwackey"
+},
+"rillaboom":{
+"from":"thwackey",
+"at":"rillaboom"
+},
+"scorbunny":{
+"to":["raboot"],
+"say":[["Scorbunny evolves into Raboot at level 16 or higher.","Flambino évolue en Lapyro à partir du niveau 16."]],
+"at":"scorbunny"
+},
+"raboot":{
+"from":"scorbunny",
+"to":["cinderace"],
+"say":[["Raboot evolves into Cinderace at level 35 or higher.","Lapyro évolue en Pyrobut à partir du niveau 35."]],
+"at":"raboot"
+},
+"cinderace":{
+"from":"raboot",
+"at":"cinderace"
+},
+"sobble":{
+"to":["drizzile"],
+"say":[["Sobble evolves into Drizzile at level 16 or higher.","Larméléon évolue en Arrozard à partir du niveau 16."]],
+"at":"sobble"
+},
+"drizzile":{
+"from":"sobble",
+"to":["inteleon"],
+"say":[["Drizzile evolves into Inteleon at level 35 or higher.","Arrozard évolue en Lézargus à partir du niveau 35."]],
+"at":"drizzile"
+},
+"inteleon":{
+"from":"drizzile",
+"at":"inteleon"
+},
+"skwovet":{
+"to":["greedent"],
+"say":[["Skwovet evolves into Greedent at level 24 or higher.","Rongourmand évolue en Rongrigou à partir du niveau 24."]],
+"at":"skwovet"
+},
+"greedent":{
+"from":"skwovet",
+"at":"greedent"
+},
+"rookidee":{
+"to":["corvisquire"],
+"say":[["Rookidee evolves into Corvisquire at level 18 or higher.","Minisange évolue en Bleuseille à partir du niveau 18."]],
+"at":"rookidee"
+},
+"corvisquire":{
+"from":"rookidee",
+"to":["corviknight"],
+"say":[["Corvisquire evolves into Corviknight at level 38 or higher.","Bleuseille évolue en Corvaillus à partir du niveau 38."]],
+"at":"corvisquire"
+},
+"corviknight":{
+"from":"corvisquire",
+"at":"corviknight"
+},
+"blipbug":{
+"at":"blipbug"
+},
+"dottler":{
+"from":"blipbug",
+"at":"dottler"
+},
+"orbeetle":{
+"from":"dottler",
+"at":"orbeetle"
+},
+"nickit":{
+"to":["thievul"],
+"say":[["Nickit evolves into Thievul at level 18 or higher.","Goupilou évolue en Roublenard à partir du niveau 18."]],
+"at":"nickit"
+},
+"thievul":{
+"from":"nickit",
+"at":"thievul"
+},
+"gossifleur":{
+"to":["eldegoss"],
+"say":[["Gossifleur evolves into Eldegoss at level 20 or higher.","Tournicoton évolue en Blancoton à partir du niveau 20."]],
+"at":"gossifleur"
+},
+"eldegoss":{
+"from":"gossifleur",
+"at":"eldegoss"
+},
+"wooloo":{
+"to":["dubwool"],
+"say":[["Wooloo evolves into Dubwool at level 24 or higher.","Moumouton évolue en Moumouflon à partir du niveau 24."]],
+"at":"wooloo"
+},
+"dubwool":{
+"from":"wooloo",
+"at":"dubwool"
+},
+"chewtle":{
+"to":["drednaw"],
+"say":[["Chewtle evolves into Drednaw at level 22 or higher.","Khélocrok évolue en Torgamord à partir du niveau 22."]],
+"at":"chewtle"
+},
+"drednaw":{
+"from":"chewtle",
+"at":"drednaw"
+},
+"yamper":{
+"to":["boltund"],
+"say":[["Yamper evolves into Boltund at level 25 or higher.","Voltoutou évolue en Fulgudog à partir du niveau 25."]],
+"at":"yamper"
+},
+"boltund":{
+"from":"yamper",
+"at":"boltund"
+},
+"rolycoly":{
+"to":["carkol"],
+"say":[["Rolycoly evolves into Carkol at level 18 or higher.","Charbi évolue en Wagomine à partir du niveau 18."]],
+"at":"rolycoly"
+},
+"carkol":{
+"from":"rolycoly",
+"to":["coalossal"],
+"say":[["Carkol evolves into Coalossal at level 34 or higher.","Wagomine évolue en Monthracite à partir du niveau 34."]],
+"at":"carkol"
+},
+"coalossal":{
+"from":"carkol",
+"at":"coalossal"
+},
+"applin":{
+"to":["flapple","appletun","dipplin"],
+"say":[["Applin evolves into Flapple with a Tart Apple.","Verpom évolue en Pomdrapi avec une Pomme Acidulée."],["Applin evolves into Appletun with a Sweet Apple.","Verpom évolue en Dratatin avec une Pomme Sucrée."],["Applin evolves into Dipplin with a Syrupy Apple.","Verpom évolue en Pomdramour avec une Pomme Nectar."]],
+"at":"applin"
+},
+"flapple":{
+"from":"applin",
+"at":"flapple"
+},
+"appletun":{
+"from":"applin",
+"at":"appletun"
+},
+"silicobra":{
+"to":["sandaconda"],
+"say":[["Silicobra evolves into Sandaconda at level 36 or higher.","Dunaja évolue en Dunaconda à partir du niveau 36."]],
+"at":"silicobra"
+},
+"sandaconda":{
+"from":"silicobra",
+"at":"sandaconda"
+},
+"cramorant":{
+"at":"cramorant"
+},
+"arrokuda":{
+"to":["barraskewda"],
+"say":[["Arrokuda evolves into Barraskewda at level 26 or higher.","Embrochet évolue en Hastacuda à partir du niveau 26."]],
+"at":"arrokuda"
+},
+"barraskewda":{
+"from":"arrokuda",
+"at":"barraskewda"
+},
+"toxel":{
+"to":["toxtricity"],
+"say":[["Toxel evolves into Toxtricity at level 30 or higher. The nature it was born with decides the form, Amped or Low Key.","Toxizap évolue en Salarsen à partir du niveau 30. Sa nature de naissance décide de la forme, Aigüe ou Grave."]],
+"more":[["Toxel evolves into Toxtricity (Amped Form) at level 30 or higher, if the nature it was born with is Hardy.","Toxizap évolue en Salarsen (Forme Aigüe) à partir du niveau 30, si sa nature de naissance est « Hardi »."],["Toxel evolves into Toxtricity (Amped Form) at level 30 or higher, if the nature it was born with is Brave.","Toxizap évolue en Salarsen (Forme Aigüe) à partir du niveau 30, si sa nature de naissance est « Brave »."],["Toxel evolves into Toxtricity (Amped Form) at level 30 or higher, if the nature it was born with is Adamant.","Toxizap évolue en Salarsen (Forme Aigüe) à partir du niveau 30, si sa nature de naissance est « Rigide »."],["Toxel evolves into Toxtricity (Amped Form) at level 30 or higher, if the nature it was born with is Naughty.","Toxizap évolue en Salarsen (Forme Aigüe) à partir du niveau 30, si sa nature de naissance est « Mauvais »."],["Toxel evolves into Toxtricity (Amped Form) at level 30 or higher, if the nature it was born with is Docile.","Toxizap évolue en Salarsen (Forme Aigüe) à partir du niveau 30, si sa nature de naissance est « Docile »."],["Toxel evolves into Toxtricity (Amped Form) at level 30 or higher, if the nature it was born with is Impish.","Toxizap évolue en Salarsen (Forme Aigüe) à partir du niveau 30, si sa nature de naissance est « Malin »."],["Toxel evolves into Toxtricity (Amped Form) at level 30 or higher, if the nature it was born with is Lax.","Toxizap évolue en Salarsen (Forme Aigüe) à partir du niveau 30, si sa nature de naissance est « Lâche »."],["Toxel evolves into Toxtricity (Amped Form) at level 30 or higher, if the nature it was born with is Hasty.","Toxizap évolue en Salarsen (Forme Aigüe) à partir du niveau 30, si sa nature de naissance est « Pressé »."],["Toxel evolves into Toxtricity (Amped Form) at level 30 or higher, if the nature it was born with is Jolly.","Toxizap évolue en Salarsen (Forme Aigüe) à partir du niveau 30, si sa nature de naissance est « Jovial »."],["Toxel evolves into Toxtricity (Amped Form) at level 30 or higher, if the nature it was born with is Naive.","Toxizap évolue en Salarsen (Forme Aigüe) à partir du niveau 30, si sa nature de naissance est « Naïf »."],["Toxel evolves into Toxtricity (Amped Form) at level 30 or higher, if the nature it was born with is Rash.","Toxizap évolue en Salarsen (Forme Aigüe) à partir du niveau 30, si sa nature de naissance est « Foufou »."],["Toxel evolves into Toxtricity (Amped Form) at level 30 or higher, if the nature it was born with is Sassy.","Toxizap évolue en Salarsen (Forme Aigüe) à partir du niveau 30, si sa nature de naissance est « Malpoli »."],["Toxel evolves into Toxtricity (Amped Form) at level 30 or higher, if the nature it was born with is Quirky.","Toxizap évolue en Salarsen (Forme Aigüe) à partir du niveau 30, si sa nature de naissance est « Bizarre »."],["Toxel evolves into Toxtricity (Low Key Form) at level 30 or higher, if the nature it was born with is Lonely.","Toxizap évolue en Salarsen (Forme Grave) à partir du niveau 30, si sa nature de naissance est « Solo »."],["Toxel evolves into Toxtricity (Low Key Form) at level 30 or higher, if the nature it was born with is Bold.","Toxizap évolue en Salarsen (Forme Grave) à partir du niveau 30, si sa nature de naissance est « Assuré »."],["Toxel evolves into Toxtricity (Low Key Form) at level 30 or higher, if the nature it was born with is Relaxed.","Toxizap évolue en Salarsen (Forme Grave) à partir du niveau 30, si sa nature de naissance est « Relax »."],["Toxel evolves into Toxtricity (Low Key Form) at level 30 or higher, if the nature it was born with is Timid.","Toxizap évolue en Salarsen (Forme Grave) à partir du niveau 30, si sa nature de naissance est « Timide »."],["Toxel evolves into Toxtricity (Low Key Form) at level 30 or higher, if the nature it was born with is Serious.","Toxizap évolue en Salarsen (Forme Grave) à partir du niveau 30, si sa nature de naissance est « Sérieux »."],["Toxel evolves into Toxtricity (Low Key Form) at level 30 or higher, if the nature it was born with is Modest.","Toxizap évolue en Salarsen (Forme Grave) à partir du niveau 30, si sa nature de naissance est « Modeste »."],["Toxel evolves into Toxtricity (Low Key Form) at level 30 or higher, if the nature it was born with is Mild.","Toxizap évolue en Salarsen (Forme Grave) à partir du niveau 30, si sa nature de naissance est « Doux »."],["Toxel evolves into Toxtricity (Low Key Form) at level 30 or higher, if the nature it was born with is Quiet.","Toxizap évolue en Salarsen (Forme Grave) à partir du niveau 30, si sa nature de naissance est « Discret »."],["Toxel evolves into Toxtricity (Low Key Form) at level 30 or higher, if the nature it was born with is Bashful.","Toxizap évolue en Salarsen (Forme Grave) à partir du niveau 30, si sa nature de naissance est « Pudique »."],["Toxel evolves into Toxtricity (Low Key Form) at level 30 or higher, if the nature it was born with is Calm.","Toxizap évolue en Salarsen (Forme Grave) à partir du niveau 30, si sa nature de naissance est « Calme »."],["Toxel evolves into Toxtricity (Low Key Form) at level 30 or higher, if the nature it was born with is Gentle.","Toxizap évolue en Salarsen (Forme Grave) à partir du niveau 30, si sa nature de naissance est « Gentil »."],["Toxel evolves into Toxtricity (Low Key Form) at level 30 or higher, if the nature it was born with is Careful.","Toxizap évolue en Salarsen (Forme Grave) à partir du niveau 30, si sa nature de naissance est « Prudent »."]],
+"at":"toxel"
+},
+"toxtricity":{
+"from":"toxel",
+"at":"toxtricity"
+},
+"sizzlipede":{
+"to":["centiskorch"],
+"say":[["Sizzlipede evolves into Centiskorch at level 28 or higher.","Grillepattes évolue en Scolocendre à partir du niveau 28."]],
+"at":"sizzlipede"
+},
+"centiskorch":{
+"from":"sizzlipede",
+"at":"centiskorch"
+},
+"clobbopus":{
+"to":["grapploct"],
+"say":[["Clobbopus evolves into Grapploct once Taunt is one of its four moves (learned at level 35).","Poulpaf évolue en Krakos dès que Provoc fait partie de ses quatre capacités (il l’apprend au niveau 35)."]],
+"at":"clobbopus"
+},
+"grapploct":{
+"from":"clobbopus",
+"at":"grapploct"
+},
+"sinistea":{
+"to":["polteageist"],
+"say":[["Sinistea evolves into Polteageist (Phony Form) with a Cracked Pot.","Théffroi évolue en Polthégeist (Forme Contrefaçon) avec une Théière Fêlée."],["Antique Sinistea evolves into Polteageist (Antique Form) with a Chipped Pot.","Théffroi Forme Authentique évolue en Polthégeist (Forme Authentique) avec une Théière Ébréchée."]],
+"at":"sinistea"
+},
+"polteageist":{
+"from":"sinistea",
+"at":"polteageist"
+},
+"hatenna":{
+"to":["hattrem"],
+"say":[["Hatenna evolves into Hattrem at level 32 or higher.","Bibichut évolue en Chapotus à partir du niveau 32."]],
+"at":"hatenna"
+},
+"hattrem":{
+"from":"hatenna",
+"to":["hatterene"],
+"say":[["Hattrem evolves into Hatterene at level 42 or higher.","Chapotus évolue en Sorcilence à partir du niveau 42."]],
+"at":"hattrem"
+},
+"hatterene":{
+"from":"hattrem",
+"at":"hatterene"
+},
+"impidimp":{
+"to":["morgrem"],
+"say":[["Impidimp evolves into Morgrem at level 32 or higher.","Grimalin évolue en Fourbelin à partir du niveau 32."]],
+"at":"impidimp"
+},
+"morgrem":{
+"from":"impidimp",
+"to":["grimmsnarl"],
+"say":[["Morgrem evolves into Grimmsnarl at level 42 or higher.","Fourbelin évolue en Angoliath à partir du niveau 42."]],
+"at":"morgrem"
+},
+"grimmsnarl":{
+"from":"morgrem",
+"at":"grimmsnarl"
+},
+"obstagoon":{
+"from":"linoone",
+"at":"obstagoon"
+},
+"perrserker":{
+"from":"meowth",
+"at":"perrserker"
+},
+"cursola":{
+"from":"corsola",
+"at":"cursola"
+},
+"sirfetchd":{
+"from":"farfetchd",
+"at":"sirfetchd"
+},
+"mrrime":{
+"from":"mrmime",
+"at":"mr-rime"
+},
+"runerigus":{
+"from":"yamask",
+"at":"runerigus"
+},
+"milcery":{
+"to":["alcremie"],
+"say":[["Milcery evolves into Alcremie as soon as it holds a sweet. The time of day and the number of sweets decide the cream.","Crèmy évolue en Charmilly dès qu’il tient une confiserie en sucre. L’heure et le nombre de confiseries décident de la crème."]],
+"more":[["Milcery evolves into Alcremie (Vanilla Cream, Strawberry Sweet) during the day, while it holds a Strawberry Sweet.","Crèmy évolue en Charmilly (Lait Vanille, Fraise en Sucre) le jour, s’il tient une Fraise en Sucre."],["Milcery evolves into Alcremie (Vanilla Cream, Love Sweet) during the day, while it holds a Love Sweet.","Crèmy évolue en Charmilly (Lait Vanille, Bonbon Amour) le jour, s’il tient un Bonbon Amour."],["Milcery evolves into Alcremie (Vanilla Cream, Berry Sweet) during the day, while it holds a Berry Sweet.","Crèmy évolue en Charmilly (Lait Vanille, Baie en Sucre) le jour, s’il tient une Baie en Sucre."],["Milcery evolves into Alcremie (Vanilla Cream, Clover Sweet) during the day, while it holds a Clover Sweet.","Crèmy évolue en Charmilly (Lait Vanille, Trèfle en Sucre) le jour, s’il tient un Trèfle en Sucre."],["Milcery evolves into Alcremie (Vanilla Cream, Flower Sweet) during the day, while it holds a Flower Sweet.","Crèmy évolue en Charmilly (Lait Vanille, Fleur en Sucre) le jour, s’il tient une Fleur en Sucre."],["Milcery evolves into Alcremie (Vanilla Cream, Star Sweet) during the day, while it holds a Star Sweet.","Crèmy évolue en Charmilly (Lait Vanille, Étoile en Sucre) le jour, s’il tient une Étoile en Sucre."],["Milcery evolves into Alcremie (Vanilla Cream, Ribbon Sweet) during the day, while it holds a Ribbon Sweet.","Crèmy évolue en Charmilly (Lait Vanille, Ruban en Sucre) le jour, s’il tient un Ruban en Sucre."],["Milcery evolves into Alcremie (Ruby Cream, Strawberry Sweet) during the day, while it holds a Strawberry Sweet.","Crèmy évolue en Charmilly (Lait Ruby, Fraise en Sucre) le jour, s’il tient une Fraise en Sucre."],["Milcery evolves into Alcremie (Ruby Cream, Love Sweet) during the day, while it holds a Love Sweet.","Crèmy évolue en Charmilly (Lait Ruby, Bonbon Amour) le jour, s’il tient un Bonbon Amour."],["Milcery evolves into Alcremie (Ruby Cream, Berry Sweet) during the day, while it holds a Berry Sweet.","Crèmy évolue en Charmilly (Lait Ruby, Baie en Sucre) le jour, s’il tient une Baie en Sucre."],["Milcery evolves into Alcremie (Ruby Cream, Clover Sweet) during the day, while it holds a Clover Sweet.","Crèmy évolue en Charmilly (Lait Ruby, Trèfle en Sucre) le jour, s’il tient un Trèfle en Sucre."],["Milcery evolves into Alcremie (Ruby Cream, Flower Sweet) during the day, while it holds a Flower Sweet.","Crèmy évolue en Charmilly (Lait Ruby, Fleur en Sucre) le jour, s’il tient une Fleur en Sucre."],["Milcery evolves into Alcremie (Ruby Cream, Star Sweet) during the day, while it holds a Star Sweet.","Crèmy évolue en Charmilly (Lait Ruby, Étoile en Sucre) le jour, s’il tient une Étoile en Sucre."],["Milcery evolves into Alcremie (Ruby Cream, Ribbon Sweet) during the day, while it holds a Ribbon Sweet.","Crèmy évolue en Charmilly (Lait Ruby, Ruban en Sucre) le jour, s’il tient un Ruban en Sucre."],["Milcery evolves into Alcremie (Matcha Cream, Strawberry Sweet) at night, while it holds a Strawberry Sweet.","Crèmy évolue en Charmilly (Lait Matcha, Fraise en Sucre) la nuit, s’il tient une Fraise en Sucre."],["Milcery evolves into Alcremie (Matcha Cream, Love Sweet) at night, while it holds a Love Sweet.","Crèmy évolue en Charmilly (Lait Matcha, Bonbon Amour) la nuit, s’il tient un Bonbon Amour."],["Milcery evolves into Alcremie (Matcha Cream, Berry Sweet) at night, while it holds a Berry Sweet.","Crèmy évolue en Charmilly (Lait Matcha, Baie en Sucre) la nuit, s’il tient une Baie en Sucre."],["Milcery evolves into Alcremie (Matcha Cream, Clover Sweet) at night, while it holds a Clover Sweet.","Crèmy évolue en Charmilly (Lait Matcha, Trèfle en Sucre) la nuit, s’il tient un Trèfle en Sucre."],["Milcery evolves into Alcremie (Matcha Cream, Flower Sweet) at night, while it holds a Flower Sweet.","Crèmy évolue en Charmilly (Lait Matcha, Fleur en Sucre) la nuit, s’il tient une Fleur en Sucre."],["Milcery evolves into Alcremie (Matcha Cream, Star Sweet) at night, while it holds a Star Sweet.","Crèmy évolue en Charmilly (Lait Matcha, Étoile en Sucre) la nuit, s’il tient une Étoile en Sucre."],["Milcery evolves into Alcremie (Matcha Cream, Ribbon Sweet) at night, while it holds a Ribbon Sweet.","Crèmy évolue en Charmilly (Lait Matcha, Ruban en Sucre) la nuit, s’il tient un Ruban en Sucre."],["Milcery evolves into Alcremie (Mint Cream, Strawberry Sweet) at night, while it holds a Strawberry Sweet.","Crèmy évolue en Charmilly (Lait Menthe, Fraise en Sucre) la nuit, s’il tient une Fraise en Sucre."],["Milcery evolves into Alcremie (Mint Cream, Love Sweet) at night, while it holds a Love Sweet.","Crèmy évolue en Charmilly (Lait Menthe, Bonbon Amour) la nuit, s’il tient un Bonbon Amour."],["Milcery evolves into Alcremie (Mint Cream, Berry Sweet) at night, while it holds a Berry Sweet.","Crèmy évolue en Charmilly (Lait Menthe, Baie en Sucre) la nuit, s’il tient une Baie en Sucre."],["Milcery evolves into Alcremie (Mint Cream, Clover Sweet) at night, while it holds a Clover Sweet.","Crèmy évolue en Charmilly (Lait Menthe, Trèfle en Sucre) la nuit, s’il tient un Trèfle en Sucre."],["Milcery evolves into Alcremie (Mint Cream, Flower Sweet) at night, while it holds a Flower Sweet.","Crèmy évolue en Charmilly (Lait Menthe, Fleur en Sucre) la nuit, s’il tient une Fleur en Sucre."],["Milcery evolves into Alcremie (Mint Cream, Star Sweet) at night, while it holds a Star Sweet.","Crèmy évolue en Charmilly (Lait Menthe, Étoile en Sucre) la nuit, s’il tient une Étoile en Sucre."],["Milcery evolves into Alcremie (Mint Cream, Ribbon Sweet) at night, while it holds a Ribbon Sweet.","Crèmy évolue en Charmilly (Lait Menthe, Ruban en Sucre) la nuit, s’il tient un Ruban en Sucre."],["Milcery evolves into Alcremie (Lemon Cream, Strawberry Sweet) at night, while it holds a second Strawberry Sweet.","Crèmy évolue en Charmilly (Lait Citron, Fraise en Sucre) la nuit, s’il tient une deuxième Fraise en Sucre."],["Milcery evolves into Alcremie (Lemon Cream, Love Sweet) at night, while it holds a second Love Sweet.","Crèmy évolue en Charmilly (Lait Citron, Bonbon Amour) la nuit, s’il tient un deuxième Bonbon Amour."],["Milcery evolves into Alcremie (Lemon Cream, Berry Sweet) at night, while it holds a second Berry Sweet.","Crèmy évolue en Charmilly (Lait Citron, Baie en Sucre) la nuit, s’il tient une deuxième Baie en Sucre."],["Milcery evolves into Alcremie (Lemon Cream, Clover Sweet) at night, while it holds a second Clover Sweet.","Crèmy évolue en Charmilly (Lait Citron, Trèfle en Sucre) la nuit, s’il tient un deuxième Trèfle en Sucre."],["Milcery evolves into Alcremie (Lemon Cream, Flower Sweet) at night, while it holds a second Flower Sweet.","Crèmy évolue en Charmilly (Lait Citron, Fleur en Sucre) la nuit, s’il tient une deuxième Fleur en Sucre."],["Milcery evolves into Alcremie (Lemon Cream, Star Sweet) at night, while it holds a second Star Sweet.","Crèmy évolue en Charmilly (Lait Citron, Étoile en Sucre) la nuit, s’il tient une deuxième Étoile en Sucre."],["Milcery evolves into Alcremie (Lemon Cream, Ribbon Sweet) at night, while it holds a second Ribbon Sweet.","Crèmy évolue en Charmilly (Lait Citron, Ruban en Sucre) la nuit, s’il tient un deuxième Ruban en Sucre."],["Milcery evolves into Alcremie (Salted Cream, Strawberry Sweet) at night, while it holds a second Strawberry Sweet.","Crèmy évolue en Charmilly (Lait Salé, Fraise en Sucre) la nuit, s’il tient une deuxième Fraise en Sucre."],["Milcery evolves into Alcremie (Salted Cream, Love Sweet) at night, while it holds a second Love Sweet.","Crèmy évolue en Charmilly (Lait Salé, Bonbon Amour) la nuit, s’il tient un deuxième Bonbon Amour."],["Milcery evolves into Alcremie (Salted Cream, Berry Sweet) at night, while it holds a second Berry Sweet.","Crèmy évolue en Charmilly (Lait Salé, Baie en Sucre) la nuit, s’il tient une deuxième Baie en Sucre."],["Milcery evolves into Alcremie (Salted Cream, Clover Sweet) at night, while it holds a second Clover Sweet.","Crèmy évolue en Charmilly (Lait Salé, Trèfle en Sucre) la nuit, s’il tient un deuxième Trèfle en Sucre."],["Milcery evolves into Alcremie (Salted Cream, Flower Sweet) at night, while it holds a second Flower Sweet.","Crèmy évolue en Charmilly (Lait Salé, Fleur en Sucre) la nuit, s’il tient une deuxième Fleur en Sucre."],["Milcery evolves into Alcremie (Salted Cream, Star Sweet) at night, while it holds a second Star Sweet.","Crèmy évolue en Charmilly (Lait Salé, Étoile en Sucre) la nuit, s’il tient une deuxième Étoile en Sucre."],["Milcery evolves into Alcremie (Salted Cream, Ribbon Sweet) at night, while it holds a second Ribbon Sweet.","Crèmy évolue en Charmilly (Lait Salé, Ruban en Sucre) la nuit, s’il tient un deuxième Ruban en Sucre."],["Milcery evolves into Alcremie (Ruby Swirl, Strawberry Sweet) during the day, while it holds a second Strawberry Sweet.","Crèmy évolue en Charmilly (Mélange Ruby, Fraise en Sucre) le jour, s’il tient une deuxième Fraise en Sucre."],["Milcery evolves into Alcremie (Ruby Swirl, Love Sweet) during the day, while it holds a second Love Sweet.","Crèmy évolue en Charmilly (Mélange Ruby, Bonbon Amour) le jour, s’il tient un deuxième Bonbon Amour."],["Milcery evolves into Alcremie (Ruby Swirl, Berry Sweet) during the day, while it holds a second Berry Sweet.","Crèmy évolue en Charmilly (Mélange Ruby, Baie en Sucre) le jour, s’il tient une deuxième Baie en Sucre."],["Milcery evolves into Alcremie (Ruby Swirl, Clover Sweet) during the day, while it holds a second Clover Sweet.","Crèmy évolue en Charmilly (Mélange Ruby, Trèfle en Sucre) le jour, s’il tient un deuxième Trèfle en Sucre."],["Milcery evolves into Alcremie (Ruby Swirl, Flower Sweet) during the day, while it holds a second Flower Sweet.","Crèmy évolue en Charmilly (Mélange Ruby, Fleur en Sucre) le jour, s’il tient une deuxième Fleur en Sucre."],["Milcery evolves into Alcremie (Ruby Swirl, Star Sweet) during the day, while it holds a second Star Sweet.","Crèmy évolue en Charmilly (Mélange Ruby, Étoile en Sucre) le jour, s’il tient une deuxième Étoile en Sucre."],["Milcery evolves into Alcremie (Ruby Swirl, Ribbon Sweet) during the day, while it holds a second Ribbon Sweet.","Crèmy évolue en Charmilly (Mélange Ruby, Ruban en Sucre) le jour, s’il tient un deuxième Ruban en Sucre."],["Milcery evolves into Alcremie (Caramel Swirl, Strawberry Sweet) during the day, while it holds a second Strawberry Sweet.","Crèmy évolue en Charmilly (Mélange Caramel, Fraise en Sucre) le jour, s’il tient une deuxième Fraise en Sucre."],["Milcery evolves into Alcremie (Caramel Swirl, Love Sweet) during the day, while it holds a second Love Sweet.","Crèmy évolue en Charmilly (Mélange Caramel, Bonbon Amour) le jour, s’il tient un deuxième Bonbon Amour."],["Milcery evolves into Alcremie (Caramel Swirl, Berry Sweet) during the day, while it holds a second Berry Sweet.","Crèmy évolue en Charmilly (Mélange Caramel, Baie en Sucre) le jour, s’il tient une deuxième Baie en Sucre."],["Milcery evolves into Alcremie (Caramel Swirl, Clover Sweet) during the day, while it holds a second Clover Sweet.","Crèmy évolue en Charmilly (Mélange Caramel, Trèfle en Sucre) le jour, s’il tient un deuxième Trèfle en Sucre."],["Milcery evolves into Alcremie (Caramel Swirl, Flower Sweet) during the day, while it holds a second Flower Sweet.","Crèmy évolue en Charmilly (Mélange Caramel, Fleur en Sucre) le jour, s’il tient une deuxième Fleur en Sucre."],["Milcery evolves into Alcremie (Caramel Swirl, Star Sweet) during the day, while it holds a second Star Sweet.","Crèmy évolue en Charmilly (Mélange Caramel, Étoile en Sucre) le jour, s’il tient une deuxième Étoile en Sucre."],["Milcery evolves into Alcremie (Caramel Swirl, Ribbon Sweet) during the day, while it holds a second Ribbon Sweet.","Crèmy évolue en Charmilly (Mélange Caramel, Ruban en Sucre) le jour, s’il tient un deuxième Ruban en Sucre."],["Milcery evolves into Alcremie (Rainbow Swirl, Strawberry Sweet) at dusk, while it holds a third Strawberry Sweet.","Crèmy évolue en Charmilly (Mélange Tricolore, Fraise en Sucre) au crépuscule, s’il tient une troisième Fraise en Sucre."],["Milcery evolves into Alcremie (Rainbow Swirl, Love Sweet) at dusk, while it holds a third Love Sweet.","Crèmy évolue en Charmilly (Mélange Tricolore, Bonbon Amour) au crépuscule, s’il tient un troisième Bonbon Amour."],["Milcery evolves into Alcremie (Rainbow Swirl, Berry Sweet) at dusk, while it holds a third Berry Sweet.","Crèmy évolue en Charmilly (Mélange Tricolore, Baie en Sucre) au crépuscule, s’il tient une troisième Baie en Sucre."],["Milcery evolves into Alcremie (Rainbow Swirl, Clover Sweet) at dusk, while it holds a third Clover Sweet.","Crèmy évolue en Charmilly (Mélange Tricolore, Trèfle en Sucre) au crépuscule, s’il tient un troisième Trèfle en Sucre."],["Milcery evolves into Alcremie (Rainbow Swirl, Flower Sweet) at dusk, while it holds a third Flower Sweet.","Crèmy évolue en Charmilly (Mélange Tricolore, Fleur en Sucre) au crépuscule, s’il tient une troisième Fleur en Sucre."],["Milcery evolves into Alcremie (Rainbow Swirl, Star Sweet) at dusk, while it holds a third Star Sweet.","Crèmy évolue en Charmilly (Mélange Tricolore, Étoile en Sucre) au crépuscule, s’il tient une troisième Étoile en Sucre."],["Milcery evolves into Alcremie (Rainbow Swirl, Ribbon Sweet) at dusk, while it holds a third Ribbon Sweet.","Crèmy évolue en Charmilly (Mélange Tricolore, Ruban en Sucre) au crépuscule, s’il tient un troisième Ruban en Sucre."]],
+"at":"milcery"
+},
+"alcremie":{
+"from":"milcery",
+"at":"alcremie"
+},
+"falinks":{
+"at":"falinks"
+},
+"pincurchin":{
+"at":"pincurchin"
+},
+"snom":{
+"to":["frosmoth"],
+"say":[["Snom evolves into Frosmoth at night, once it has 160 friendship.","Frissonille évolue en Beldeneige la nuit, dès qu’il a 160 d’amitié."]],
+"at":"snom"
+},
+"frosmoth":{
+"from":"snom",
+"at":"frosmoth"
+},
+"stonjourner":{
+"at":"stonjourner"
+},
+"eiscue":{
+"at":"eiscue"
+},
+"indeedee":{
+"at":"indeedee"
+},
+"morpeko":{
+"at":"morpeko"
+},
+"cufant":{
+"to":["copperajah"],
+"say":[["Cufant evolves into Copperajah at level 34 or higher.","Charibari évolue en Pachyradjah à partir du niveau 34."]],
+"at":"cufant"
+},
+"copperajah":{
+"from":"cufant",
+"at":"copperajah"
+},
+"dracozolt":{
+"at":"dracozolt"
+},
+"arctozolt":{
+"at":"arctozolt"
+},
+"dracovish":{
+"at":"dracovish"
+},
+"arctovish":{
+"at":"arctovish"
+},
+"duraludon":{
+"to":["archaludon"],
+"say":[["Duraludon evolves into Archaludon with a Metal Alloy.","Duralugon évolue en Pondralugon avec un Métal Composite."]],
+"at":"duraludon"
+},
+"dreepy":{
+"to":["drakloak"],
+"say":[["Dreepy evolves into Drakloak at level 50 or higher.","Fantyrm évolue en Dispareptil à partir du niveau 50."]],
+"at":"dreepy"
+},
+"drakloak":{
+"from":"dreepy",
+"to":["dragapult"],
+"say":[["Drakloak evolves into Dragapult at level 60 or higher.","Dispareptil évolue en Lanssorien à partir du niveau 60."]],
+"at":"drakloak"
+},
+"dragapult":{
+"from":"drakloak",
+"at":"dragapult"
+},
+"zacian":{
+"at":"zacian"
+},
+"zamazenta":{
+"at":"zamazenta"
+},
+"eternatus":{
+"at":"eternatus"
+},
+"kubfu":{
+"at":"kubfu"
+},
+"urshifu":{
+"from":"kubfu",
+"at":"urshifu"
+},
+"zarude":{
+"at":"zarude"
+},
+"regieleki":{
+"at":"regieleki"
+},
+"regidrago":{
+"at":"regidrago"
+},
+"glastrier":{
+"at":"glastrier"
+},
+"spectrier":{
+"at":"spectrier"
+},
+"calyrex":{
+"at":"calyrex"
+},
+"wyrdeer":{
+"from":"stantler",
+"at":"wyrdeer"
+},
+"kleavor":{
+"from":"scyther",
+"at":"kleavor"
+},
+"ursaluna":{
+"from":"ursaring",
+"at":"ursaluna"
+},
+"basculegion":{
+"from":"basculin",
+"at":"basculegion"
+},
+"sneasler":{
+"from":"sneasel",
+"at":"sneasler"
+},
+"overqwil":{
+"from":"qwilfish",
+"at":"overqwil"
+},
+"enamorus":{
+"at":"enamorus"
+},
+"sprigatito":{
+"to":["floragato"],
+"say":[["Sprigatito evolves into Floragato at level 16 or higher.","Poussacha évolue en Matourgeon à partir du niveau 16."]],
+"at":"sprigatito"
+},
+"floragato":{
+"from":"sprigatito",
+"to":["meowscarada"],
+"say":[["Floragato evolves into Meowscarada at level 36 or higher.","Matourgeon évolue en Miascarade à partir du niveau 36."]],
+"at":"floragato"
+},
+"meowscarada":{
+"from":"floragato",
+"at":"meowscarada"
+},
+"fuecoco":{
+"to":["crocalor"],
+"say":[["Fuecoco evolves into Crocalor at level 16 or higher.","Chochodile évolue en Crocogril à partir du niveau 16."]],
+"at":"fuecoco"
+},
+"crocalor":{
+"from":"fuecoco",
+"to":["skeledirge"],
+"say":[["Crocalor evolves into Skeledirge at level 36 or higher.","Crocogril évolue en Flâmigator à partir du niveau 36."]],
+"at":"crocalor"
+},
+"skeledirge":{
+"from":"crocalor",
+"at":"skeledirge"
+},
+"quaxly":{
+"to":["quaxwell"],
+"say":[["Quaxly evolves into Quaxwell at level 16 or higher.","Coiffeton évolue en Canarbello à partir du niveau 16."]],
+"at":"quaxly"
+},
+"quaxwell":{
+"from":"quaxly",
+"to":["quaquaval"],
+"say":[["Quaxwell evolves into Quaquaval at level 36 or higher.","Canarbello évolue en Palmaval à partir du niveau 36."]],
+"at":"quaxwell"
+},
+"quaquaval":{
+"from":"quaxwell",
+"at":"quaquaval"
+},
+"lechonk":{
+"to":["oinkologne"],
+"say":[["Lechonk evolves into Oinkologne at level 18 or higher.","Gourmelet évolue en Fragroin à partir du niveau 18."]],
+"more":[["Lechonk evolves into Oinkologne (male) at level 18 or higher, if it is male.","Gourmelet évolue en Fragroin (mâle) à partir du niveau 18, si c’est un mâle."],["Lechonk evolves into Oinkologne (female) at level 18 or higher, if it is female.","Gourmelet évolue en Fragroin (femelle) à partir du niveau 18, si c’est une femelle."]],
+"at":"lechonk"
+},
+"oinkologne":{
+"from":"lechonk",
+"at":"oinkologne"
+},
+"tarountula":{
+"to":["spidops"],
+"say":[["Tarountula evolves into Spidops at level 15 or higher.","Tissenboule évolue en Filentrappe à partir du niveau 15."]],
+"at":"tarountula"
+},
+"spidops":{
+"from":"tarountula",
+"at":"spidops"
+},
+"nymble":{
+"to":["lokix"],
+"say":[["Nymble evolves into Lokix at level 24 or higher.","Lilliterelle évolue en Gambex à partir du niveau 24."]],
+"at":"nymble"
+},
+"lokix":{
+"from":"nymble",
+"at":"lokix"
+},
+"pawmi":{
+"at":"pawmi"
+},
+"pawmo":{
+"from":"pawmi",
+"at":"pawmo"
+},
+"pawmot":{
+"from":"pawmo",
+"at":"pawmot"
+},
+"tandemaus":{
+"to":["maushold"],
+"say":[["Tandemaus evolves into Maushold at level 25 or higher.","Compagnol évolue en Famignol à partir du niveau 25."]],
+"at":"tandemaus"
+},
+"maushold":{
+"from":"tandemaus",
+"at":"maushold"
+},
+"fidough":{
+"to":["dachsbun"],
+"say":[["Fidough evolves into Dachsbun at level 26 or higher.","Pâtachiot évolue en Briochien à partir du niveau 26."]],
+"at":"fidough"
+},
+"dachsbun":{
+"from":"fidough",
+"at":"dachsbun"
+},
+"smoliv":{
+"to":["dolliv"],
+"say":[["Smoliv evolves into Dolliv at level 25 or higher.","Olivini évolue en Olivado à partir du niveau 25."]],
+"at":"smoliv"
+},
+"dolliv":{
+"from":"smoliv",
+"to":["arboliva"],
+"say":[["Dolliv evolves into Arboliva at level 35 or higher.","Olivado évolue en Arboliva à partir du niveau 35."]],
+"at":"dolliv"
+},
+"arboliva":{
+"from":"dolliv",
+"at":"arboliva"
+},
+"squawkabilly":{
+"at":"squawkabilly"
+},
+"nacli":{
+"to":["naclstack"],
+"say":[["Nacli evolves into Naclstack at level 24 or higher.","Selutin évolue en Amassel à partir du niveau 24."]],
+"at":"nacli"
+},
+"naclstack":{
+"from":"nacli",
+"to":["garganacl"],
+"say":[["Naclstack evolves into Garganacl at level 38 or higher.","Amassel évolue en Gigansel à partir du niveau 38."]],
+"at":"naclstack"
+},
+"garganacl":{
+"from":"naclstack",
+"at":"garganacl"
+},
+"charcadet":{
+"to":["armarouge","ceruledge"],
+"say":[["Charcadet evolves into Armarouge with an Auspicious Armor.","Charbambin évolue en Carmadura avec une Armure de la Fortune."],["Charcadet evolves into Ceruledge with a Malicious Armor.","Charbambin évolue en Malvalame avec une Armure de la Rancune."]],
+"at":"charcadet"
+},
+"armarouge":{
+"from":"charcadet",
+"at":"armarouge"
+},
+"ceruledge":{
+"from":"charcadet",
+"at":"ceruledge"
+},
+"tadbulb":{
+"to":["bellibolt"],
+"say":[["Tadbulb evolves into Bellibolt with a Thunder Stone.","Têtampoule évolue en Ampibidou avec une Pierre Foudre."]],
+"at":"tadbulb"
+},
+"bellibolt":{
+"from":"tadbulb",
+"at":"bellibolt"
+},
+"wattrel":{
+"to":["kilowattrel"],
+"say":[["Wattrel evolves into Kilowattrel at level 25 or higher.","Zapétrel évolue en Fulgulairo à partir du niveau 25."]],
+"at":"wattrel"
+},
+"kilowattrel":{
+"from":"wattrel",
+"at":"kilowattrel"
+},
+"maschiff":{
+"to":["mabosstiff"],
+"say":[["Maschiff evolves into Mabosstiff at level 30 or higher.","Grondogue évolue en Dogrino à partir du niveau 30."]],
+"at":"maschiff"
+},
+"mabosstiff":{
+"from":"maschiff",
+"at":"mabosstiff"
+},
+"shroodle":{
+"to":["grafaiai"],
+"say":[["Shroodle evolves into Grafaiai at level 28 or higher.","Gribouraigne évolue en Tag-Tag à partir du niveau 28."]],
+"at":"shroodle"
+},
+"grafaiai":{
+"from":"shroodle",
+"at":"grafaiai"
+},
+"bramblin":{
+"to":["brambleghast"],
+"say":[["Bramblin evolves into Brambleghast after walking 1,000 blocks outside its Ball.","Virovent évolue en Virevorreur après 1 000 blocs parcourus hors de sa Ball."]],
+"at":"bramblin"
+},
+"brambleghast":{
+"from":"bramblin",
+"at":"brambleghast"
+},
+"toedscool":{
+"to":["toedscruel"],
+"say":[["Toedscool evolves into Toedscruel at level 30 or higher.","Terracool évolue en Terracruel à partir du niveau 30."]],
+"at":"toedscool"
+},
+"toedscruel":{
+"from":"toedscool",
+"at":"toedscruel"
+},
+"klawf":{
+"at":"klawf"
+},
+"capsakid":{
+"to":["scovillain"],
+"say":[["Capsakid evolves into Scovillain with a Fire Stone.","Pimito évolue en Scovilain avec une Pierre Feu."]],
+"at":"capsakid"
+},
+"scovillain":{
+"from":"capsakid",
+"at":"scovillain"
+},
+"rellor":{
+"to":["rabsca"],
+"say":[["Rellor evolves into Rabsca after walking 1,000 blocks outside its Ball.","Léboulérou évolue en Bérasca après 1 000 blocs parcourus hors de sa Ball."]],
+"at":"rellor"
+},
+"rabsca":{
+"from":"rellor",
+"at":"rabsca"
+},
+"flittle":{
+"to":["espathra"],
+"say":[["Flittle evolves into Espathra at level 35 or higher.","Flotillon évolue en Cléopsytra à partir du niveau 35."]],
+"at":"flittle"
+},
+"espathra":{
+"from":"flittle",
+"at":"espathra"
+},
+"tinkatink":{
+"to":["tinkatuff"],
+"say":[["Tinkatink evolves into Tinkatuff at level 24 or higher.","Forgerette évolue en Forgella à partir du niveau 24."]],
+"at":"tinkatink"
+},
+"tinkatuff":{
+"from":"tinkatink",
+"to":["tinkaton"],
+"say":[["Tinkatuff evolves into Tinkaton at level 38 or higher.","Forgella évolue en Forgelina à partir du niveau 38."]],
+"at":"tinkatuff"
+},
+"tinkaton":{
+"from":"tinkatuff",
+"at":"tinkaton"
+},
+"wiglett":{
+"to":["wugtrio"],
+"say":[["Wiglett evolves into Wugtrio at level 26 or higher.","Taupikeau évolue en Triopikeau à partir du niveau 26."]],
+"at":"wiglett"
+},
+"wugtrio":{
+"from":"wiglett",
+"at":"wugtrio"
+},
+"bombirdier":{
+"at":"bombirdier"
+},
+"finizen":{
+"to":["palafin"],
+"say":[["Finizen evolves into Palafin at level 38 or higher.","Dofin évolue en Superdofin à partir du niveau 38."]],
+"at":"finizen"
+},
+"palafin":{
+"from":"finizen",
+"at":"palafin"
+},
+"varoom":{
+"to":["revavroom"],
+"say":[["Varoom evolves into Revavroom at level 40 or higher.","Vrombi évolue en Vrombotor à partir du niveau 40."]],
+"at":"varoom"
+},
+"revavroom":{
+"from":"varoom",
+"at":"revavroom"
+},
+"cyclizar":{
+"at":"cyclizar"
+},
+"orthworm":{
+"at":"orthworm"
+},
+"glimmet":{
+"to":["glimmora"],
+"say":[["Glimmet evolves into Glimmora at level 35 or higher.","Germéclat évolue en Floréclat à partir du niveau 35."]],
+"at":"glimmet"
+},
+"glimmora":{
+"from":"glimmet",
+"at":"glimmora"
+},
+"greavard":{
+"to":["houndstone"],
+"say":[["Greavard evolves into Houndstone at night, at level 30 or higher.","Toutombe évolue en Tomberro la nuit, à partir du niveau 30."]],
+"at":"greavard"
+},
+"houndstone":{
+"from":"greavard",
+"at":"houndstone"
+},
+"flamigo":{
+"at":"flamigo"
+},
+"cetoddle":{
+"to":["cetitan"],
+"say":[["Cetoddle evolves into Cetitan with an Ice Stone.","Piétacé évolue en Balbalèze avec une Pierre Glace."]],
+"at":"cetoddle"
+},
+"cetitan":{
+"from":"cetoddle",
+"at":"cetitan"
+},
+"veluza":{
+"at":"veluza"
+},
+"dondozo":{
+"at":"dondozo"
+},
+"tatsugiri":{
+"at":"tatsugiri"
+},
+"annihilape":{
+"from":"primeape",
+"at":"annihilape"
+},
+"clodsire":{
+"from":"wooper",
+"at":"clodsire"
+},
+"farigiraf":{
+"from":"girafarig",
+"at":"farigiraf"
+},
+"dudunsparce":{
+"from":"dunsparce",
+"at":"dudunsparce"
+},
+"kingambit":{
+"from":"bisharp",
+"at":"kingambit"
+},
+"greattusk":{
+"at":"great-tusk"
+},
+"screamtail":{
+"at":"scream-tail"
+},
+"brutebonnet":{
+"at":"brute-bonnet"
+},
+"fluttermane":{
+"at":"flutter-mane"
+},
+"slitherwing":{
+"at":"slither-wing"
+},
+"sandyshocks":{
+"at":"sandy-shocks"
+},
+"irontreads":{
+"at":"iron-treads"
+},
+"ironbundle":{
+"at":"iron-bundle"
+},
+"ironhands":{
+"at":"iron-hands"
+},
+"ironjugulis":{
+"at":"iron-jugulis"
+},
+"ironmoth":{
+"at":"iron-moth"
+},
+"ironthorns":{
+"at":"iron-thorns"
+},
+"frigibax":{
+"at":"frigibax"
+},
+"arctibax":{
+"from":"frigibax",
+"at":"arctibax"
+},
+"baxcalibur":{
+"from":"arctibax",
+"at":"baxcalibur"
+},
+"gimmighoul":{
+"to":["gholdengo"],
+"say":[["Gimmighoul evolves into Gholdengo once you have given it 999 Relic Coins.","Mordudor évolue en Gromago quand tu lui as donné 999 Pièces Reliques."]],
+"more":[["Gimmighoul evolves into Gholdengo (coated in Netherite, stage 1) once you have given it 999 Relic Coins, with 32 to 63 Netherite Scraps.","Mordudor évolue en Gromago (couvert de Netherite, étape 1) quand tu lui as donné 999 Pièces Reliques, avec 32 à 63 fragments de Netherite."],["Gimmighoul evolves into Gholdengo (coated in Netherite, stage 2) once you have given it 999 Relic Coins, with 64 to 95 Netherite Scraps.","Mordudor évolue en Gromago (couvert de Netherite, étape 2) quand tu lui as donné 999 Pièces Reliques, avec 64 à 95 fragments de Netherite."],["Gimmighoul evolves into Gholdengo (coated in Netherite, stage 3) once you have given it 999 Relic Coins, with 96 to 127 Netherite Scraps.","Mordudor évolue en Gromago (couvert de Netherite, étape 3) quand tu lui as donné 999 Pièces Reliques, avec 96 à 127 fragments de Netherite."],["Gimmighoul evolves into Gholdengo (coated in Netherite, stage 4) once you have given it 999 Relic Coins, with 128 to 159 Netherite Scraps.","Mordudor évolue en Gromago (couvert de Netherite, étape 4) quand tu lui as donné 999 Pièces Reliques, avec 128 à 159 fragments de Netherite."],["Gimmighoul evolves into Gholdengo (coated in Netherite, stage 5) once you have given it 999 Relic Coins, with 160 to 191 Netherite Scraps.","Mordudor évolue en Gromago (couvert de Netherite, étape 5) quand tu lui as donné 999 Pièces Reliques, avec 160 à 191 fragments de Netherite."],["Gimmighoul evolves into Gholdengo (coated in Netherite, stage 6) once you have given it 999 Relic Coins, with 192 to 223 Netherite Scraps.","Mordudor évolue en Gromago (couvert de Netherite, étape 6) quand tu lui as donné 999 Pièces Reliques, avec 192 à 223 fragments de Netherite."],["Gimmighoul evolves into Gholdengo (coated in Netherite, stage 7) once you have given it 999 Relic Coins, with 224 to 255 Netherite Scraps.","Mordudor évolue en Gromago (couvert de Netherite, étape 7) quand tu lui as donné 999 Pièces Reliques, avec 224 à 255 fragments de Netherite."],["Gimmighoul evolves into Gholdengo (fully coated in Netherite) once you have given it 999 Relic Coins, with 256 Netherite Scraps.","Mordudor évolue en Gromago (entièrement couvert de Netherite) quand tu lui as donné 999 Pièces Reliques, avec 256 fragments de Netherite."],["Roaming Gimmighoul evolves into Gholdengo once you have given it 999 Relic Coins.","Mordudor Forme Marche évolue en Gromago quand tu lui as donné 999 Pièces Reliques."],["Roaming Gimmighoul evolves into Gholdengo (coated in Netherite, stage 1) once you have given it 999 Relic Coins, with 32 to 63 Netherite Scraps.","Mordudor Forme Marche évolue en Gromago (couvert de Netherite, étape 1) quand tu lui as donné 999 Pièces Reliques, avec 32 à 63 fragments de Netherite."],["Roaming Gimmighoul evolves into Gholdengo (coated in Netherite, stage 2) once you have given it 999 Relic Coins, with 64 to 95 Netherite Scraps.","Mordudor Forme Marche évolue en Gromago (couvert de Netherite, étape 2) quand tu lui as donné 999 Pièces Reliques, avec 64 à 95 fragments de Netherite."],["Roaming Gimmighoul evolves into Gholdengo (coated in Netherite, stage 3) once you have given it 999 Relic Coins, with 96 to 127 Netherite Scraps.","Mordudor Forme Marche évolue en Gromago (couvert de Netherite, étape 3) quand tu lui as donné 999 Pièces Reliques, avec 96 à 127 fragments de Netherite."],["Roaming Gimmighoul evolves into Gholdengo (coated in Netherite, stage 4) once you have given it 999 Relic Coins, with 128 to 159 Netherite Scraps.","Mordudor Forme Marche évolue en Gromago (couvert de Netherite, étape 4) quand tu lui as donné 999 Pièces Reliques, avec 128 à 159 fragments de Netherite."],["Roaming Gimmighoul evolves into Gholdengo (coated in Netherite, stage 5) once you have given it 999 Relic Coins, with 160 to 191 Netherite Scraps.","Mordudor Forme Marche évolue en Gromago (couvert de Netherite, étape 5) quand tu lui as donné 999 Pièces Reliques, avec 160 à 191 fragments de Netherite."],["Roaming Gimmighoul evolves into Gholdengo (coated in Netherite, stage 6) once you have given it 999 Relic Coins, with 192 to 223 Netherite Scraps.","Mordudor Forme Marche évolue en Gromago (couvert de Netherite, étape 6) quand tu lui as donné 999 Pièces Reliques, avec 192 à 223 fragments de Netherite."],["Roaming Gimmighoul evolves into Gholdengo (coated in Netherite, stage 7) once you have given it 999 Relic Coins, with 224 to 255 Netherite Scraps.","Mordudor Forme Marche évolue en Gromago (couvert de Netherite, étape 7) quand tu lui as donné 999 Pièces Reliques, avec 224 à 255 fragments de Netherite."],["Roaming Gimmighoul evolves into Gholdengo (fully coated in Netherite) once you have given it 999 Relic Coins, with 256 Netherite Scraps.","Mordudor Forme Marche évolue en Gromago (entièrement couvert de Netherite) quand tu lui as donné 999 Pièces Reliques, avec 256 fragments de Netherite."]],
+"at":"gimmighoul"
+},
+"gholdengo":{
+"from":"gimmighoul",
+"at":"gholdengo"
+},
+"wochien":{
+"at":"wo-chien"
+},
+"chienpao":{
+"at":"chien-pao"
+},
+"tinglu":{
+"at":"ting-lu"
+},
+"chiyu":{
+"at":"chi-yu"
+},
+"roaringmoon":{
+"at":"roaring-moon"
+},
+"ironvaliant":{
+"at":"iron-valiant"
+},
+"koraidon":{
+"at":"koraidon"
+},
+"miraidon":{
+"at":"miraidon"
+},
+"walkingwake":{
+"at":"walking-wake"
+},
+"ironleaves":{
+"at":"iron-leaves"
+},
+"dipplin":{
+"from":"applin",
+"to":["hydrapple"],
+"say":[["Dipplin evolves into Hydrapple once Dragon Cheer is one of its four moves (only learned from a TM).","Pomdramour évolue en Pomdorochi dès que Cri Draconique fait partie de ses quatre capacités (il ne l’apprend que par CT)."]],
+"at":"dipplin"
+},
+"poltchageist":{
+"to":["sinistcha"],
+"say":[["Poltchageist evolves into Sinistcha (Unremarkable Form) with an Unremarkable Teacup.","Poltchageist évolue en Théffroyable (Forme Médiocre) avec un Bol Médiocre."],["Artisan Poltchageist evolves into Sinistcha (Masterpiece Form) with a Masterpiece Teacup.","Poltchageist Forme Onéreuse évolue en Théffroyable (Forme Exceptionnelle) avec un Bol Exceptionnel."]],
+"at":"poltchageist"
+},
+"sinistcha":{
+"from":"poltchageist",
+"at":"sinistcha"
+},
+"okidogi":{
+"at":"okidogi"
+},
+"munkidori":{
+"at":"munkidori"
+},
+"fezandipiti":{
+"at":"fezandipiti"
+},
+"ogerpon":{
+"at":"ogerpon"
+},
+"archaludon":{
+"from":"duraludon",
+"at":"archaludon"
+},
+"hydrapple":{
+"from":"dipplin",
+"at":"hydrapple"
+},
+"gougingfire":{
+"at":"gouging-fire"
+},
+"ragingbolt":{
+"at":"raging-bolt"
+},
+"ironboulder":{
+"at":"iron-boulder"
+},
+"ironcrown":{
+"at":"iron-crown"
+},
+"terapagos":{
+"at":"terapagos"
+},
+"pecharunt":{
+"at":"pecharunt"
+}
+}

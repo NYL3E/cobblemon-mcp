@@ -1,0 +1,19 @@
+{
+  "name": "cobblemon-mcp",
+  "version": "1.0.0",
+  "description": "MCP server for Cobblemon 1.8.4: where Pokémon spawn, how they evolve, drops, recipes, TMs, moves and add-ons. Runs on your computer, without network access.",
+  "keywords": ["mcp", "mcp-server", "model-context-protocol", "cobblemon", "minecraft", "pokemon"],
+  "homepage": "https://pokerayou.academy/en/cobblemon-mcp-server/",
+  "bugs": "https://github.com/NYL3E/cobblemon-mcp/issues",
+  "repository": { "type": "git", "url": "git+https://github.com/NYL3E/cobblemon-mcp.git" },
+  "license": "MPL-2.0",
+  "type": "module",
+  "bin": { "cobblemon-mcp": "src/server.mjs" },
+  "files": ["src", "data"],
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "start": "node src/server.mjs",
+    "test": "node --test",
+    "bundle": "node scripts/bundle.mjs"
+  }
+}
