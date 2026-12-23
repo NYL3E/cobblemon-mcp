@@ -15,7 +15,7 @@ More examples: <https://pokerayou.academy/en/cobblemon-mcp-server/>
 
 ### Claude Desktop
 
-1. Download [`cobblemon-mcp-1.0.0.mcpb`](https://github.com/NYL3E/cobblemon-mcp/releases/download/v1.0.0/cobblemon-mcp-1.0.0.mcpb).
+1. Download [`cobblemon-mcp-1.0.1.mcpb`](https://github.com/NYL3E/cobblemon-mcp/releases/download/v1.0.1/cobblemon-mcp-1.0.1.mcpb).
 2. Open the file. Claude Desktop shows what it contains and asks you to confirm.
 
 If nothing opens: Settings > Desktop app > Manage, next to Extensions, then Advanced settings > Install Extension… and select the file. You do not need Node.js: the app brings its own.
@@ -26,13 +26,13 @@ You need [Node.js](https://nodejs.org/) 18 or later. Paste one line in a termina
 
 ```sh
 # Claude Code
-claude mcp add --scope user cobblemon -- npx -y https://github.com/NYL3E/cobblemon-mcp/releases/download/v1.0.0/cobblemon-mcp-1.0.0.tgz
+claude mcp add --scope user cobblemon -- npx -y https://github.com/NYL3E/cobblemon-mcp/releases/download/v1.0.1/cobblemon-mcp-1.0.1.tgz
 
 # Codex, which shares its configuration with the ChatGPT desktop app
-codex mcp add cobblemon -- npx -y https://github.com/NYL3E/cobblemon-mcp/releases/download/v1.0.0/cobblemon-mcp-1.0.0.tgz
+codex mcp add cobblemon -- npx -y https://github.com/NYL3E/cobblemon-mcp/releases/download/v1.0.1/cobblemon-mcp-1.0.1.tgz
 
 # Gemini CLI
-gemini mcp add --scope user cobblemon npx -y https://github.com/NYL3E/cobblemon-mcp/releases/download/v1.0.0/cobblemon-mcp-1.0.0.tgz
+gemini mcp add --scope user cobblemon npx -y https://github.com/NYL3E/cobblemon-mcp/releases/download/v1.0.1/cobblemon-mcp-1.0.1.tgz
 ```
 
 ### Cursor, VS Code, LM Studio and others
@@ -44,7 +44,7 @@ They read a JSON file. Add this server to it:
   "mcpServers": {
     "cobblemon": {
       "command": "npx",
-      "args": ["-y", "https://github.com/NYL3E/cobblemon-mcp/releases/download/v1.0.0/cobblemon-mcp-1.0.0.tgz"]
+      "args": ["-y", "https://github.com/NYL3E/cobblemon-mcp/releases/download/v1.0.1/cobblemon-mcp-1.0.1.tgz"]
     }
   }
 }

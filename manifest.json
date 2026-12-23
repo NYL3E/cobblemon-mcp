@@ -2,7 +2,7 @@
   "manifest_version": "0.3",
   "name": "cobblemon-mcp",
   "display_name": "Cobblemon data",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Facts about Cobblemon 1.8.4: where Pokémon spawn, how they evolve, drops, recipes, TMs, moves and add-ons.",
   "long_description": "Ask Claude about Cobblemon, the Pokémon mod for Minecraft, and get answers read from the files of the mod instead of guesses from older versions.\n\n- Where a Pokémon spawns, and what spawns in a biome, a habitat or a structure\n- Stats, abilities, forms, and which Pokémon you can ride\n- How a Pokémon evolves\n- Who drops an item, and how to craft it\n- TMs: ingredients, and how to unlock them\n- Which add-ons work with this version\n\nNames work in English and in French. Everything runs on your computer: no network access, no account, no telemetry.",
   "author": {

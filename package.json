@@ -1,6 +1,6 @@
 {
   "name": "cobblemon-mcp",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "MCP server for Cobblemon 1.8.4: where Pokémon spawn, how they evolve, drops, recipes, TMs, moves and add-ons. Runs on your computer, without network access.",
   "keywords": ["mcp", "mcp-server", "model-context-protocol", "cobblemon", "minecraft", "pokemon"],
   "homepage": "https://pokerayou.academy/en/cobblemon-mcp-server/",
